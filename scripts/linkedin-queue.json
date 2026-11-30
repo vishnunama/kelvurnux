@@ -1,0 +1,565 @@
+{
+  "updatedAt": "2026-11-30T18:46:59.721Z",
+  "items": [
+    {
+      "slug": "/about-us",
+      "title": "About Kvaornux | B2B iGaming Technology & Platform Provider",
+      "description": "Learn about Kvaornux, a global B2B iGaming technology provider building platform ecosystems, casino software, sportsbook tech, and game API integrations.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/about-us",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.679Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog",
+      "title": "Casino Software & iGaming Development Blog",
+      "description": "Explore guides on casino software, white label solutions, sportsbook development, crypto casino, APIs and iGaming platform setup.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/blog",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.683Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/choosing-sweepstakes-casino-software-provider",
+      "title": "Choosing Sweepstakes Casino Software Provider",
+      "description": "",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/blog/choosing-sweepstakes-casino-software-provider",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.685Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/crypto-casino-white-label",
+      "title": "Crypto Casino White Label: 7 Checks Before You Sign",
+      "description": "Choosing a crypto casino white label provider? Use these seven demo and contract checks to compare wallets, games, fees, withdrawals and ownership.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/blog/crypto-casino-white-label",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.685Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/gambling-software-for-sale",
+      "title": "Gambling Software for Sale: Casino Buyer’s Guide",
+      "description": "Buying gambling software? Compare casino platform quotes, source code rights, game API fees and support before you sign.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/gambling-software-for-sale",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.686Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/game-aggregator-vs-direct-provider-integration",
+      "title": "Game Aggregator vs Direct Provider Integration",
+      "description": "Compare casino game aggregation with direct provider integration, including API architecture, maintenance, commercial control, scalability and operational differences.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/game-aggregator-vs-direct-provider-integration",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.687Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/how-casino-game-api-integration-works",
+      "title": "How Casino Game API Integration Works",
+      "description": "Learn how casino game API integration works, from authentication and game launch to wallet transactions, bet and win callbacks, refunds, logging and testing.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/blog/how-casino-game-api-integration-works",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.688Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/igaming-software-development",
+      "title": "iGaming Software Development: Complete Guide",
+      "description": "Learn how iGaming software development works, from platform architecture, PAM and wallets to casino, sportsbook, game aggregation, payments, security and integrations.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/blog/igaming-software-development",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.689Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/seamless-wallet-vs-transfer-wallet-igaming",
+      "title": "Seamless Wallet vs Transfer Wallet in iGaming",
+      "description": "Compare seamless wallet and transfer wallet models in iGaming, including balance management, bet and win transactions, fund transfers, reconciliation and integration architecture.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/blog/seamless-wallet-vs-transfer-wallet-igaming",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.689Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sportsbook-integration",
+      "title": "Sportsbook Integration for Existing Casinos",
+      "description": "Adding sports betting to your casino? Compare sportsbook integration options and test player login, wallets, bet settlement and reporting before launch.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sportsbook-integration",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.690Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/start-your-own-igaming-business",
+      "title": "How to Start Your Own iGaming Business",
+      "description": "Start your own iGaming business with a practical operator checklist. Compare quotes, test games and payments, and decide when you’re ready to launch.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/start-your-own-igaming-business",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.691Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sweepstakes-casino-api-integration",
+      "title": "Sweepstakes Casino API Integration & Dual-Currency Wallets",
+      "description": "Learn how sweepstakes casino API integration connects games, aggregators and dual-currency wallets, including Gold Coin and Sweeps Coin sessions, wallet callbacks, bet/win transactions, rollbacks and reconciliation.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sweepstakes-casino-api-integration",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.692Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sweepstakes-casino-payments",
+      "title": "Sweepstakes Casino Payments in 2026: Methods, Gateways & Redemptions",
+      "description": "Explore sweepstakes casino payment processing in 2026. Learn how operators handle Gold Coin purchases, Sweeps Coin prize redemptions, merchant gateways, and KYC verification.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sweepstakes-casino-payments",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.693Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sweepstakes-fraud-prevention",
+      "title": "Sweepstakes Fraud Prevention: 2026 Operator Guide",
+      "description": "Learn how sweepstakes operators prevent fraud in 2026. Explore multi-accounting defense, payment chargeback mitigation, KYC workflows, and wallet protection.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sweepstakes-fraud-prevention",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.694Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sweepstakes-game-aggregation",
+      "title": "Game Aggregation for Sweepstakes Operators: 2026 Guide",
+      "description": "Learn how game aggregation works for sweepstakes operators in 2026. Explore game catalog sourcing, Gold Coin and Sweeps Coin availability, commercial pricing models, and studio licensing.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sweepstakes-game-aggregation",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.695Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/what-is-casino-game-aggregator-api",
+      "title": "What Is a Casino Game Aggregator API?",
+      "description": "Learn how a casino game aggregator API works, how it connects operators with multiple game providers, and what to evaluate before integration.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/blog/what-is-casino-game-aggregator-api",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.696Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/what-is-sweepstakes-casino-software",
+      "title": "What Is Sweepstakes Casino Software? Operator Guide",
+      "description": "Learn how sweepstakes casino software works, including Gold Coins, Sweeps Coins, AMOE, dual-currency wallets, KYC, geolocation, game integrations, prize redemption and back-office technology.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/blog/what-is-sweepstakes-casino-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.697Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/white-label-casino-integration",
+      "title": "White Label Casino Integration: Games, Payments & Wallets",
+      "description": "Learn how white label casino integration connects games, payments and wallets. See what to confirm in your quote and test before launch.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/blog/white-label-casino-integration",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.699Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/white-label-sportsbook-providers",
+      "title": "White Label Sportsbook Providers: How to Compare",
+      "description": "Compare white label sportsbook providers by sports coverage, trading controls, fees, match-day support and player data access before signing.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/blog/white-label-sportsbook-providers",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.700Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/white-label-vs-turnkey-casino",
+      "title": "White Label vs Turnkey Casino: Which Should You Choose?",
+      "description": "Compare white label and turnkey casino packages by launch time, upfront cost, sportsbook inclusion, source code rights and ongoing support.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/blog/white-label-vs-turnkey-casino",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.701Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/bookmaker-software",
+      "title": "Bookmaker Software, Bookie Agent System and PPH Platform",
+      "description": "Enterprise bookmaker software, sports bookie software, and PPH platform alternative. Multi-tier agent hierarchies, credit sheet management, retail betting shop POS, official odds feeds, and real-time risk controls.",
+      "imageUrl": "https://kvaornux.com/assets/sportsbook-developer/fiverr-gig-cover.jpg",
+      "pageUrl": "https://kvaornux.com/bookmaker-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.701Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/casino-aggregator-api-solution",
+      "title": "Casino Aggregator API Solution | Game Integration API",
+      "description": "Access thousands of casino games through a single unified aggregator API with top game providers, seamless wallet integration, and real-time reporting.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/casino-aggregator-api-solution",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.701Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/casino-website-developer",
+      "title": "Casino Website Developer for Custom Online Casino Platforms",
+      "description": "Hire a dedicated casino website developer and online casino engineering team. Custom React/Next.js lobbies, 10,000+ game aggregator APIs, single-wallet PAM, crypto payments, and custom gambling apps.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/casino-website-developer",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.702Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/crypto-casino-software",
+      "title": "Crypto Casino Software & Development",
+      "description": "Launch a crypto casino with white-label, turnkey or custom software. Kvaornux connects games, crypto payments and back-office tools for your business.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/crypto-casino-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.702Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/custom-igaming-solution",
+      "title": "Custom iGaming Software Development Services",
+      "description": "KVAORNUX provides custom iGaming software development from scratch. Build bespoke casino and sportsbook platforms with tailored features and source code included.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/custom-igaming-solution",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.704Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/custom-sweepstakes-casino-development",
+      "title": "Custom Sweepstakes Casino Software Development",
+      "description": "Custom sweepstakes casino software development for tailored wallet logic, player workflows and integrations. Discuss your platform requirements with Kvaornux.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/custom-sweepstakes-casino-development",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.704Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/hire-igaming-developer",
+      "title": "Hire iGaming Developer and Dedicated Casino & Sportsbook Team",
+      "description": "Hire iGaming software developers and full-stack casino/sportsbook engineers. React/Next.js frontends, Node.js/Go wallet ledgers, API integrations, crash games, and managed iGaming hosting.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/hire-igaming-developer",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.705Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-case-studies",
+      "title": "iGaming Case Studies & Development Portfolio",
+      "description": "Explore Kvaornux iGaming case studies covering casino platform development, game integrations, payments, wallets, affiliate systems and back-office technology.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-case-studies",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.706Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-case-studies/casino-game-aggregator-api-architecture",
+      "title": "Casino Game Aggregator API Architecture Case Study",
+      "description": "See how Kvaornux built a unified casino game aggregator API middleware with idempotent Seamless Wallet callbacks, automated round rollback recovery, and real-time GGR reconciliation.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-case-studies/casino-game-aggregator-api-architecture",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.706Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-case-studies/high-load-sportsbook-platform-development",
+      "title": "High-Load Sportsbook Platform Development Case Study",
+      "description": "See how Kvaornux engineered a low-latency live sportsbook platform for a regulated LATAM operator with WebSocket odds streaming, dynamic cashout, single-wallet PAM, and real-time risk controls.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-case-studies/high-load-sportsbook-platform-development",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.706Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-case-studies/multi-currency-crypto-casino-platform",
+      "title": "Multi-Currency Crypto & Fiat Casino Platform Case Study",
+      "description": "See how Kvaornux engineered a hybrid crypto and fiat casino platform with 8-decimal precision ledgers, automated AML/KYC triggers, VIP rakeback gamification, and licensed payment webhooks.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-case-studies/multi-currency-crypto-casino-platform",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.707Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-case-studies/us-sweepstakes-casino-platform-development",
+      "title": "US Sweepstakes Casino Platform Development Case Study",
+      "description": "See how Kvaornux engineered a North American dual-currency sweepstakes casino platform with isolated Gold Coin & Sweeps Coin ledgers, AMOE compliance workflows, state geo-fencing, and KYC webhooks.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-case-studies/us-sweepstakes-casino-platform-development",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.707Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing",
+      "title": "iGaming Licensing & Regulations",
+      "description": "Explore gaming licence requirements, costs, application steps and official resources. Plan the software for your casino or sportsbook with Kvaornux.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.708Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/anjouan",
+      "title": "Anjouan Gaming Licence: Costs, Requirements & Fast Approval",
+      "description": "Complete guide to the Anjouan Gaming Licence (AOFA): €17,828 fee, 4–6 week approval, B2C & B2B coverage, crypto & Web3 compatibility, 2 included domains, and turnkey casino software.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/anjouan",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.709Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/checklist",
+      "title": "Online Casino Licensing Checklist for Operators",
+      "description": "Prepare for an online casino licence application. Organize your target markets, company documents, budget, games, payments and software requirements.",
+      "imageUrl": "https://kvaornux.com/assets/licensing/checklist-hero.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/checklist",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.709Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/curacao",
+      "title": "Curaçao Gaming Licence (LOK): Costs, Requirements & Application",
+      "description": "Complete guide to the Curaçao Gaming Licence under the LOK framework (CGA): B2C & B2B costs (€4,592 application, €47,450/yr B2C), N.V./B.V. company & resident director requirements, 4–6 month timeline, and crypto casino readiness.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/curacao",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.710Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/isle-of-man",
+      "title": "Isle of Man Gaming License: Costs & Requirements",
+      "description": "See Isle of Man gaming licence fees, Full Licence and Sub-Licence options, application requirements and the official GSC register.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/isle-of-man",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.710Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/kahnawake",
+      "title": "Kahnawake Gaming Licence (CPA): Costs, Requirements & Application",
+      "description": "Complete guide to the Kahnawake Gaming Licence (Client Provider Authorization) from the Kahnawake Gaming Commission: US$35,000–US$40,000 fees, hosting in Kahnawà:ke, Key Person Permits, and turnkey platform readiness.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/kahnawake",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.711Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/malta",
+      "title": "Malta Gaming License: Costs & Requirements",
+      "description": "See Malta gaming licence costs, MGA requirements and application steps for online casino and sportsbook operators. Learn how to verify a licence.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/malta",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.711Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/market-access",
+      "title": "iGaming Market Access Guide for Operators",
+      "description": "Learn what to check before offering online casino or sports betting in a new market, from local licensing and advertising to payments and player controls.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/market-access",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.711Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/mwali",
+      "title": "Mwali (Moheli) Gaming Licence: Costs, Requirements & Fast Launch",
+      "description": "Complete guide to the Mwali (Mohéli) Gaming Licence regulated by MISA: ~€15,000–€17,500 bundled cost, 1–3 week (~1 month) approval, IBC setup, crypto-friendly scope, and turnkey software.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/mwali",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.712Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/nevis",
+      "title": "Nevis Gaming Licence: Costs, Requirements & B2C/B2B Guide",
+      "description": "Complete guide to the Nevis Online Gaming Licence (Nevis Online Gaming Authority): €28,000 annual fee, 1–2 month approval, Nevis Business Corporation (NBC) setup, up to 40 domains, B2C & B2B rules.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/nevis",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.712Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/ontario",
+      "title": "Ontario Gaming Licence (AGCO & iGO): Costs, Taxes & Requirements",
+      "description": "Complete guide to entering Ontario’s regulated Tier-1 iGaming market (AGCO & iGaming Ontario): CA$100,000 annual fee per site, Technical Systems Evaluation, 15%–25% GGR tax, and 6–9 month timeline.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/ontario",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.713Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-licensing/tobique",
+      "title": "Tobique Gaming Licence: Costs, Requirements & Fast Approval",
+      "description": "Complete guide to the Tobique iGaming Licence: 6–8 week (1–2 month) approval, low cost, zero corporate/income tax, global casino & sportsbook coverage, and turnkey software readiness.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-licensing/tobique",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.713Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/online-casino-platform-software",
+      "title": "Online Casino Platform Software for iGaming Operators",
+      "description": "Scalable online casino platform software for iGaming operators. Modular microservices architecture, PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/online-casino-platform-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.713Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/solutions",
+      "title": "All iGaming, Casino and Sportsbook Solutions",
+      "description": "Explore all Kvaornux iGaming solutions: turnkey casino & sportsbook platforms, white label solutions, sportsbook API integrations, bookmaker PPH software, crypto & sweepstakes casinos, and dedicated developers.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/solutions",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.714Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/sportsbook-api-integration",
+      "title": "Sportsbook API Integration and Live Odds Feed Provider",
+      "description": "Enterprise sportsbook API integration for operators and casinos. Connect Betradar, Pinnacle, Genius Sports, horse racing and esports odds feeds via sub-140ms WebSockets, single-wallet PAM, or modular iframe.",
+      "imageUrl": "https://kvaornux.com/assets/sportsbook-developer/fiverr-api-slide.jpg",
+      "pageUrl": "https://kvaornux.com/sportsbook-api-integration",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.714Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/sportsbook-developer",
+      "title": "Sportsbook Developer for Custom Sports Betting Websites",
+      "description": "Hire a dedicated sportsbook developer or sportsbook development company for custom sports betting websites, sportsbook API integration, live betting engines, and turnkey solutions.",
+      "imageUrl": "https://kvaornux.com/assets/sportsbook-developer/fiverr-api-slide.jpg",
+      "pageUrl": "https://kvaornux.com/sportsbook-developer",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.715Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/sportsbook-platform-software",
+      "title": "Sportsbook Platform Software",
+      "description": "",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-1.jpg",
+      "pageUrl": "https://kvaornux.com/sportsbook-platform-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.715Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/sportsbook-software",
+      "title": "Sportsbook Software and Sports Betting Platform for Operators",
+      "description": "Buy enterprise sportsbook software and sports betting platforms. Real-time odds feeds across 80+ sports, live in-play betting, automated liability risk desk, and turnkey solutions.",
+      "imageUrl": "https://kvaornux.com/assets/sportsbook-developer/fiverr-api-slide.jpg",
+      "pageUrl": "https://kvaornux.com/sportsbook-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.715Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/sweepstakes-casino-software",
+      "title": "Sweepstakes Casino Software & Platform Solutions",
+      "description": "Launch your sweepstakes casino platform with dual-currency wallets, game integrations, AMOE support, and back-office management. Explore turnkey and custom software solutions.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/sweepstakes-casino-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.716Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/turnkey-casino-software-solutions",
+      "title": "Turnkey Casino Software & Solutions",
+      "description": "Launch your casino and sportsbook with KVAORNUX turnkey casino software. Get a complete gaming platform with source code, game integrations, and admin tools.",
+      "imageUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/turnkey-casino-software-solutions",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.717Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/turnkey-sportsbook-solutions",
+      "title": "Turnkey Sportsbook Solutions | Sports Betting Software",
+      "description": "Launch your turnkey sportsbook platform with enterprise turnkey sportsbook software and turnkey sports betting solutions. Full bookmaking autonomy, official odds feeds, live streaming, casino integration, KYC verification, and B2B betting provider support.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "pageUrl": "https://kvaornux.com/turnkey-sportsbook-solutions",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.718Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/turnkey-sweepstakes-casino-software",
+      "title": "Turnkey Sweepstakes Casino Software & Systems",
+      "description": "Turnkey sweepstakes casino software with dual-currency wallets, game integrations and back-office tools. Discuss configuration and launch requirements with Kvaornux.",
+      "imageUrl": "https://kvaornux.com/assets/features-img.jpg",
+      "pageUrl": "https://kvaornux.com/turnkey-sweepstakes-casino-software",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.719Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/white-label-casino-solutions",
+      "title": "White Label Casino Software & Solutions",
+      "description": "Launch your branded casino with KVAORNUX's ready-made white label casino software. Fast deployment, 150+ game provider integrations and flexible branding.",
+      "imageUrl": "https://kvaornux.com/assets/sol-card-2.jpg",
+      "pageUrl": "https://kvaornux.com/white-label-casino-solutions",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.720Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/white-label-sportsbook",
+      "title": "White Label Sportsbook and Betting Platform Provider",
+      "description": "Launch your branded white label sportsbook platform fast. Pre-integrated official odds feeds across 80+ sports, mobile betting app, crypto & fiat payments, risk desk, and casino aggregator.",
+      "imageUrl": "https://kvaornux.com/assets/hero-img.jpg",
+      "pageUrl": "https://kvaornux.com/white-label-sportsbook",
+      "status": "pending",
+      "addedAt": "2026-11-30T18:46:59.721Z",
+      "postedAt": null
+    }
+  ]
+}

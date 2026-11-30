@@ -1,0 +1,38 @@
+name: Daily LinkedIn Auto-Post
+
+on:
+  schedule:
+    # Runs daily at 04:30 UTC (10:00 AM IST)
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  post-to-linkedin:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Sync pages and post next item to LinkedIn
+        env:
+          MAKE_LINKEDIN_WEBHOOK_URL: ${{ secrets.MAKE_LINKEDIN_WEBHOOK_URL }}
+          SITE_URL: https://kvaornux.com
+        run: node scripts/linkedin-autopost.mjs post
+
+      - name: Commit updated queue state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/linkedin-queue.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update linkedin-queue.json after daily post"
+            git push
+          fi
