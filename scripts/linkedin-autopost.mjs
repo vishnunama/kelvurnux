@@ -3,19 +3,16 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const APP_DIR = path.join(ROOT, "app");
-const PUBLIC_DIR = path.join(ROOT, "public");
+const AI_ASSETS_DIR = path.join(ROOT, "public", "assets", "linkedin-ai");
 const QUEUE_FILE = path.join(ROOT, "scripts", "linkedin-queue.json");
 
 const SITE_URL = process.env.SITE_URL || "https://kvaornux.com";
+const RAW_BASE_URL =
+  process.env.RAW_BASE_URL ||
+  "https://raw.githubusercontent.com/vishnunama/kelvurnux/main";
 const WEBHOOK_URL = process.env.MAKE_LINKEDIN_WEBHOOK_URL || "";
-const FALLBACK_IMAGES = [
-  "/assets/hero-img.jpg",
-  "/assets/features-img.jpg",
-  "/assets/design-your-platform.jpg",
-  "/assets/sol-card-1.jpg",
-  "/assets/sol-card-2.jpg",
-  "/assets/sol-card-3.jpg",
-];
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY || "";
 
 // Utility/legal/internal routes that should not be posted to LinkedIn
 const IGNORED_PREFIXES = [
@@ -36,9 +33,6 @@ function isIgnoredRoute(route) {
   );
 }
 
-/**
- * Recursively find all page.tsx / page.ts / page.jsx / page.js files under app/
- */
 function findPageFiles(dir, currentRoute = "") {
   const results = [];
   const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -48,7 +42,6 @@ function findPageFiles(dir, currentRoute = "") {
     const fullPath = path.join(dir, entry.name);
 
     if (entry.isDirectory()) {
-      // Route groups like (marketing) don't add to URL path
       const segment =
         entry.name.startsWith("(") && entry.name.endsWith(")")
           ? ""
@@ -74,11 +67,40 @@ function cleanString(str) {
     .trim();
 }
 
+function getCategory(route) {
+  if (route.startsWith("/blog")) return "iGaming Blog";
+  if (route.startsWith("/igaming-licensing")) return "Licensing Guide";
+  if (route.startsWith("/igaming-case-studies")) return "Case Study";
+  return "Platform Solution";
+}
+
+function slugToFileName(route) {
+  return (
+    route
+      .replace(/^\//, "")
+      .replace(/[^a-zA-Z0-9-_]+/g, "-")
+      .replace(/-+/g, "-")
+      .toLowerCase() + ".png"
+  );
+}
+
+function buildOgBannerUrl({ title, category, subtitle, visualUrl }) {
+  const params = new URLSearchParams({
+    title: title.slice(0, 100),
+    category: category.slice(0, 40),
+    subtitle: (
+      subtitle || "Turnkey Casino, Sportsbook & Game Aggregator Infrastructure"
+    ).slice(0, 130),
+  });
+  if (visualUrl) {
+    params.set("visualUrl", visualUrl);
+  }
+  return `${SITE_URL}/api/og?${params.toString()}`;
+}
+
 function extractMetadata(filePath, route) {
-  const dir = path.dirname(filePath);
   const content = fs.readFileSync(filePath, "utf8");
 
-  // Extract title (supports absolute: "..." or title: "...")
   let title = "";
   const absTitleMatch = content.match(
     /title:\s*\{[^}]*absolute:\s*(['"`])((?:\\.|(?!\1).)*)\1/s
@@ -91,7 +113,6 @@ function extractMetadata(filePath, route) {
   } else if (simpleTitleMatch) {
     title = cleanString(simpleTitleMatch[2]);
   } else {
-    // Fallback to readable slug
     title = route
       .split("/")
       .filter(Boolean)
@@ -100,7 +121,8 @@ function extractMetadata(filePath, route) {
       .replace(/\b\w/g, (c) => c.toUpperCase());
   }
 
-  // Extract description
+  title = title.replace(/\s*\|\s*KVAORNUX$/i, "").trim();
+
   let description = "";
   const descMatch = content.match(
     /description:\s*\n?\s*(['"`])((?:\\.|(?!\1)[\s\S])*?)\1/
@@ -109,38 +131,14 @@ function extractMetadata(filePath, route) {
     description = cleanString(descMatch[2]);
   }
 
-  // Try to find a LinkedIn-compatible (.jpg/.png/.gif) image referenced in the folder
-  let imagePath = "";
-  const folderFiles = fs
-    .readdirSync(dir)
-    .filter((f) => /\.(tsx|ts|jsx|js)$/.test(f));
-
-  for (const f of folderFiles) {
-    const src = fs.readFileSync(path.join(dir, f), "utf8");
-    const imgMatches = src.matchAll(
-      /["'`](\/assets\/[^"'`\s]+\.(?:jpg|jpeg|png|gif))["'`]/gi
-    );
-    for (const m of imgMatches) {
-      const candidate = m[1];
-      if (fs.existsSync(path.join(PUBLIC_DIR, candidate))) {
-        imagePath = candidate;
-        break;
-      }
-    }
-    if (imagePath) break;
-  }
-
-  if (!imagePath) {
-    // Deterministic fallback from verified JPG assets
-    const hash = [...route].reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
-    imagePath = FALLBACK_IMAGES[hash % FALLBACK_IMAGES.length];
-  }
+  const category = getCategory(route);
 
   return {
     slug: route,
-    title: title.replace(/\s*\|\s*KVAORNUX$/i, "").trim(),
+    title,
+    category,
     description,
-    imageUrl: `${SITE_URL}${imagePath}`,
+    imageUrl: buildOgBannerUrl({ title, category, subtitle: description }),
     pageUrl: `${SITE_URL}${route}`,
   };
 }
@@ -209,13 +207,18 @@ function syncQueue() {
       });
       added++;
     } else {
-      // Refresh metadata for still-pending items in case title/desc/image changed
       const existing = existingBySlug.get(meta.slug);
       if (existing.status === "pending") {
         existing.title = meta.title;
+        existing.category = meta.category;
         existing.description = meta.description;
-        existing.imageUrl = meta.imageUrl;
         existing.pageUrl = meta.pageUrl;
+        existing.imageUrl = buildOgBannerUrl({
+          title: meta.title,
+          category: meta.category,
+          subtitle: meta.description,
+          visualUrl: existing.aiVisualUrl || null,
+        });
       }
     }
   }
@@ -226,6 +229,105 @@ function syncQueue() {
     `Synced queue: ${queue.items.length} total pages (${added} newly added, ${pendingCount} pending).`
   );
   return queue;
+}
+
+function buildAiPrompt(item) {
+  return [
+    `Create a sleek, photorealistic 3D futuristic B2B iGaming & fintech illustration representing "${item.title}".`,
+    `Style: deep obsidian dark background (#06080b), glowing emerald-mint (#00ebaa) rim lighting, translucent frosted glassmorphic 3D UI cards, abstract metallic geometric shapes, and subtle tech data nodes.`,
+    `Do NOT include any text, letters, words, or logos in the image.`,
+  ].join(" ");
+}
+
+async function generateWithGemini(prompt) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      instances: [{ prompt }],
+      parameters: { sampleCount: 1, aspectRatio: "1:1" },
+    }),
+  });
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Gemini Imagen error (${res.status}): ${errText}`);
+  }
+  const data = await res.json();
+  const b64 = data?.predictions?.[0]?.bytesBase64Encoded;
+  if (!b64) throw new Error("Gemini Imagen returned no image bytes.");
+  return Buffer.from(b64, "base64");
+}
+
+async function generateWithOpenAI(prompt) {
+  const res = await fetch("https://api.openai.com/v1/images/generations", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${OPENAI_API_KEY}`,
+    },
+    body: JSON.stringify({
+      model: "gpt-image-1",
+      prompt,
+      size: "1024x1024",
+    }),
+  });
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`OpenAI Image error (${res.status}): ${errText}`);
+  }
+  const data = await res.json();
+  const b64 = data?.data?.[0]?.b64_json;
+  if (b64) return Buffer.from(b64, "base64");
+  const imgUrl = data?.data?.[0]?.url;
+  if (!imgUrl) throw new Error("OpenAI returned no image.");
+  const imgRes = await fetch(imgUrl);
+  return Buffer.from(await imgRes.arrayBuffer());
+}
+
+async function prepareNext() {
+  const queue = syncQueue();
+  const nextItem = queue.items.find((i) => i.status === "pending");
+  if (!nextItem) {
+    console.log("No pending pages to prepare.");
+    return;
+  }
+
+  if (!GEMINI_API_KEY && !OPENAI_API_KEY) {
+    console.log(
+      "No GEMINI_API_KEY or OPENAI_API_KEY set; using default /api/og visual."
+    );
+    return;
+  }
+
+  const fileName = slugToFileName(nextItem.slug);
+  const outPath = path.join(AI_ASSETS_DIR, fileName);
+
+  try {
+    fs.mkdirSync(AI_ASSETS_DIR, { recursive: true });
+    const prompt = buildAiPrompt(nextItem);
+    console.log(`Generating AI 3D visual for ${nextItem.slug}...`);
+
+    const buffer = GEMINI_API_KEY
+      ? await generateWithGemini(prompt)
+      : await generateWithOpenAI(prompt);
+
+    fs.writeFileSync(outPath, buffer);
+    const rawVisualUrl = `${RAW_BASE_URL}/public/assets/linkedin-ai/${fileName}`;
+    nextItem.aiVisualUrl = rawVisualUrl;
+    nextItem.imageUrl = buildOgBannerUrl({
+      title: nextItem.title,
+      category: nextItem.category || getCategory(nextItem.slug),
+      subtitle: nextItem.description,
+      visualUrl: rawVisualUrl,
+    });
+    saveQueue(queue);
+    console.log(`Saved AI visual to public/assets/linkedin-ai/${fileName}`);
+  } catch (err) {
+    console.warn(
+      `AI image generation failed (falling back to default /api/og visual): ${err.message}`
+    );
+  }
 }
 
 async function postNext() {
@@ -272,9 +374,13 @@ async function postNext() {
 const command = process.argv[2] || "sync";
 if (command === "sync") {
   syncQueue();
+} else if (command === "prepare") {
+  await prepareNext();
 } else if (command === "post") {
   await postNext();
 } else {
-  console.error(`Unknown command: ${command}. Use "sync" or "post".`);
+  console.error(
+    `Unknown command: ${command}. Use "sync", "prepare", or "post".`
+  );
   process.exit(1);
 }

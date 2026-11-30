@@ -21,7 +21,24 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Sync pages and post next item to LinkedIn
+      - name: Sync pages and generate AI 3D visual
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SITE_URL: https://kvaornux.com
+        run: node scripts/linkedin-autopost.mjs prepare
+
+      - name: Commit generated AI visual so /api/og can read it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/linkedin-queue.json public/assets/linkedin-ai
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: prepare daily AI visual for linkedin"
+            git push
+          fi
+
+      - name: Post next item to LinkedIn via Make.com
         env:
           MAKE_LINKEDIN_WEBHOOK_URL: ${{ secrets.MAKE_LINKEDIN_WEBHOOK_URL }}
           SITE_URL: https://kvaornux.com
