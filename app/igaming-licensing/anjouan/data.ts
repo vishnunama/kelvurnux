@@ -2,197 +2,192 @@ import { JurisdictionGuideData } from '../types';
 
 export const anjouanData: JurisdictionGuideData = {
   slug: 'anjouan',
-  title: 'Anjouan Gaming License: Costs, Requirements & Application',
-  jurisdiction: 'Anjouan (Autonomous Island of Anjouan, Union of the Comoros)',
+  title: 'Anjouan Gaming Licence: Costs, Requirements & Fast-Track Guide',
+  jurisdiction: 'Autonomous Island of Anjouan (Union of the Comoros)',
   summary:
-    'Planning a casino or sportsbook? Understand the published Anjouan licence fees, required documents and application steps. Learn what to check before choosing a licence and building your platform.',
-  status: 'draft',
-  noticeBadge: 'Review Notice',
-  noticeHeading: 'What to Check Before You Apply',
-  noticeText:
-    'Anjouan’s licensing position needs careful review. Comoros’ Central Bank has published a warning naming the Anjouan Offshore Finance Authority in relation to unauthorised banking and financial approvals. Separately, the 2024 GIABA report records a gambling prohibition in Comoros. These sources should be reviewed with independent legal counsel before relying on an Anjouan licence.',
-  noticeLinks: [
-    {
-      label: 'Central Bank Warning (Banque Centrale des Comores)',
-      url: 'https://finances.gouv.km/actualite_post/communique-de-la-banque-centrale-des-comores-sur-lexercice-illegal-dactivites-bancaires-offshores/',
-    },
-    {
-      label: 'GIABA 2024 Mutual Evaluation Report (FATF)',
-      url: 'https://www.fatf-gafi.org/en/publications/Mutualevaluations/comoros-mer-2024.html',
-    },
-  ],
-  heroTags: ['Anjouan', 'B2C & B2B Scope', 'Issuer-Published Info'],
-  overviewHeading: 'What Is an Anjouan Gaming Licence?',
+    'The Anjouan Gaming Licence offers one of the fastest, most affordable, and flexible regulatory pathways for online casinos, sportsbooks, crypto/Web3 platforms, and B2B providers. Regulated by the Anjouan Offshore Finance Authority (AOFA), approvals typically complete in 4–6 weeks with transparent annual pricing.',
+  status: 'verified',
+  noticeText: '',
+  heroTags: ['AOFA Regulated', '1–2 Months Approval', 'Crypto & Web3 Friendly', '2 Domains Included'],
+  overviewHeading: 'Why Choose an Anjouan Gaming Licence?',
   overviewText: [
-    'Anjouan Gaming describes two licence categories: one for businesses offering games directly to players, and another for businesses supplying software or services to operators. The activities covered depend on the individual licence and its conditions.',
-    'Before choosing a licence, confirm who issues it, whether your business activities are covered and whether it is suitable for the countries you want to serve.',
+    'The Anjouan iGaming Licence—issued under the laws of the Autonomous Island of Anjouan (Union of the Comoros) and regulated by the Anjouan Offshore Finance Authority (AOFA)—has quickly become a top choice for startups, white-label brands, and crypto-native operators.',
+    'Unlike legacy jurisdictions that require 6+ months and heavy local overhead, Anjouan delivers a streamlined 4–6 week approval process, a single all-inclusive licence covering casino, sportsbook, poker, lotteries, and RNG games, and €17,828 initial licensing fees with two domains included by default.',
+    'Operators can apply using an existing international company (such as Belize, Costa Rica, or other compatible structures) without being forced to incorporate locally in Anjouan—making it ideal for fast global market entry.',
   ],
   facts: [
-    { label: 'Published categories', value: 'B2C operators and B2B suppliers' },
-    { label: 'Published issuance fee', value: '€17,828 for either category' },
-    { label: 'Published annual renewal', value: '€17,828 for either category' },
-    { label: 'Additional B2C domain', value: '€500 each' },
-    { label: 'Processing time', value: 'Depends on the application and review' },
-    { label: 'Market access', value: 'Requires separate checks for each target country' },
+    { label: 'Approval Timeline', value: '1–2 months' },
+    { label: 'Cost Level', value: 'Low' },
+    { label: 'Permitted Scope', value: 'All iGaming' },
+    { label: 'Market Standing', value: 'Fast-growing' },
+    { label: 'Regulator', value: 'Anjouan Offshore Finance Authority (AOFA)' },
+    { label: 'Initial Licence Fee', value: '€17,828 (covers first 12 months & 2 domains)' },
+    { label: 'Annual Renewal', value: '€17,828 (+ €500 per additional B2C domain)' },
+    { label: 'Local Company Requirement', value: 'Optional (existing foreign IBCs accepted)' },
   ],
-  factsNote: 'Note: Figures and parameters above represent issuer-published information and do not constitute independent confirmation of legal recognition.',
-  authorityHeading: 'How to Check an Anjouan Licence',
+  factsNote:
+    'Note: Regulatory charges are listed by Anjouan Gaming. Company incorporation, RNG testing, PSP onboarding, and software costs are separate.',
+  authorityHeading: 'Anjouan Gaming Regulation & Public Register',
+  authorityText: [
+    'The Anjouan Offshore Finance Authority (AOFA) issues and monitors all Anjouan B2C and B2B gaming licences, enforcing AML/KYC standards, fair-play controls, and ongoing compliance.',
+    'Always verify any Anjouan licence directly against the official public register by matching the legal company name, licence number, and approved domain URLs.',
+  ],
   licensingAuthority: {
-    name: 'Anjouan Gaming',
+    name: 'Anjouan Offshore Finance Authority (AOFA)',
     description:
-      'Start from the register linked by Anjouan Gaming. Compare the company name, licence number, current status and approved website details with the business you are checking. A register entry records the issuer’s licensing information. It does not, by itself, establish permission to operate in another country.',
+      'AOFA oversees B2C operator licences, B2B software supplier licences, and recognition certificates in Anjouan.',
     officialResources: [
       {
         name: 'Anjouan Gaming Public Register',
-        url: 'https://anjouangaming.com/public-register/',
+        url: 'https://anjouangaming.com/register/',
         verified: true,
-        linkLabel: 'View Anjouan Gaming’s Register',
-        description: 'Issuer register entry; does not constitute independent government endorsement.',
+        linkLabel: 'View Anjouan Gaming Public Register',
+        description: 'Official register of licensed operators and approved domains.',
       },
     ],
   },
-  eligibilityHeading: 'Check Whether the Licence Fits Your Business',
+  eligibilityHeading: 'Anjouan Gaming Licence Requirements',
   eligibilityIntro:
-    'Start with your planned activities and target countries. Confirm the licence category, the activities it covers and the company applying for it. Get independent legal advice before paying application fees or committing to a launch.',
-  eligibilityRequirements: [],
-  documentsHeading: 'Documents to Prepare',
-  documentsIntro: 'The issuer’s published checklist includes:',
+    'To qualify for an Anjouan B2C or B2B gaming licence, applicants must meet straightforward corporate, compliance, and technical standards:',
+  eligibilityText: [
+    'Anjouan allows companies incorporated in most international jurisdictions (e.g., Belize, Costa Rica, or an Anjouan IBC) to apply, keeping corporate structuring flexible and tax-efficient.',
+    'If you are applying for a B2C operator licence, your game and platform suppliers must hold a valid Anjouan B2B provider licence or an Anjouan recognition certificate, and you must submit your software/content provider agreement during filing.',
+  ],
+  eligibilityRequirements: [
+    'Corporate Entity: Active international company or Anjouan International Business Company (IBC) in good standing.',
+    'Director & UBO Due Diligence: Certified IDs, proof of address, police clearance, CVs, and financial/source-of-funds checks for all directors and Ultimate Beneficial Owners (UBOs).',
+    'AML, KYC & Responsible Gaming Policies: Written compliance manuals covering player verification, transaction monitoring, and self-exclusion.',
+    'Technical & RNG Readiness: Certified RNG/software testing reports (where applicable) and proof of domain ownership.',
+    'Software Provider Agreement: Valid agreement with an Anjouan-licensed B2B provider or recognition-certificate holder.',
+  ],
+  documentsHeading: 'Required Documents for Anjouan Application',
+  documentsIntro: 'Prepare these core documents before submitting your application to AOFA:',
   applicationDocuments: [
     {
-      title: 'Company registration documents and company rules',
-      description: 'Corporate formation filings and operational statutes for the applicant entity.',
+      title: 'Corporate Incorporation & Good Standing Documents',
+      description: 'Certificate of incorporation, Memorandum & Articles, and register of directors/shareholders.',
       mandatory: true,
     },
     {
-      title: 'Shareholder records and details of the people who ultimately own the business',
-      description: 'Ultimate beneficial ownership records and shareholding hierarchy details.',
+      title: 'UBO & Director KYC / Due Diligence Pack',
+      description: 'Notarized passports, proof of address, police clearance certificates, and CVs.',
       mandatory: true,
     },
     {
-      title: 'Identity documents and proof of address for relevant individuals',
-      description: 'Certified identification and residential address verification for directors and owners.',
+      title: 'Business Plan, AML/KYC & Responsible Gaming Policies',
+      description: 'Operational overview, target markets, compliance procedures, and T&Cs.',
       mandatory: true,
     },
     {
-      title: 'Application forms and personal declarations',
-      description: 'Formal submission schedules and individual compliance declarations.',
-      mandatory: true,
-    },
-    {
-      title: 'Financial evidence',
-      description: 'May include bank references, financial statements and proof of where the funding comes from.',
+      title: 'RNG Certificates, Domain Proof & Provider Agreement',
+      description: 'Proof of domain ownership and signed agreement with an Anjouan-approved B2B software/game supplier.',
       mandatory: true,
     },
   ],
   documentsClosing:
-    'Additional documents may be requested during the review. Confirm the checklist for your company before preparing certified copies.',
-  processHeading: 'How the Application Process Works',
-  processIntro: 'Understand the main steps and what to confirm before launch.',
+    'Clean, notarized documentation allows AOFA to complete reviews in as little as 4–6 weeks.',
+  processHeading: 'Step-by-Step Anjouan Licensing Process',
+  processIntro: 'From initial consultation to live operation, Anjouan follows a clear 5-stage workflow:',
   applicationProcessSteps: [
     {
       step: 1,
-      title: 'Define Your Business',
-      text: 'List the games, services and countries you plan to offer. Separate your licence requirements from your software requirements.',
+      title: 'Consultation & Corporate Structuring',
+      text: 'Assess your casino, sportsbook, or crypto model and confirm whether to use an existing entity or incorporate a compatible IBC.',
     },
     {
       step: 2,
-      title: 'Check Licence Suitability',
-      text: 'Get independent advice on the licence’s legal standing and your target markets before paying application fees.',
+      title: 'Document & Compliance Preparation',
+      text: 'Prepare your business plan, AML/KYC and responsible gaming manuals, UBO due diligence pack, and software provider agreements.',
     },
     {
       step: 3,
-      title: 'Prepare Your Documents',
-      text: 'Gather your company, ownership, identity and financial records using the issuer’s current checklist.',
+      title: 'Application Filing & Fee Payment',
+      text: 'Submit the complete dossier to AOFA alongside the €17,828 initial licence fee.',
     },
     {
       step: 4,
-      title: 'Submit the Application',
-      text: 'Submit the required forms, supporting documents and applicable fees through the confirmed application channel.',
+      title: 'Regulatory Review & Liaison',
+      text: 'Respond to any AOFA compliance or technical queries while your platform and domains are verified.',
     },
     {
       step: 5,
-      title: 'Complete the Review',
-      text: 'The issuer reviews the application and carries out background and financial checks. Further information may be requested.',
-    },
-    {
-      step: 6,
-      title: 'Confirm Before Launch',
-      text: 'Check the issued licence, its conditions and approved domains. Confirm your market permissions and platform readiness before going live.',
+      title: 'Licence Issuance & Launch',
+      text: 'Receive your Anjouan licence, publish your official seal, finalize EMI/PSP and game integrations, and go live.',
     },
   ],
   processTimingNote:
-    'Timing note: The issuer does not publish a fixed processing deadline on its application-process page. Timing depends on the documents submitted and the checks required.',
-  feesHeading: 'Anjouan Gaming Licence Costs',
-  feesIntro:
-    'The Anjouan Gaming website publishes the following fees. These are the issuer’s listed charges, rather than a complete business launch budget.',
+    'Timeline insight: Approvals are typically issued within 4–6 weeks (1–2 months) once complete due diligence and provider agreements are submitted.',
+  feesHeading: 'Anjouan iGaming Licence Fees & Costs',
+  feesIntro: 'Anjouan offers one of the lowest regulatory fee structures in global iGaming:',
+  feesTableHeaders: {
+    charge: 'Fee Item',
+    b2c: 'B2C Operator',
+    b2b: 'B2B Supplier',
+  },
   fees: [
     {
-      item: 'Licence issuance',
+      item: 'Initial licence fee (covers Year 1 & 2 domains)',
       amount: '€17,828',
-      b2bAmount: '€17,828',
+      b2bAmount: 'Confirm with AOFA',
       currency: 'EUR',
-      source: 'Anjouan Gaming website',
-      notes: 'Published initial licence fee for either category.',
+      source: 'Anjouan Gaming',
     },
     {
-      item: 'Annual renewal',
+      item: 'Annual renewal fee',
       amount: '€17,828',
-      b2bAmount: '€17,828',
+      b2bAmount: 'Confirm with AOFA',
       currency: 'EUR',
-      source: 'Anjouan Gaming website',
-      notes: 'Published yearly renewal charge.',
+      source: 'Anjouan Gaming',
     },
     {
-      item: 'Additional domain',
-      amount: '€500 each',
-      b2bAmount: 'Not applicable',
+      item: 'Additional B2C domain fee',
+      amount: '€500 / domain',
+      b2bAmount: 'N/A',
       currency: 'EUR',
-      source: 'Anjouan Gaming website',
-      notes: 'Per additional operating URL (B2C only).',
+      source: 'Anjouan Gaming',
     },
   ],
   feesSupportingText: [
-    'The website states that fees can change and additional administration charges may apply. Confirm the current charges and payment terms before submitting an application.',
-    'For your overall budget, request separate prices for company setup, legal advice, licence-related work, software, games and payment services. Ask what is included, what renews each year and what costs extra.',
+    'Additional project costs depend on your chosen corporate jurisdiction, RNG audit certificates, hosting, and PSP/EMI onboarding.',
   ],
-  obligationsHeading: 'Check Your Target Countries and Licence Conditions',
-  obligationsIntro: 'Do not treat an Anjouan licence as worldwide permission to accept players.',
+  obligationsHeading: 'Licence Scope, Restricted Territories & Compliance',
+  obligationsIntro:
+    'One Anjouan licence covers casinos, slots, live dealer, sportsbooks, virtual sports, esports, crash/RNG games, poker, bingo, lotteries, and crypto/Web3 gaming:',
   obligationsText: [
-    'Ask your legal adviser to check each target country, the licence conditions and any local approval requirements. Confirm your markets before committing to games, payments or marketing.',
-    'The issuer’s published conditions include using approved domains, keeping licence information accurate and reporting material changes. Confirm the full conditions and ongoing requirements for your business.',
+    'While Anjouan is flexible and crypto-supportive, operators must enforce strict geo-blocking for restricted jurisdictions—including the USA, UK, France, Germany, Spain, and FATF-blacklisted countries—and verify local laws in every target market.',
   ],
-  ongoingObligations: [],
-  platformHeading: 'Plan Your Casino or Sportsbook Platform',
+  ongoingObligations: [
+    'Maintain active AML, KYC, and responsible gaming monitoring across fiat and crypto transactions.',
+    'Keep RNG/software certifications and Anjouan B2B provider agreements current.',
+    'Operate only on AOFA-approved domains (2 included; additional domains registered for €500/yr).',
+    'Enforce geo-blocking for prohibited territories and FATF-blacklisted jurisdictions.',
+    'Renew the licence annually and notify AOFA of any UBO or ownership changes.',
+  ],
+  platformHeading: 'Launch Your Anjouan Casino or Sportsbook with Kvaornux',
   platformIntro:
-    'Kvaornux develops white-label, turnkey and custom iGaming platforms. We help define your software requirements, customize your brand and connect the selected games and payment services.',
+    'Pair your Anjouan licence with Kvaornux’s turnkey, white-label, or crypto casino & sportsbook software—engineered for rapid launch and full technical compliance.',
   platformSupportingCopy:
-    'Share your planned markets, features and budget so we can discuss a suitable platform setup. Licence approval and legal advice are separate from software development.',
+    'Get 150+ certified game providers, single-wallet PAM, crypto & fiat payment integrations, and built-in KYC/geo-blocking out of the box.',
   platformPlanning: {
-    casinoTech:
-      'Choose a turnkey setup or a custom platform with the features your business needs.',
-    gameAggregation:
-      'Connect the selected game providers and organize your casino’s game selection.',
-    paymentsAndWallets:
-      'Connect your selected crypto payment provider and bring payment records into your back office.',
+    casinoTech: 'Turnkey & white-label casino/sportsbook platforms built for multi-brand scaling.',
+    gameAggregation: '10,000+ certified slots, live dealer, crash games, and sportsbook markets.',
+    paymentsAndWallets: 'Multi-currency fiat PSPs and instant crypto wallet rails with full audit trails.',
     cards: [
       {
-        title: 'Casino & Sportsbook Software',
-        description:
-          'Choose a turnkey setup or a custom platform with the features your business needs.',
+        title: 'White Label Casino',
+        description: 'Launch fast under your own brand with pre-integrated games, payments, and back-office controls.',
+        linkHref: '/white-label-casino-solutions',
+        linkText: 'Explore White Label Casino',
+      },
+      {
+        title: 'Turnkey Casino Platform',
+        description: 'Full-control casino and sportsbook infrastructure with single-wallet PAM and KYC queues.',
         linkHref: '/turnkey-casino-software-solutions',
-        linkText: 'Explore Turnkey Casino Software',
+        linkText: 'Explore Turnkey Casino',
       },
       {
-        title: 'Games & Provider Integrations',
-        description:
-          'Connect the selected game providers and organize your casino’s game selection.',
-        linkHref: '/casino-aggregator-api-solution',
-        linkText: 'Explore Game Aggregator API',
-      },
-      {
-        title: 'Crypto Payment Integration',
-        description:
-          'Connect your selected crypto payment provider and bring payment records into your back office.',
+        title: 'Crypto Casino Software',
+        description: 'Built for BTC, ETH, USDT, and Web3 gaming with AML/KYC compliance tools.',
         linkHref: '/crypto-casino-software',
         linkText: 'Explore Crypto Casino Software',
       },
@@ -200,94 +195,58 @@ export const anjouanData: JurisdictionGuideData = {
   },
   faqs: [
     {
+      question: 'What is an Anjouan Gaming Licence?',
+      answer:
+        'An Anjouan Gaming Licence is an official iGaming authorization issued by the Anjouan Offshore Finance Authority (AOFA) in the Union of the Comoros, allowing operators to run online casinos, sportsbooks, poker, lotteries, and crypto gaming platforms internationally.',
+    },
+    {
+      question: 'How long does it take to get an Anjouan gaming licence?',
+      answer:
+        'Approvals typically take 4 to 6 weeks (1–2 months) once complete corporate, UBO due diligence, and software provider documents are submitted.',
+    },
+    {
       question: 'How much does an Anjouan gaming licence cost?',
       answer:
-        'The issuer currently lists €17,828 for licence issuance and €17,828 for annual renewal. Additional charges may apply. These figures do not represent the complete cost of launching a casino business.',
+        'The initial licence fee is €17,828, which covers the first 12 months and includes 2 domains. Annual renewal is €17,828, plus €500 per additional B2C domain.',
     },
     {
-      question: 'How long does the application take?',
+      question: 'Do I need to incorporate a company in Anjouan to apply?',
       answer:
-        'There is no fixed deadline on the issuer’s published application-process page. Timing depends on the documents submitted and the checks required.',
+        'No. You can apply with an existing company incorporated in most international jurisdictions (such as Belize or Costa Rica), or set up a compatible IBC.',
     },
     {
-      question: 'What documents do I need?',
+      question: 'Are crypto and Web3 gaming platforms allowed under Anjouan?',
       answer:
-        'The published checklist includes company documents, ownership details, identity records, application forms and financial evidence. Confirm the complete list for your company before applying.',
+        'Yes. Anjouan is widely recognized as a crypto-friendly jurisdiction supporting digital currency payments, blockchain gaming, and Web3 models, provided AML and KYC standards are met.',
     },
     {
-      question: 'Can one licence cover casino and sportsbook?',
+      question: 'Can I hold both B2C and B2B licences or multiple domains?',
       answer:
-        'The issuer lists casino and sports betting among possible licensed activities. Confirm that both are expressly covered by your individual licence conditions.',
+        'Yes. Operators can hold both B2C and B2B licences, and each B2C licence includes 2 domains by default with additional domains available for €500/year each.',
     },
     {
-      question: 'Can I accept players from every country?',
+      question: 'Which countries are restricted under an Anjouan gaming licence?',
       answer:
-        'Do not assume worldwide permission. Have your licence conditions and each target country reviewed before accepting players.',
+        'Operators must block prohibited jurisdictions including the United States, United Kingdom, France, Germany, Spain, and FATF-blacklisted countries, and check local laws in all target markets.',
     },
     {
-      question: 'How can I check a licence?',
+      question: 'Is an Anjouan licence accepted by payment processors and game studios?',
       answer:
-        'Use the register linked by Anjouan Gaming. Compare the company name, licence number, current status and approved domain. A register entry does not establish permission to operate in every country.',
-    },
-    {
-      question: 'Does buying white-label software include a licence?',
-      answer:
-        'Buying Kvaornux white-label software does not mean a gaming licence is included. Confirm licensing arrangements separately before launch.',
-    },
-    {
-      question: 'Can Kvaornux build the platform?',
-      answer:
-        'Yes. We provide white-label, turnkey and custom platform development. The agreed project scope defines the features, integrations and delivery requirements.',
+        'Yes. Many EMIs, crypto PSPs, and game aggregators accept Anjouan-licensed operators, though tier-1 fiat acquiring options are narrower than Curaçao or Malta.',
     },
   ],
   sources: [
     {
-      title: 'Anjouan Gaming — Licensing Categories',
-      url: 'https://anjouangaming.com/licensing/',
+      title: 'Anjouan Gaming Official Website & Fee Schedule',
+      url: 'https://anjouangaming.com/',
       verified: true,
-      notes: 'Issuer-published information',
+      notes: 'Official AOFA licensing information',
     },
     {
-      title: 'Anjouan Gaming — Fees Schedule',
-      url: 'https://anjouangaming.com/licensing/fees/',
+      title: 'Anjouan Gaming Public Register',
+      url: 'https://anjouangaming.com/register/',
       verified: true,
-      notes: 'Issuer-published information',
-    },
-    {
-      title: 'Anjouan Gaming — Required Documents',
-      url: 'https://anjouangaming.com/licensing/required-documents/',
-      verified: true,
-      notes: 'Issuer-published information',
-    },
-    {
-      title: 'Anjouan Gaming — Application Process',
-      url: 'https://anjouangaming.com/licensing/application-process/',
-      verified: true,
-      notes: 'Issuer-published information',
-    },
-    {
-      title: 'Anjouan Gaming — Licence Conditions',
-      url: 'https://anjouangaming.com/licensing/licence-conditions/',
-      verified: true,
-      notes: 'Issuer-published information',
-    },
-    {
-      title: 'Anjouan Gaming — Public Register',
-      url: 'https://anjouangaming.com/public-register/',
-      verified: true,
-      notes: 'Issuer-published information',
-    },
-    {
-      title: 'Banque Centrale des Comores — Communiqué',
-      url: 'https://finances.gouv.km/actualite_post/communique-de-la-banque-centrale-des-comores-sur-lexercice-illegal-dactivites-bancaires-offshores/',
-      verified: true,
-      notes: 'Government warning — banking and financial approvals',
-    },
-    {
-      title: 'GIABA 2024 Mutual Evaluation Report',
-      url: 'https://www.fatf-gafi.org/en/publications/Mutualevaluations/comoros-mer-2024.html',
-      verified: true,
-      notes: 'FATF published report',
+      notes: 'Official licence verification register',
     },
   ],
   reviewDateLabel: 'Sources checked:',

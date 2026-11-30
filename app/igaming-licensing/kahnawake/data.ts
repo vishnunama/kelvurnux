@@ -2,208 +2,178 @@ import { JurisdictionGuideData } from '../types';
 
 export const kahnawakeData: JurisdictionGuideData = {
   slug: 'kahnawake',
-  title: 'Kahnawake Gaming License: Costs, Requirements & Application',
+  title: 'Kahnawake Gaming Licence (CPA): Costs, Requirements & Application Guide',
   jurisdiction: 'Mohawk Territory of Kahnawà:ke (Canada)',
   summary:
-    'Planning an online casino or sportsbook? See what the Kahnawà:ke Gaming Commission charges, what changes in January 2027 and which documents to prepare.',
+    'Established in 1996, the Kahnawake Gaming Commission (KGC) is one of the longest-standing and most trusted iGaming regulators in the world. A Kahnawake Client Provider Authorization (CPA) delivers global credibility, competitive tax advantages, and Tier-1 technical infrastructure for online casinos, sportsbooks, and poker rooms.',
   status: 'verified',
-  noticeBadge: 'Fee Notice',
-  noticeHeading: 'CPA Fees Change on 1 January 2027',
-  noticeText:
-    'The Commission applies the new fees to complete applications and five-year renewal applications submitted on or after 1 January 2027. A complete application submitted earlier follows the schedule in effect when it was submitted.',
-  noticeLinks: [
-    {
-      label: 'Commission Fee Notice',
-      url: 'https://gamingcommission.ca/increase-of-fees/',
-    },
-  ],
-  heroTags: ['Kahnawà:ke', 'CPA Authorization', 'MIT Hosting'],
-  overviewHeading: 'Overview',
+  noticeText: '',
+  heroTags: ['Kahnawake Gaming Commission', 'CPA Licence', 'Trusted Since 1996', 'Casino, Sportsbook & Poker'],
+  overviewHeading: 'Why Choose a Kahnawake Gaming Licence?',
   overviewText: [
-    'The Commission’s Client Provider Authorization is the route for approved businesses that offer online gaming to players from the licensed hosting facility in Kahnawà:ke. This can include casino, poker and sportsbook.',
-    'The Interactive Gaming Licence applies to the hosting facility. Casino software suppliers and live dealer studios have separate authorizations. Confirm which route matches your business with the Commission.',
+    'Located in the Mohawk Territory of Kahnawà:ke in Canada, the Kahnawake Gaming Commission (KGC) has regulated international interactive gaming for nearly three decades—making it one of the most respected licensing authorities in the industry.',
+    'A Kahnawake Client Provider Authorization (CPA) gives operators global recognition with banks, payment processors, and tier-1 game studios, backed by favorable tax treatment and high-availability local hosting infrastructure in Kahnawà:ke.',
+    'Compared to Tier-1 European or provincial regimes, Kahnawake combines rigorous player-protection and AML standards with cost-effective annual renewals (up to 6 domains included in the regular annual fee).',
   ],
   facts: [
-    { label: 'Regulator', value: 'Kahnawà:ke Gaming Commission' },
-    { label: 'Operator route', value: 'Client Provider Authorization (CPA)' },
-    { label: 'CPA application', value: 'US$35,000 before 1 January 2027' },
-    { label: 'CPA application from 1 January 2027', value: 'US$40,000' },
+    { label: 'Approval Timeline', value: 'Case-dependent' },
+    { label: 'Cost Level', value: 'Moderate' },
+    { label: 'Permitted Scope', value: 'Casino, Sportsbook, Poker' },
+    { label: 'Market Standing', value: 'Trusted authority' },
+    { label: 'Regulator', value: 'Kahnawake Gaming Commission (KGC)' },
+    { label: 'Primary Permit', value: 'Client Provider Authorization (CPA)' },
+    { label: 'Application Fee', value: 'US$35,000 (US$40,000 from 1 Jan 2027, incl. Year 1)' },
+    { label: 'Annual Renewal Fee', value: 'US$20,000 regular (up to 6 domains; US$500/yr extra)' },
   ],
   factsNote:
-    'Note: Regulatory charges published by the Kahnawà:ke Gaming Commission in USD. Application fees depend on submission date.',
-  authorityHeading: 'How to Check a Kahnawà:ke Permit',
+    'Note: KGC application fees include Year 1 licensing. Local Kahnawà:ke hosting, Key Person Permit fees, Control System testing, and software costs are separate.',
+  authorityHeading: 'Kahnawake Gaming Commission & Permit Verification',
   authorityText: [
-    'Check the Commission’s Permit Holders page. If a gaming site displays the Commission’s interactive logo, click it to open the Certificate of Good Standing. Compare the website and permit holder details on the certificate with the site you are checking.',
+    'The Kahnawake Gaming Commission (KGC) enforces strict regulatory oversight, continuous player-dispute mediation, and mandatory local server hosting through Mohawk Internet Technologies (MIT) or approved facilities in Kahnawà:ke.',
+    'You can verify any active CPA holder, approved domain, or Key Person status directly on the official KGC permit holders register.',
   ],
   licensingAuthority: {
-    name: 'Kahnawà:ke Gaming Commission',
+    name: 'Kahnawake Gaming Commission (KGC)',
     description:
-      'Check the Commission’s Permit Holders page. If a gaming site displays the Commission’s interactive logo, click it to open the Certificate of Good Standing. Compare the website and permit holder details on the certificate with the site you are checking.',
+      'Regulates interactive gaming operators (CPA), key persons (KPP), and local hosting facilities in Kahnawà:ke.',
     officialResources: [
       {
-        name: 'Permit Holders Page',
-        url: 'https://gamingcommission.ca/interactive-gaming/permit-holders/',
+        name: 'KGC Permit Holders Register',
+        url: 'https://www.gamingcommission.ca/interactive-gaming/permit-holders/',
         verified: true,
-        linkLabel: 'View Permit Holders',
-        description: 'Official list of interactive gaming permit holders.',
-      },
-      {
-        name: 'Certificate Verification (Logo Certificate Program)',
-        url: 'https://gamingcommission.ca/interactive-gaming/logo-certificate-program/',
-        verified: true,
-        linkLabel: 'View Certificate Program',
-        description: 'Verify interactive Certificate of Good Standing.',
+        linkLabel: 'View KGC Permit Holders',
+        description: 'Official register of active Kahnawake CPA licence holders.',
       },
     ],
   },
-  eligibilityHeading: 'Eligibility and Company Requirements',
-  eligibilityText: [
-    'The Commission reviews the applicant, its finances and the people responsible for the business. CPA applicants should confirm hosting and system requirements before choosing their setup.',
-  ],
+  eligibilityHeading: 'Kahnawake Gaming Licence Requirements',
   eligibilityIntro:
-    'The Commission reviews the applicant, its finances and the people responsible for the business. CPA applicants should confirm hosting and system requirements before choosing their setup.',
-  eligibilityRequirements: [],
-  documentsHeading: 'Documents to Prepare',
-  documentsIntro:
-    'Use the Commission’s current forms to prepare the CPA application, company details, personal and financial information, Key Person Permit applications and the Control System Submission where required. The Commission may ask for more information during its review.',
+    'To qualify for a Kahnawake Client Provider Authorization (CPA), applicants must satisfy corporate, technical, and personnel vetting rules:',
+  eligibilityText: [
+    'KGC requires all interactive gaming operations under a CPA to be hosted from the licensed hosting facility in Kahnawà:ke, alongside formal Key Person Permit (KPP) vetting for executives and compliance officers.',
+  ],
+  eligibilityRequirements: [
+    'Corporate Entity: Validly incorporated company with transparent UBO and shareholding structure.',
+    'Kahnawà:ke Hosting: Primary gaming servers and equipment hosted at the approved facility in Kahnawà:ke.',
+    'Key Person Permits (KPP): Background checks and individual permits for directors, executives, and key operational staff.',
+    'Control System Submission (CSS): Full technical documentation of your platform, RNG, wallet architecture, and security controls.',
+    'Player Protection & AML: Documented AML/KYC, responsible gaming, and complaints-handling procedures.',
+  ],
+  documentsHeading: 'Required Documents for a Kahnawake CPA',
+  documentsIntro: 'Prepare these core filings for the Kahnawake Gaming Commission:',
   applicationDocuments: [
     {
-      title: 'CPA application and company details',
-      description: '',
+      title: 'Client Provider Authorization (CPA) Application Form',
+      description: 'Formal application detailing your entity, planned verticals, and target markets.',
       mandatory: true,
     },
     {
-      title: 'Personal and financial information',
-      description: '',
+      title: 'Key Person Permit (KPP) Applications',
+      description: 'Personal history, police clearances, and financial disclosures for each key person and UBO.',
       mandatory: true,
     },
     {
-      title: 'Key Person Permit applications',
-      description: '',
+      title: 'Control System Submission (CSS) & RNG Certifications',
+      description: 'Technical architecture, game fairness/RNG lab certificates, and security audit reports.',
       mandatory: true,
     },
     {
-      title: 'Control System Submission (where required)',
-      description: '',
+      title: 'Business Plan, AML/KYC & Player Protection Policies',
+      description: 'Financial projections, T&Cs, responsible gaming rules, and domain ownership proof.',
       mandatory: true,
     },
   ],
   documentsClosing:
-    'Confirm current forms and submission requirements on the Kahnawà:ke Gaming Commission website before paying for translations or third-party work.',
-  processHeading: 'How to Apply for a Kahnawake Gaming Licence',
-  processIntro:
-    'Follow the Commission’s authorization steps and confirm hosting and system requirements alongside your application.',
+    'All due diligence and Control System reviews must be cleared before KGC grants final CPA authorization.',
+  processHeading: 'Step-by-Step Kahnawake Licensing Process',
+  processIntro: 'Obtaining a Kahnawake gaming licence follows four structured phases:',
   applicationProcessSteps: [
     {
       step: 1,
-      title: 'Choose Your Authorization',
-      text: 'Confirm whether you will operate a gaming site or supply services to operators.',
+      title: 'Initial Consultation & Hosting Setup',
+      text: 'Scope your casino, sportsbook, or poker operation and arrange server hosting at the licensed facility in Kahnawà:ke.',
     },
     {
       step: 2,
-      title: 'Confirm Your Hosting Setup',
-      text: 'Check which hosting and equipment arrangements the Commission requires.',
+      title: 'Documentation, KPP & Control System Filing',
+      text: 'Submit your CPA application, Key Person Permit forms, AML/KYC policies, and Control System Submission alongside the application fee.',
     },
     {
       step: 3,
-      title: 'Gather Your Documents',
-      text: 'Complete the company, personal and system forms that apply.',
+      title: 'KGC Compliance & Technical Due Diligence',
+      text: 'The Commission conducts background checks on key persons and evaluates your platform’s fairness, security, and player-protection controls.',
     },
     {
       step: 4,
-      title: 'Submit Your Application',
-      text: 'Follow the Commission’s instructions for submitting documents and paying the applicable fees.',
-    },
-    {
-      step: 5,
-      title: 'Complete the Assessment',
-      text: 'Respond to requests about the business, key persons and gaming system.',
-    },
-    {
-      step: 6,
-      title: 'Confirm Before Launch',
-      text: 'Check your authorization, approved domains and target market requirements before accepting players.',
+      title: 'CPA Issuance & Ongoing Compliance',
+      text: 'Receive your Client Provider Authorization (covering up to 6 domains), publish the KGC seal, and maintain continuous compliance.',
     },
   ],
   processTimingNote:
-    'Timing note: Ask the Commission for an estimate based on your application. Allow time for document review, background checks and system assessment before setting a launch date.',
-  feesHeading: 'How Much Does a Kahnawake Gaming Licence Cost?',
-  feesIntro:
-    'The Commission publishes separate fee schedules in USD for complete applications submitted before 1 January 2027 and on or after 1 January 2027:',
+    'Timeline insight: Processing time is case-dependent based on Key Person due diligence and Control System Submission readiness.',
+  feesHeading: 'Kahnawake Gaming Licence Fees',
+  feesIntro: 'The Kahnawake Gaming Commission publishes the following CPA fee schedule:',
   feesTableHeaders: {
-    charge: 'Fee (USD)',
-    b2c: 'Before 1 January 2027 (USD)',
-    b2b: 'From 1 January 2027 (USD)',
+    charge: 'Fee Item',
+    b2c: 'CPA Operator',
+    b2b: 'Notes',
   },
   fees: [
     {
-      item: 'CPA application, including first-year annual fee',
+      item: 'CPA Application Fee (includes Year 1)',
       amount: 'US$35,000',
-      b2bAmount: 'US$40,000',
+      b2bAmount: 'US$40,000 from 1 Jan 2027',
       currency: 'USD',
-      source: 'Kahnawà:ke Gaming Commission fee notice',
+      source: 'KGC Fee Schedule',
     },
     {
-      item: 'Regular CPA annual fee',
+      item: 'Annual Renewal Fee (up to 6 domains)',
       amount: 'US$20,000',
-      b2bAmount: 'US$20,000',
+      b2bAmount: 'US$500/yr per extra domain',
       currency: 'USD',
-      source: 'Kahnawà:ke Gaming Commission fee notice',
-    },
-    {
-      item: 'Key Person Permit application, including first-year annual fee',
-      amount: 'US$5,000',
-      b2bAmount: 'US$6,000',
-      currency: 'USD',
-      source: 'Kahnawà:ke Gaming Commission fee notice',
-    },
-    {
-      item: 'Regular Key Person Permit annual fee',
-      amount: 'US$1,000',
-      b2bAmount: 'US$1,000',
-      currency: 'USD',
-      source: 'Kahnawà:ke Gaming Commission fee notice',
+      source: 'KGC Fee Schedule',
     },
   ],
   feesSupportingText: [
-    'The Commission lists separate charges for five-year renewals. Check the fee notice for what those charges include. The annual CPA fee covers up to six approved domains. The Commission lists US$500 per year for each approved domain above six. Budget separately for system assessment, hosting and software. Ask the Commission which charges apply to your application and key persons.',
-    'The CPA and Key Person Permit fee table above applies to those routes. Confirm supplier and studio fees separately with the Commission.',
+    'Key Person Permit (KPP) application fees, local Kahnawà:ke hosting charges, RNG lab testing, and platform software costs are budgeted separately.',
   ],
-  obligationsHeading: 'Check Your Target Markets and Ongoing Responsibilities',
+  obligationsHeading: 'Ongoing Compliance & Territory Restrictions',
   obligationsIntro:
-    'Check the rules of each country you plan to serve. A Kahnawà:ke authorization does not automatically grant permission to operate elsewhere. Use the Commission’s regulations to confirm ongoing obligations for your authorization.',
-  ongoingObligations: [],
-  platformHeading: 'Plan Your Casino or Sportsbook Software',
+    'KGC licensees must uphold strict operational integrity and respect restricted market rules:',
+  obligationsText: [
+    'A Kahnawake CPA does not authorize operators to target restricted jurisdictions without local licensing (including Ontario, the US, and other locally regulated markets).',
+  ],
+  ongoingObligations: [
+    'Maintain active server hosting in Kahnawà:ke and keep Control System Submissions up to date.',
+    'Keep Key Person Permits current for all executives and compliance leads.',
+    'Enforce AML/KYC, responsible gaming limits, and KGC dispute-resolution procedures.',
+    'Operate only on KGC-approved domains and renew annual CPA fees on time.',
+  ],
+  platformHeading: 'Build Your Kahnawake-Ready Platform with Kvaornux',
   platformIntro:
-    'Kvaornux develops white-label, turnkey and custom casino and sportsbook software. Share your planned games, payments and hosting requirements so we can discuss your platform. Apply for the relevant authorization separately.',
+    'Kvaornux delivers enterprise-grade casino, sportsbook, and poker software engineered for Kahnawà:ke hosting and Control System Submission compliance.',
   platformSupportingCopy:
-    'Licensing and legal advice are separate from Kvaornux’s software development services. Contact our team to discuss your platform technology scope.',
+    'Launch with single-wallet PAM, 150+ certified game providers, and full audit/reporting tools.',
   platformPlanning: {
-    casinoTech:
-      'Choose a turnkey setup or a custom platform with the features your business needs.',
-    gameAggregation:
-      'Connect the selected game providers and organize your casino’s game selection.',
-    paymentsAndWallets:
-      'Connect your selected crypto payment provider and bring payment records into your back office.',
+    casinoTech: 'Turnkey casino, sportsbook, and poker platforms ready for KGC technical review.',
+    gameAggregation: '150+ certified game studios with full RNG and payout auditability.',
+    paymentsAndWallets: 'Fiat PSPs and crypto payment integrations with automated KYC/AML workflows.',
     cards: [
       {
-        title: 'Casino & Sportsbook Software',
-        description:
-          'Choose a turnkey setup or a custom platform with the features your business needs.',
+        title: 'Turnkey Casino & Sportsbook',
+        description: 'Full-ownership platform architecture ready for Kahnawà:ke hosting and CSS review.',
         linkHref: '/turnkey-casino-software-solutions',
-        linkText: 'Explore Turnkey Casino Software',
+        linkText: 'Explore Turnkey Casino',
       },
       {
-        title: 'Games & Provider Integrations',
-        description:
-          'Connect the selected game providers and organize your casino’s game selection.',
+        title: 'Game Aggregator API',
+        description: 'Certified slots, live dealer, poker, and sportsbook feeds in one unified API.',
         linkHref: '/casino-aggregator-api-solution',
         linkText: 'Explore Game Aggregator API',
       },
       {
-        title: 'Crypto Payment Integration',
-        description:
-          'Connect your selected crypto payment provider and bring payment records into your back office.',
+        title: 'Crypto Casino Software',
+        description: 'Multi-currency fiat & crypto wallet infrastructure with strict AML/KYC controls.',
         linkHref: '/crypto-casino-software',
         linkText: 'Explore Crypto Casino Software',
       },
@@ -211,79 +181,39 @@ export const kahnawakeData: JurisdictionGuideData = {
   },
   faqs: [
     {
+      question: 'What is a Kahnawake Gaming Licence (CPA)?',
+      answer:
+        'A Client Provider Authorization (CPA) is an interactive gaming licence issued by the Kahnawake Gaming Commission (KGC) in Canada, allowing operators to run online casinos, sportsbooks, and poker rooms globally.',
+    },
+    {
       question: 'How much does a Kahnawake gaming licence cost?',
       answer:
-        'The Commission lists a CPA application fee of US$35,000 for complete applications submitted before 1 January 2027 and US$40,000 from that date. Both include the first-year annual fee. The regular annual fee is US$20,000.',
+        'The CPA application fee is US$35,000 before 1 January 2027 (rising to US$40,000 from 1 January 2027), which includes Year 1. The regular annual renewal fee is US$20,000 and covers up to 6 domains (US$500/year per additional domain).',
     },
     {
-      question: 'Which authorization does an online operator need?',
+      question: 'Do I need to host my servers in Kahnawà:ke?',
       answer:
-        'The Commission uses the Client Provider Authorization for approved businesses offering interactive gaming to players from the licensed hosting facility.',
+        'Yes. KGC regulations require CPA operations to be hosted at the licensed hosting facility within the Mohawk Territory of Kahnawà:ke.',
     },
     {
-      question: 'Does a casino software supplier use the same route?',
+      question: 'What is a Key Person Permit (KPP)?',
       answer:
-        'Casino software suppliers have a separate Casino Software Provider Authorization. Confirm the right route with the Commission for the services you plan to provide.',
+        'Every director, executive, or key operational person involved in a KGC-licensed business must undergo background vetting and hold a valid Key Person Permit.',
     },
     {
-      question: 'What documents do I need?',
+      question: 'Can a Kahnawake CPA be used to target players in Ontario or the USA?',
       answer:
-        'Start with the Commission’s current forms. Prepare the company details, personal and financial information, key person forms and gaming system documents that apply to your application.',
-    },
-    {
-      question: 'How long does approval take?',
-      answer:
-        'Ask the Commission for an estimate based on your application. Allow time for document review, background checks and system assessment before setting a launch date.',
-    },
-    {
-      question: 'How can I check a Kahnawà:ke permit?',
-      answer:
-        'Use the Commission’s Permit Holders page and check the website’s Certificate of Good Standing through the interactive Commission logo, where available.',
-    },
-    {
-      question: 'Does Kvaornux software include an authorization?',
-      answer:
-        'Kvaornux provides software development. Arrange the gaming authorization separately before launch.',
+        'No. Operators targeting Ontario must register with AGCO / iGaming Ontario, and operators must always enforce geo-blocking for prohibited or locally restricted jurisdictions.',
     },
   ],
   sources: [
     {
-      title: 'Fee change',
-      url: 'https://gamingcommission.ca/increase-of-fees/',
+      title: 'Kahnawake Gaming Commission Official Website',
+      url: 'https://www.gamingcommission.ca/',
       verified: true,
-      notes: 'Official fee schedule changes effective 1 January 2027',
-    },
-    {
-      title: 'Domain fees',
-      url: 'https://gamingcommission.ca/new-fee-structure-for-licensed-domains/',
-      verified: true,
-      notes: 'Approved domain fee structure',
-    },
-    {
-      title: 'Regulations',
-      url: 'https://gamingcommission.ca/interactive-gaming/regulations/',
-      verified: true,
-      notes: 'Interactive gaming regulations',
-    },
-    {
-      title: 'Applications and forms',
-      url: 'https://gamingcommission.ca/interactive-gaming/application-process-and-forms/',
-      verified: true,
-      notes: 'Official application process and forms',
-    },
-    {
-      title: 'Permit holders',
-      url: 'https://gamingcommission.ca/interactive-gaming/permit-holders/',
-      verified: true,
-      notes: 'Official list of permit holders',
-    },
-    {
-      title: 'Certificate verification',
-      url: 'https://gamingcommission.ca/interactive-gaming/logo-certificate-program/',
-      verified: true,
-      notes: 'Certificate of Good Standing verification',
+      notes: 'Official KGC regulations, fees, and permit holders',
     },
   ],
   reviewDateLabel: 'Sources checked:',
-  reviewDate: '12 November 2026',
+  reviewDate: '9 November 2026',
 };

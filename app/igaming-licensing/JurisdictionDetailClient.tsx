@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import {
   ShieldAlert,
   ShieldCheck,
@@ -13,20 +12,11 @@ import {
   ArrowRight,
   HelpCircle,
   Calendar,
-  AlertTriangle,
   Gamepad2,
 } from 'lucide-react';
 import { JurisdictionGuideData } from './types';
 import ContactForm from '@/src/components/contactform/ContactForm';
 import FAQSection from '@/src/components/FAQSection/FAQSection';
-
-const licenseImages: Record<string, string> = {
-  anjouan: '/assets/licensing/anjouan-gaming-license.webp',
-  curacao: '/assets/licensing/curacao-gaming-license.webp',
-  malta: '/assets/licensing/malta-mga-license.webp',
-  kahnawake: '/assets/licensing/kahnawake-license-3d.webp',
-  'isle-of-man': '/assets/licensing/isle-of-man-license-3d.webp',
-};
 
 interface Props {
   data: JurisdictionGuideData;
@@ -34,8 +24,6 @@ interface Props {
 
 export default function JurisdictionDetailClient({ data }: Props) {
   const [activeSection, setActiveSection] = useState<string>('overview');
-
-  const heroBgImage = licenseImages[data.slug] || '/assets/licensing/anjouan-gaming-license.webp';
 
   const factsList = data.facts && data.facts.length >= 4
     ? data.facts.slice(0, 4)
@@ -588,16 +576,8 @@ export default function JurisdictionDetailClient({ data }: Props) {
             </span>
           </nav>
 
-          {/* Hero Banner with 3D License Background */}
+          {/* Hero Banner */}
           <div className="cs-hero-banner">
-            <Image
-              src={heroBgImage}
-              alt={data.title}
-              width={1600}
-              height={520}
-              priority
-              className="cs-hero-banner-bg"
-            />
             <div className="cs-hero-banner-overlay"></div>
             <div className="cs-hero-banner-content">
               <h1 className="cs-hero-title">
@@ -659,36 +639,6 @@ export default function JurisdictionDetailClient({ data }: Props) {
           ========================================================================= */}
       <section className="py-12 bg-[#0b0b0f] relative z-10">
         <div className="max-w-[124rem] mx-auto lg:px-[4.5rem] px-[1.2rem]">
-          {/* Visible Research Pending Notice Banner */}
-          <div className="draft-notice-card">
-            <AlertTriangle className="text-yellow-400 shrink-0 mt-0.5" size={24} />
-            <div>
-              <div className="flex items-center gap-3 mb-1">
-                <span className="draft-badge">{data.noticeBadge || 'Review Draft'}</span>
-                <span className="text-yellow-400 text-sm font-semibold">{data.noticeHeading || 'Verification in Progress'}</span>
-              </div>
-              <p className="text-gray-300 text-sm leading-relaxed m-0">
-                {data.noticeText}
-              </p>
-              {data.noticeLinks && data.noticeLinks.length > 0 && (
-                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
-                  {data.noticeLinks.map((link, idx) => (
-                    <a
-                      key={idx}
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[#00ebaa] hover:underline inline-flex items-center gap-1 font-medium bg-[#00ebaa]/10 px-2.5 py-1 rounded"
-                    >
-                      <span>{link.label}</span>
-                      <ExternalLink size={12} />
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Main Content Sections (Left Side, 8 cols) */}
             <main className="lg:col-span-8 blog-content">
@@ -747,27 +697,29 @@ export default function JurisdictionDetailClient({ data }: Props) {
                   <p className="placeholder-tag">Licensing authority description pending verification.</p>
                 )}
 
-                <div className="glass-card p-6 rounded-xl my-6">
-                  <h4 className="text-white font-semibold text-base mb-3 flex items-center gap-2">
-                    <ExternalLink className="text-[#00ebaa]" size={18} />
-                    <span>Official Resources &amp; Verification Portals</span>
-                  </h4>
-                  <ul className="space-y-2 list-none p-0 m-0">
-                    {data.licensingAuthority.officialResources?.map((resource, idx) => (
-                      <li key={idx} className="flex items-center justify-between text-sm py-2 border-b border-white/5 last:border-none">
-                        <span className="text-gray-300 font-medium">{resource.name}</span>
-                        {resource.verified && resource.url ? (
-                          <a href={resource.url} target="_blank" rel="noopener noreferrer" className="text-[#00ebaa] hover:underline inline-flex items-center gap-1 font-medium">
-                            <span>{resource.linkLabel || 'Visit Official Site'}</span>
-                            <ExternalLink size={14} />
-                          </a>
-                        ) : (
-                          <span className="placeholder-tag">{resource.description || 'Content pending verification'}</span>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                {data.licensingAuthority.officialResources && data.licensingAuthority.officialResources.length > 0 && (
+                  <div className="glass-card p-6 rounded-xl my-6">
+                    <h4 className="text-white font-semibold text-base mb-3 flex items-center gap-2">
+                      <ExternalLink className="text-[#00ebaa]" size={18} />
+                      <span>Official Resources &amp; Verification Portals</span>
+                    </h4>
+                    <ul className="space-y-2 list-none p-0 m-0">
+                      {data.licensingAuthority.officialResources.map((resource, idx) => (
+                        <li key={idx} className="flex items-center justify-between text-sm py-2 border-b border-white/5 last:border-none">
+                          <span className="text-gray-300 font-medium">{resource.name}</span>
+                          {resource.verified && resource.url ? (
+                            <a href={resource.url} target="_blank" rel="noopener noreferrer" className="text-[#00ebaa] hover:underline inline-flex items-center gap-1 font-medium">
+                              <span>{resource.linkLabel || 'Visit Official Site'}</span>
+                              <ExternalLink size={14} />
+                            </a>
+                          ) : (
+                            <span className="placeholder-tag">{resource.description || 'Content pending verification'}</span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </section>
 
               {/* 3. ELIGIBILITY AND COMPANY REQUIREMENTS */}

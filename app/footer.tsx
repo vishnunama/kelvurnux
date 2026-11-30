@@ -142,8 +142,8 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/solutions" className="text-xs md:text-sm text-[#00ebaa] font-medium hover:underline transition-colors duration-300">
-                    All Solutions →
+                  <Link href="/solutions" className="text-xs md:text-sm text-gray-300 hover:text-[#00ebaa] transition-colors duration-300">
+                    All Solutions
                   </Link>
                 </li>
                 <li>
