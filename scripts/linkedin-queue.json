@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:41:54.771Z",
+  "updatedAt": "2026-12-01T06:41:57.274Z",
   "items": [
     {
       "slug": "/about-us",
@@ -7,9 +7,9 @@
       "description": "Learn about Kvaornux, a global B2B iGaming technology provider building platform ecosystems, casino software, sportsbook tech, and game API integrations.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/about-us.png",
       "pageUrl": "https://kvaornux.com/about-us",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.679Z",
-      "postedAt": null,
+      "postedAt": "2026-12-01T06:41:57.274Z",
       "category": "Platform Solution"
     },
     {
