@@ -3,6 +3,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const APP_DIR = path.join(ROOT, "app");
+const PUBLIC_DIR = path.join(ROOT, "public");
 const AI_ASSETS_DIR = path.join(ROOT, "public", "assets", "linkedin-ai");
 const QUEUE_FILE = path.join(ROOT, "scripts", "linkedin-queue.json");
 
@@ -13,6 +14,31 @@ const RAW_BASE_URL =
 const WEBHOOK_URL = process.env.MAKE_LINKEDIN_WEBHOOK_URL || "";
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY || "";
+
+const TOPIC_BANNERS = [
+  { match: "crypto", path: "/assets/features/crypto-casino-white-label-banner.jpg" },
+  { match: "sportsbook", path: "/assets/features/sportsbook-integration-banner.jpg" },
+  { match: "bookmaker", path: "/assets/features/white-label-sportsbook-providers-banner.jpg" },
+  { match: "sweepstakes", path: "/assets/features/what-is-sweepstakes-casino-software-banner.jpg" },
+  { match: "turnkey", path: "/assets/features/white-label-vs-turnkey-casino-banner.jpg" },
+  { match: "white-label", path: "/assets/features/white-label-casino-integration-banner.jpg" },
+  { match: "licensing", path: "/assets/licensing/checklist-hero.jpg" },
+  { match: "aggregator", path: "/assets/features/sweepstakes-casino-api-integration-banner.jpg" },
+  { match: "casino", path: "/assets/features/gambling-software-for-sale-banner.jpg" },
+  { match: "igaming", path: "/assets/features/start-your-own-igaming-business-banner.jpg" },
+];
+
+const ROTATING_SITE_BANNERS = [
+  "/assets/features/start-your-own-igaming-business-banner.jpg",
+  "/assets/features/white-label-casino-integration-banner.jpg",
+  "/assets/features/sportsbook-integration-banner.jpg",
+  "/assets/features/crypto-casino-white-label-banner.jpg",
+  "/assets/features/gambling-software-for-sale-banner.jpg",
+  "/assets/features/white-label-vs-turnkey-casino-banner.jpg",
+  "/assets/design-your-platform.jpg",
+  "/assets/hero-img.jpg",
+  "/assets/features-img.jpg",
+];
 
 // Utility/legal/internal routes that should not be posted to LinkedIn
 const IGNORED_PREFIXES = [
@@ -98,6 +124,52 @@ function buildOgBannerUrl({ title, category, subtitle, visualUrl }) {
   return `${SITE_URL}/api/og?${params.toString()}`;
 }
 
+function pickSiteVisualUrl(filePath, route) {
+  const dir = path.dirname(filePath);
+  const slugName = route.split("/").filter(Boolean).pop() || "";
+
+  // 1. Check for a dedicated banner in public/assets/features/<slug>-banner.jpg
+  const dedicatedBanner = `/assets/features/${slugName}-banner.jpg`;
+  if (slugName && fs.existsSync(path.join(PUBLIC_DIR, dedicatedBanner))) {
+    return `${SITE_URL}${dedicatedBanner}`;
+  }
+
+  // 2. Check for a JPG/PNG image referenced in the page's folder
+  const folderFiles = fs
+    .readdirSync(dir)
+    .filter((f) => /\.(tsx|ts|jsx|js)$/.test(f));
+
+  for (const f of folderFiles) {
+    const src = fs.readFileSync(path.join(dir, f), "utf8");
+    const imgMatches = src.matchAll(
+      /["'`](\/assets\/[^"'`\s]+\.(?:jpg|jpeg|png))["'`]/gi
+    );
+    for (const m of imgMatches) {
+      const candidate = m[1];
+      if (
+        !candidate.includes("logo") &&
+        !candidate.includes("favicon") &&
+        fs.existsSync(path.join(PUBLIC_DIR, candidate))
+      ) {
+        return `${SITE_URL}${candidate}`;
+      }
+    }
+  }
+
+  // 3. Match by page topic
+  const lower = route.toLowerCase();
+  for (const entry of TOPIC_BANNERS) {
+    if (lower.includes(entry.match) && fs.existsSync(path.join(PUBLIC_DIR, entry.path))) {
+      return `${SITE_URL}${entry.path}`;
+    }
+  }
+
+  // 4. Deterministic rotation across site banners
+  const hash = [...route].reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const picked = ROTATING_SITE_BANNERS[hash % ROTATING_SITE_BANNERS.length];
+  return `${SITE_URL}${picked}`;
+}
+
 function extractMetadata(filePath, route) {
   const content = fs.readFileSync(filePath, "utf8");
 
@@ -132,13 +204,15 @@ function extractMetadata(filePath, route) {
   }
 
   const category = getCategory(route);
+  const visualUrl = pickSiteVisualUrl(filePath, route);
 
   return {
     slug: route,
     title,
     category,
     description,
-    imageUrl: buildOgBannerUrl({ title, category, subtitle: description }),
+    visualUrl,
+    imageUrl: buildOgBannerUrl({ title, category, subtitle: description, visualUrl }),
     pageUrl: `${SITE_URL}${route}`,
   };
 }
@@ -217,7 +291,7 @@ function syncQueue() {
           title: meta.title,
           category: meta.category,
           subtitle: meta.description,
-          visualUrl: existing.aiVisualUrl || null,
+          visualUrl: existing.aiVisualUrl || meta.visualUrl || null,
         });
       }
     }
