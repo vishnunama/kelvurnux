@@ -218,36 +218,77 @@ function extractMetadata(filePath, route) {
 }
 
 function buildHashtags(route) {
-  const tags = new Set(["#iGaming", "#Kvaornux"]);
+  const tags = new Set(["#iGaming", "#iGamingSoftware", "#B2BiGaming", "#Kvaornux"]);
   const lower = route.toLowerCase();
-  if (lower.includes("casino")) tags.add("#OnlineCasino");
-  if (lower.includes("sportsbook") || lower.includes("bookmaker"))
-    tags.add("#Sportsbook");
-  if (lower.includes("crypto")) tags.add("#CryptoCasino");
-  if (lower.includes("sweepstakes")) tags.add("#SweepstakesCasino");
-  if (lower.includes("white-label")) tags.add("#WhiteLabel");
-  if (lower.includes("turnkey")) tags.add("#TurnkeySolutions");
+  if (lower.includes("crypto")) {
+    tags.add("#CryptoCasino");
+    tags.add("#Web3Gaming");
+  }
+  if (lower.includes("sweepstakes")) {
+    tags.add("#SweepstakesCasino");
+    tags.add("#SocialCasino");
+  }
+  if (lower.includes("sportsbook") || lower.includes("bookmaker")) {
+    tags.add("#SportsbookSoftware");
+    tags.add("#SportsbookAPI");
+  }
+  if (lower.includes("white-label")) tags.add("#WhiteLabelCasino");
+  if (lower.includes("turnkey")) tags.add("#TurnkeyCasino");
+  if (lower.includes("aggregator") || lower.includes("api")) tags.add("#CasinoAPI");
   if (lower.includes("licensing")) tags.add("#iGamingLicensing");
-  if (lower.includes("blog")) tags.add("#iGamingInsights");
-  if (lower.includes("case-stud")) tags.add("#CaseStudy");
-  return [...tags].slice(0, 5).join(" ");
+  if (lower.includes("casino")) tags.add("#OnlineCasinoSoftware");
+  if (lower.includes("case-stud")) tags.add("#iGamingCaseStudy");
+  return [...tags].slice(0, 6).join(" ");
+}
+
+function getBuyerKeywords(route) {
+  const lower = route.toLowerCase();
+  if (lower.includes("crypto")) {
+    return "crypto casino white label, Web3 wallet integration, instant crypto settlements, provably fair gaming";
+  }
+  if (lower.includes("sweepstakes")) {
+    return "sweepstakes casino software, dual-currency social casino platform, US-ready compliance, rapid launch";
+  }
+  if (lower.includes("sportsbook") || lower.includes("bookmaker")) {
+    return "turnkey sportsbook software, real-time odds feeds, sportsbook API integration, risk & PAM management";
+  }
+  if (lower.includes("licensing")) {
+    return "iGaming license requirements, global gaming compliance, casino licensing cost & timeline, regulated operator setup";
+  }
+  if (lower.includes("aggregator") || lower.includes("api")) {
+    return "casino game aggregator API, 150+ game providers, single API integration, seamless wallet architecture";
+  }
+  return "turnkey casino software, white label iGaming platform, 150+ game integrations, scalable B2B operator tech";
 }
 
 function buildLinkedInText(item) {
   const isBlog = item.slug.startsWith("/blog/");
   const isLicensing = item.slug.startsWith("/igaming-licensing/");
+  const lower = item.slug.toLowerCase();
+
   const hook = isBlog
-    ? `New Guide: ${item.title}`
+    ? `Looking for clarity on ${item.title}? Here is what B2B operators need to know.`
     : isLicensing
-      ? `Licensing Spotlight: ${item.title}`
-      : `${item.title} — Built for Scale`;
+      ? `Planning your ${item.title}? Key compliance & licensing insights for iGaming operators.`
+      : `Launching or scaling your iGaming brand? Explore ${item.title} by Kvaornux.`;
 
-  const body =
+  const summary =
     item.description ||
-    `Explore how Kvaornux helps operators launch and scale faster with ${item.title}.`;
+    `Discover how Kvaornux delivers enterprise-grade ${item.title} with rapid deployment, full ownership, and global compliance.`;
 
+  const keywords = getBuyerKeywords(item.slug);
+  const bulletPoints = [
+    `• Built for B2B Operators: ${keywords}`,
+    `• Enterprise Architecture: Scalable PAM, seamless payments & 150+ certified game studios`,
+    lower.includes("licensing")
+      ? `• Regulatory Clarity: Practical requirements, timelines & software readiness`
+      : `• Faster Time-to-Market: Launch-ready infrastructure without technical bottlenecks`,
+  ].join("\n");
+
+  const cta = `Read the full breakdown & request a live demo:\n${item.pageUrl}`;
   const hashtags = buildHashtags(item.slug);
-  return `${hook}\n\n${body}\n\nRead more: ${item.pageUrl}\n\n${hashtags}`;
+
+  return `${hook}\n\n${summary}\n\n${bulletPoints}\n\n${cta}\n\n${hashtags}`;
 }
 
 function loadQueue() {
