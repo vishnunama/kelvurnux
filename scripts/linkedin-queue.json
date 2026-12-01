@@ -1,47 +1,48 @@
 {
-  "updatedAt": "2026-12-01T06:16:26.404Z",
+  "updatedAt": "2026-12-01T06:38:15.999Z",
   "items": [
     {
       "slug": "/about-us",
       "title": "About Kvaornux | B2B iGaming Technology & Platform Provider",
       "description": "Learn about Kvaornux, a global B2B iGaming technology provider building platform ecosystems, casino software, sportsbook tech, and game API integrations.",
-      "imageUrl": "https://kvaornux.com/assets/sol-card-3.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/about-us.png",
       "pageUrl": "https://kvaornux.com/about-us",
-      "status": "posted",
+      "status": "pending",
       "addedAt": "2026-11-30T18:46:59.679Z",
-      "postedAt": "2026-11-30T18:59:53.899Z"
+      "postedAt": null,
+      "category": "Platform Solution"
     },
     {
       "slug": "/blog",
       "title": "Casino Software & iGaming Development Blog",
       "description": "Explore guides on casino software, white label solutions, sportsbook development, crypto casino, APIs and iGaming platform setup.",
-      "imageUrl": "https://kvaornux.com/api/og?title=Casino+Software+%26+iGaming+Development+Blog&category=iGaming+Blog&subtitle=Explore+guides+on+casino+software%2C+white+label+solutions%2C+sportsbook+development%2C+crypto+casino%2C+APIs+and+iGaming+platform+setup.",
+      "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog.png",
       "pageUrl": "https://kvaornux.com/blog",
-      "status": "posted",
+      "status": "pending",
       "addedAt": "2026-11-30T18:46:59.683Z",
-      "postedAt": "2026-11-30T19:29:45.503Z",
+      "postedAt": null,
       "category": "iGaming Blog"
     },
     {
       "slug": "/blog/choosing-sweepstakes-casino-software-provider",
       "title": "Choosing Sweepstakes Casino Software Provider",
       "description": "",
-      "imageUrl": "https://kvaornux.com/api/og?title=Choosing+Sweepstakes+Casino+Software+Provider&category=iGaming+Blog&subtitle=Turnkey+Casino%2C+Sportsbook+%26+Game+Aggregator+Infrastructure",
+      "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-choosing-sweepstakes-casino-software-provider.png",
       "pageUrl": "https://kvaornux.com/blog/choosing-sweepstakes-casino-software-provider",
-      "status": "posted",
+      "status": "pending",
       "addedAt": "2026-11-30T18:46:59.685Z",
-      "postedAt": "2026-12-01T04:57:52.176Z",
+      "postedAt": null,
       "category": "iGaming Blog"
     },
     {
       "slug": "/blog/crypto-casino-white-label",
       "title": "Crypto Casino White Label: 7 Checks Before You Sign",
       "description": "Choosing a crypto casino white label provider? Use these seven demo and contract checks to compare wallets, games, fees, withdrawals and ownership.",
-      "imageUrl": "https://kvaornux.com/api/og?title=Crypto+Casino+White+Label%3A+7+Checks+Before+You+Sign&category=iGaming+Blog&subtitle=Choosing+a+crypto+casino+white+label+provider%3F+Use+these+seven+demo+and+contract+checks+to+compare+wallets%2C+games%2C+fees%2C+withdrawa&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fcrypto-casino-white-label-banner.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-crypto-casino-white-label.png",
       "pageUrl": "https://kvaornux.com/blog/crypto-casino-white-label",
-      "status": "posted",
+      "status": "pending",
       "addedAt": "2026-11-30T18:46:59.685Z",
-      "postedAt": "2026-12-01T05:48:20.301Z",
+      "postedAt": null,
       "category": "iGaming Blog"
     },
     {
