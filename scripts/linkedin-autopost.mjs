@@ -287,12 +287,19 @@ function syncQueue() {
         existing.category = meta.category;
         existing.description = meta.description;
         existing.pageUrl = meta.pageUrl;
-        existing.imageUrl = buildOgBannerUrl({
-          title: meta.title,
-          category: meta.category,
-          subtitle: meta.description,
-          visualUrl: existing.aiVisualUrl || meta.visualUrl || null,
-        });
+
+        const customBannerName = slugToFileName(meta.slug);
+        const customBannerPath = path.join(AI_ASSETS_DIR, customBannerName);
+        if (fs.existsSync(customBannerPath)) {
+          existing.imageUrl = `${RAW_BASE_URL}/public/assets/linkedin-ai/${customBannerName}`;
+        } else {
+          existing.imageUrl = buildOgBannerUrl({
+            title: meta.title,
+            category: meta.category,
+            subtitle: meta.description,
+            visualUrl: existing.aiVisualUrl || meta.visualUrl || null,
+          });
+        }
       }
     }
   }
