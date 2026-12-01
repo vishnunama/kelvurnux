@@ -314,23 +314,26 @@ function buildAiPrompt(item) {
 }
 
 async function generateWithGemini(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
   const res = await fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
-      instances: [{ prompt }],
-      parameters: { sampleCount: 1, aspectRatio: "1:1" },
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseModalities: ["IMAGE"] },
     }),
   });
   if (!res.ok) {
     const errText = await res.text();
-    throw new Error(`Gemini Imagen error (${res.status}): ${errText}`);
+    throw new Error(`Nano Banana (Gemini) error (${res.status}): ${errText}`);
   }
   const data = await res.json();
-  const b64 = data?.predictions?.[0]?.bytesBase64Encoded;
-  if (!b64) throw new Error("Gemini Imagen returned no image bytes.");
-  return Buffer.from(b64, "base64");
+  const parts = data?.candidates?.[0]?.content?.parts || [];
+  const imagePart = parts.find((p) => p?.inlineData?.data);
+  if (!imagePart) {
+    throw new Error("Nano Banana (Gemini) returned no image bytes.");
+  }
+  return Buffer.from(imagePart.inlineData.data, "base64");
 }
 
 async function generateWithOpenAI(prompt) {
