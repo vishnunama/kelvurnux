@@ -65,6 +65,11 @@ export const WHITE_LABEL_FAQS: FAQItemData[] = [
       'No. KVAORNUX is a B2B software provider and does not issue gaming licenses or legal approvals. Operators are responsible for obtaining required gaming licenses, establishing payment processing accounts, and complying with all applicable laws in their target jurisdictions.',
   },
   {
+    question: 'What determines white label casino pricing and setup cost?',
+    answer:
+      'White label casino pricing and total white label casino cost depend on your branding scope, selected game aggregator packages, payment integrations, and optional source code licensing. Contact our team for a tailored B2B quote aligned with your launch plan.',
+  },
+  {
     question: 'What technical support is available after launch?',
     answer:
       'KVAORNUX offers ongoing technical support and platform maintenance based on your agreed service terms. This includes software updates, technical troubleshooting, and system monitoring to help keep your casino running smoothly after launch.',

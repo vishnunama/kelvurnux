@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import LicensingHubClient from './LicensingHubClient';
 
 export const metadata: Metadata = {
-  title: 'iGaming Licensing & Regulations',
+  title: 'iGaming Licensing & Regulations Guide | Kvaornux',
   description:
-    'Explore gaming licence requirements, costs, application steps and official resources. Plan the software for your casino or sportsbook with Kvaornux.',
+    'Explore gaming licence requirements, costs, application steps, and iGaming licensing solutions for software readiness. Plan your casino or sportsbook architecture with Kvaornux.',
   alternates: {
     canonical: 'https://kvaornux.com/igaming-licensing',
   },
@@ -42,6 +42,46 @@ export const metadata: Metadata = {
 };
 
 export default function LicensingHubPage() {
-  return <LicensingHubClient />;
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: 'https://kvaornux.com/',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'iGaming Licensing & Regulations',
+        item: 'https://kvaornux.com/igaming-licensing',
+      },
+    ],
+  };
+
+  const collectionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'iGaming Licensing & Regulations Guide',
+    url: 'https://kvaornux.com/igaming-licensing',
+    description:
+      'Explore gaming licence requirements, costs, application steps, and iGaming licensing solutions for software readiness across global jurisdictions.',
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
+      />
+      <LicensingHubClient />
+    </>
+  );
 }
 

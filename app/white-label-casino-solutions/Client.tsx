@@ -435,7 +435,7 @@ export default function WhiteLabelCasinoPlatform() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Launch your white label online casino without building from scratch. KVAORNUX provides ready-made white label casino software with customizable branding, fast deployment workflows, and integration infrastructure for 150+ game providers.
+              Launch your white label casino without building from scratch. KVAORNUX provides ready-made white label casino software and white label gambling platform infrastructure with white label casino development, customizable branding, fast deployment workflows, and 150+ game provider integrations.
             </p>
           </div>
 

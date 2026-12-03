@@ -55,11 +55,32 @@ export default function AboutUsPage() {
     ],
   };
 
+  const aboutSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'About Kvaornux | B2B iGaming Technology & Platform Provider',
+    url: 'https://kvaornux.com/about-us',
+    description:
+      'Learn about Kvaornux, a global B2B iGaming technology provider building platform ecosystems, casino software, sportsbook tech, and game API integrations.',
+    mainEntity: {
+      '@type': 'Organization',
+      name: 'Kvaornux',
+      url: 'https://kvaornux.com',
+      logo: 'https://kvaornux.com/assets/logo.webp',
+      description:
+        'B2B iGaming software company and technology provider delivering casino, sportsbook, sweepstakes, game aggregation, and custom platform engineering.',
+    },
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
       />
       <AboutUsClient />
     </>

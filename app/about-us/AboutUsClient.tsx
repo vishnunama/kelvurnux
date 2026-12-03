@@ -192,8 +192,7 @@ export default function AboutUsHero() {
                 marginBottom: '0.8rem',
               }}
             >
-              Our company focuses on building modern, scalable, and secure digital solutions for global businesses.
-              We combine technology, creativity, and strategy to deliver high-quality software products.
+              As a global B2B iGaming technology provider and iGaming software company, Kvaornux builds modern, scalable, and secure digital platforms for casino, sportsbook, and sweepstakes operators.
             </p>
 
             <p
@@ -205,7 +204,7 @@ export default function AboutUsHero() {
                 marginBottom: '0.8rem',
               }}
             >
-              We help businesses transform their ideas into powerful web platforms, applications, and digital systems.
+              Acting as a full-cycle iGaming platform supplier, we deliver B2B iGaming solutions spanning game aggregation, payment integrations, and custom platform engineering.
             </p>
 
             <p

@@ -236,25 +236,25 @@ export default function CasinoPlatformClient() {
     },
     {
       id: 4,
-      title: 'Bonus & Gamification Studio',
+      title: 'Bonus, CRM & Retention Studio',
       description:
-        'Configure deposit bonuses, free spins, cashback, wagering multipliers, network tournaments, and gamified multi-tier VIP progression.',
+        'A built-in casino bonus management system and iGaming CRM software suite for deposit bonuses, free spins, cashback, wagering multipliers, tournaments, and VIP tiers.',
       icon: Sparkles,
       span: 3,
     },
     {
       id: 5,
-      title: 'Risk & Anti-Fraud Engine',
+      title: 'KYC, Fraud Prevention & Responsible Gaming',
       description:
-        'Real-time behavioral monitoring detecting multi-accounting, bonus abuse, syndicate activity, and device spoofing with automated review queues.',
+        'Integrated iGaming KYC integration, iGaming fraud prevention, and responsible gaming software tools detecting multi-accounting, bonus abuse, and device spoofing.',
       icon: ShieldCheck,
       span: 3,
     },
     {
       id: 6,
-      title: 'Real-Time Back Office',
+      title: 'Casino Back Office & Reporting Software',
       description:
-        'Complete command and control over player activity, live GGR/NGR reporting, problem round resolvers, and granular staff role permissions.',
+        'Real-time casino back office software and casino reporting software for player activity, live GGR/NGR analytics, multi-brand casino platform controls, and staff permissions.',
       icon: LayoutDashboard,
       span: 2,
     },
@@ -492,7 +492,7 @@ export default function CasinoPlatformClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Scale your iGaming business with an enterprise online casino platform software engine. Modular Player Account Management (PAM), high-speed multi-currency wallet APIs, 20,000+ certified games aggregation, automated bonus mechanics, and real-time operator back-office administration.
+              Scale your business with an enterprise online casino platform provider and online casino software engine. Our modular iGaming PAM software (player account management system), multi-currency wallet APIs, 20,000+ games aggregator, and iGaming back office software power single and multi-brand casino management software deployments.
             </p>
           </div>
         </div>

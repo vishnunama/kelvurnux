@@ -13,7 +13,7 @@ import TestimonialsSection from "@/src/components/testimonials/TestimonialsSecti
 
 export const metadata: Metadata = {
   title: {
-    absolute: "iGaming Software: White Label, Turnkey & Custom | Kvaornux",
+    absolute: "iGaming Software Provider | Casino & Sportsbook | Kvaornux",
   },
   description:
     "White-label casino, turnkey casino and sportsbook, and sweepstakes software. Kvaornux customizes your platform and connects games, payments and player management.",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Kvaornux",
-    title: "iGaming Software: White Label, Turnkey & Custom | Kvaornux",
+    title: "iGaming Software Provider | Casino & Sportsbook | Kvaornux",
     description:
       "White-label casino, turnkey casino and sportsbook, and sweepstakes software. Kvaornux customizes your platform and connects games, payments and player management.",
     url: "https://kvaornux.com/",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "iGaming Software: White Label, Turnkey & Custom | Kvaornux",
+    title: "iGaming Software Provider | Casino & Sportsbook | Kvaornux",
     description:
       "White-label casino, turnkey casino and sportsbook, and sweepstakes software. Kvaornux customizes your platform and connects games, payments and player management.",
     images: ["https://kvaornux.com/assets/og-image.webp"],
@@ -49,7 +49,12 @@ const homepageFaqs = [
   {
     question: 'What iGaming technology does Kvaornux provide?',
     answer:
-      'Kvaornux develops casino, sportsbook and sweepstakes platforms. We also provide game aggregation, player and wallet management, back-office tools, payment integrations and custom software development.',
+      'As a B2B iGaming software provider, Kvaornux delivers B2B iGaming solutions for casino, sportsbook, and sweepstakes operators. Our iGaming software solutions include game aggregation, player and wallet management, back-office tools, payment integrations, and custom platform development.',
+  },
+  {
+    question: 'Does Kvaornux provide iGaming payment solutions and multi-currency wallets?',
+    answer:
+      'Yes. We deliver iGaming payment solutions with multi-currency wallet integration, crypto and fiat gateway connections, and operator-configured cashier workflows tailored to your target markets.',
   },
   {
     question: 'Can Kvaornux provide both casino and sportsbook technology?',

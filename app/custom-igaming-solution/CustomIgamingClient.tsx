@@ -432,7 +432,7 @@ export default function CustomiGamingSolution() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Build your casino, sportsbook, or complete iGaming platform from scratch with KVAORNUX. Our custom iGaming software development services are tailored to your business requirements, including unique features, payment integrations, player management, and full source code.
+              Build your casino, sportsbook, or complete platform from scratch with KVAORNUX, an enterprise iGaming platform development company. Our custom iGaming platform development and custom iGaming software services are tailored to your business requirements, including unique features, payment integrations, player management, and full source code.
             </p>
           </div>
 

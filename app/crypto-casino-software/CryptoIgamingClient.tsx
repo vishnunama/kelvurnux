@@ -436,7 +436,7 @@ export default function CryptoIgamingClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Launch a branded crypto casino or casino and sportsbook platform. Choose a white-label setup, a turnkey package or custom development. We connect games and crypto payments and customize the platform for your business.
+              As a crypto casino software provider and crypto casino development company, Kvaornux delivers blockchain iGaming solutions for operators launching Bitcoin casino software, crypto gambling software, or a combined crypto sportsbook software platform. Choose a white-label setup, a turnkey crypto casino platform provider package, or custom crypto casino website development.
             </p>
           </div>
 

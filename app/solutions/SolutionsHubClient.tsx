@@ -177,6 +177,51 @@ const ALL_SOLUTIONS: SolutionCard[] = [
     image: '/assets/solutions/sol-18.webp',
     category: 'Platforms',
   },
+  {
+    id: 'igaming-payment-solutions',
+    title: 'iGaming Payment Solutions',
+    description:
+      'Unified iGaming payment gateway integration, fiat & crypto cashiers, smart PSP routing, multi-currency wallet ledgers, and automated reconciliation.',
+    href: '/igaming-payment-solutions',
+    image: '/assets/solutions/sol-19.webp',
+    category: 'APIs & Engineering',
+  },
+  {
+    id: 'igaming-compliance-risk-software',
+    title: 'iGaming Fraud & Compliance',
+    description:
+      'Real-time iGaming fraud prevention, automated KYC/AML API integration, precision geolocation geofencing, and configurable responsible gaming controls.',
+    href: '/igaming-compliance-risk-software',
+    image: '/assets/solutions/sol-18.webp',
+    category: 'Platforms',
+  },
+  {
+    id: 'igaming-crm-bonus-software',
+    title: 'iGaming CRM & Bonus System',
+    description:
+      'Real-time iGaming CRM software, casino bonus management system, VIP loyalty tiers, free spins, and cross-provider tournaments linked to your PAM.',
+    href: '/igaming-crm-bonus-software',
+    image: '/assets/solutions/sol-21.webp',
+    category: 'Casino & Sweepstakes',
+  },
+  {
+    id: 'casino-affiliate-agent-software',
+    title: 'iGaming Affiliate & Agent System',
+    description:
+      'Real-time iGaming affiliate software, S2S postbacks, RevShare/CPA/hybrid commission engines, anti-fraud checks, and multi-tier agent networks.',
+    href: '/casino-affiliate-agent-software',
+    image: '/assets/solutions/sol-07.webp',
+    category: 'APIs & Engineering',
+  },
+  {
+    id: 'igaming-pam-software',
+    title: 'iGaming PAM & Back Office',
+    description:
+      'Modular Player Account Management (PAM) system with atomic multi-currency fiat/crypto wallets, multi-brand controls, and live GGR/NGR reporting.',
+    href: '/igaming-pam-software',
+    image: '/assets/solutions/sol-23.webp',
+    category: 'Platforms',
+  },
 ];
 
 const CATEGORIES = [

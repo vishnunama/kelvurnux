@@ -99,9 +99,35 @@ const col4 = [
   'klarna2.svg'
 ];
 
-const PaymentCard = ({ fileName }: { fileName: string }) => {
+const PAYMENT_NAMES: Record<string, string> = {
+  'applepay.svg': 'Apple Pay',
+  'mobilepay.svg': 'MobilePay',
+  'klarna.svg': 'Klarna',
+  'klarna2.svg': 'Klarna',
+  'paysafecard.svg': 'Paysafecard',
+  'boleto.svg': 'Boleto',
+  'zimpler.svg': 'Zimpler',
+  'mastercard.svg': 'Mastercard',
+  'visa.svg': 'Visa',
+  'inpay-bank.svg': 'Inpay',
+  'switch.webp': 'Switch',
+  'volttechnologies1.webp': 'Volt',
+  'sofort.svg': 'Sofort',
+  'trustly.svg': 'Trustly',
+  'skrill.svg': 'Skrill',
+  'siru1.svg': 'Siru Mobile',
+  'neteller1.svg': 'Neteller',
+  'neosurf.svg': 'Neosurf',
+  'interaconline.svg': 'Interac Online',
+  'ezeewallet1.webp': 'eZeeWallet',
+  'ecopayz.svg': 'ecoPayz',
+};
+
+const PaymentCard = ({ fileName, isDuplicate = false }: { fileName: string; isDuplicate?: boolean }) => {
+  const paymentName = PAYMENT_NAMES[fileName] ?? fileName.replace(/\.(svg|webp|png|avif)$/i, '');
   return (
     <div
+      aria-hidden={isDuplicate || undefined}
       className="providers-card relative flex items-center justify-center w-full h-[3.4rem] xs:h-[3.8rem] sm:h-[5.2rem] lg:h-[6.5rem] border border-[rgba(0,235,170,0.3)] rounded-[0.5rem] overflow-hidden bg-[#0a141a] transition-all duration-300 hover:border-[#00ebaa]/70 hover:shadow-[0_0_20px_rgba(0,235,170,0.25)] shrink-0 group cursor-pointer"
       style={{
         background: 'linear-gradient(121deg, rgba(0, 235, 170, 0.25) 10.25%, rgba(0, 235, 170, 0.05) 99.99%), #0a141a',
@@ -115,7 +141,7 @@ const PaymentCard = ({ fileName }: { fileName: string }) => {
       />
       <img
         src={`/assets/payments/${fileName}`}
-        alt=""
+        alt={isDuplicate ? '' : `${paymentName} iGaming payment gateway`}
         className="providers-card-img relative z-10 max-w-[78%] max-h-[62%] object-contain filter brightness-0 invert opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
         loading="lazy"
       />
@@ -304,7 +330,7 @@ export default function PaymentGatewaysSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr payment-scroll-up w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col1, ...col1].map((file, idx) => (
-                    <PaymentCard key={`p1-${idx}`} fileName={file} />
+                    <PaymentCard key={`p1-${idx}`} fileName={file} isDuplicate={idx >= col1.length} />
                   ))}
                 </div>
               </div>
@@ -313,7 +339,7 @@ export default function PaymentGatewaysSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr payment-scroll-down w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col2, ...col2].map((file, idx) => (
-                    <PaymentCard key={`p2-${idx}`} fileName={file} />
+                    <PaymentCard key={`p2-${idx}`} fileName={file} isDuplicate={idx >= col2.length} />
                   ))}
                 </div>
               </div>
@@ -322,7 +348,7 @@ export default function PaymentGatewaysSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr payment-scroll-up w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col3, ...col3].map((file, idx) => (
-                    <PaymentCard key={`p3-${idx}`} fileName={file} />
+                    <PaymentCard key={`p3-${idx}`} fileName={file} isDuplicate={idx >= col3.length} />
                   ))}
                 </div>
               </div>
@@ -331,7 +357,7 @@ export default function PaymentGatewaysSection() {
               <div className="home_providers-item hidden xl:flex flex-1 min-w-0 flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr payment-scroll-down w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col4, ...col4].map((file, idx) => (
-                    <PaymentCard key={`p4-${idx}`} fileName={file} />
+                    <PaymentCard key={`p4-${idx}`} fileName={file} isDuplicate={idx >= col4.length} />
                   ))}
                 </div>
               </div>

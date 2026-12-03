@@ -263,7 +263,7 @@ export default function HireIgamingDeveloperClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Hire iGaming Developer"
       heroTitle="Hire iGaming Developer & Dedicated Casino / Sportsbook Team"
-      heroDescription="Scale your gaming product faster with senior iGaming software developers. From custom React/Next.js frontends and Node.js/Go wallet ledgers to odds feed APIs, crash games, and managed hosting."
+      heroDescription="Hire iGaming developers and hire casino software developers for your product roadmap. Scale faster with senior engineers across React/Next.js frontends, Node.js/Go wallet ledgers, odds feed APIs, crash games, and managed hosting."
       tabsAriaLabel="Dedicated iGaming Engineering Capabilities"
       tabs={TABS}
       featuresSection={{

@@ -264,13 +264,13 @@ export default function CasinoWebsiteDeveloperClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Casino Website Developer"
       heroTitle="Casino Website Developer for Custom Online Casino Platforms"
-      heroDescription="Build or customize your online casino website with experienced casino software developers. We engineer fast React/Next.js lobbies, 10,000+ game aggregator APIs, single-wallet PAM, crypto & fiat cashiers, and custom mobile casino apps."
+      heroDescription="Partner with an online casino development company and gambling software development team. We deliver casino website development, casino app development, 10,000+ game aggregator APIs, and custom casino software beyond generic online casino website builder templates—ideal for operators looking to buy online casino software or launch casino software for startups."
       tabsAriaLabel="Core Casino Website Engineering Modules"
       tabs={TABS}
       featuresSection={{
         title: 'Custom Online Casino Engineering Capabilities',
         subtitle:
-          'Everything you need to create a high-converting casino website — from bespoke React/Next.js lobbies and 10,000+ games to crypto cashiers, CRM, and anti-fraud ERP.',
+          'Everything you need from an online casino software provider—bespoke React/Next.js lobbies, casino app development, 10,000+ games, crypto cashiers, CRM, and anti-fraud ERP.',
         ctaText: 'Discuss Your Casino Build',
         items: FEATURE_ITEMS,
       }}

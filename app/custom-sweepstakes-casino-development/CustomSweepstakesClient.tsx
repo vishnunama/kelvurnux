@@ -419,7 +419,7 @@ export default function CustomSweepstakesClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Kvaornux develops custom sweepstakes casino platforms around your product requirements. Define Gold Coin and Sweeps Coin logic, player journeys, integrations, redemption workflows and operator tools within an agreed development scope.
+              As a sweepstakes software development company, Kvaornux delivers custom sweepstakes software and social casino development for operators—including sweepstakes casino development USA projects where legally applicable. Define Gold Coin and Sweeps Coin logic, player journeys, integrations, and redemption workflows within an agreed scope.
             </p>
           </div>
 

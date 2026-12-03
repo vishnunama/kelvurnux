@@ -263,7 +263,7 @@ export default function BookmakerSoftwareClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Bookmaker Software"
       heroTitle="Bookmaker Software, Bookie Agent System & PPH Platform"
-      heroDescription="Run your online bookmaker network or physical betting shops with enterprise bookie software. Built-in multi-tier agent hierarchies, automated weekly credit sheets, sharp-player risk defense, and retail POS terminals without steep per-head rental fees."
+      heroDescription="Run your online bookmaker network or physical betting shops with enterprise bookie and casino agent management system software. Built-in multi-tier agent hierarchies, automated weekly credit sheets, sharp-player risk defense, and retail POS terminals without steep per-head rental fees."
       tabsAriaLabel="Core Bookmaker & Bookie Software Modules"
       tabs={TABS}
       featuresSection={{

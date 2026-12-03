@@ -489,7 +489,7 @@ export default function TurnkeySweepstakesClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Launch your online sweepstakes casino on established turnkey sweepstakes systems built around a proven platform core. Essential modules—including dual-currency wallets, AMOE entry tracking, and operator back-office administration—are ready to deploy, while Kvaornux configures your brand identity, compatible game integrations, and payment workflows around agreed project requirements.
+              Launch with our sweepstakes casino turnkey solution and turnkey sweepstakes casino platform. As a sweepstakes platform provider, Kvaornux delivers dual-currency wallets, AMOE entry tracking, and operator back-office administration—configured with your brand identity, compatible game integrations, and payment workflows.
             </p>
           </div>
 

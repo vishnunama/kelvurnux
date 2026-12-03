@@ -367,7 +367,7 @@ export default function HeroSection() {
               transitionDelay: isLoaded ? '0.3s' : '0s',
             }}
           >
-            Start with a white-label casino, a turnkey casino and sportsbook, or a sweepstakes platform. We customize the design, connect games and payments, and build the features your business needs.
+            As an enterprise iGaming software provider, Kvaornux delivers B2B iGaming solutions across white-label casino, turnkey casino and sportsbook, and sweepstakes platforms—customizing your design, games, and payments.
           </p>
 
           {/* Dual Action CTA Buttons */}

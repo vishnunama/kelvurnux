@@ -266,7 +266,7 @@ export default function SportsbookDeveloperClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Sportsbook Developer"
       heroTitle="Professional Sportsbook Developer for Custom Betting Websites"
-      heroDescription="Build your sportsbook platform with sub-second in-play odds, multi-source API integration, single-wallet PAM, and automated trading risk controls engineered for high-concurrency operators."
+      heroDescription="Custom sportsbook development and sports betting website development by senior engineers. Build your sportsbook software development project with sub-second in-play odds, multi-source API integration, single-wallet PAM, and automated trading risk controls."
       tabsAriaLabel="Core Engineering Modules Delivered"
       tabs={TABS}
       featuresSection={{

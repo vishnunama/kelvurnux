@@ -57,7 +57,7 @@ export const BESPOKE_FAQS: FAQItemData[] = [
   {
     question: 'How much does bespoke iGaming development cost?',
     answer:
-      'Bespoke software development pricing is determined by the functional scope, architecture complexity, custom feature requirements, payment gateways, and third-party integrations needed for your platform. Contact our team to discuss your operational requirements and receive a comprehensive, transparent project proposal.',
+      'Online casino development cost and iGaming software pricing are determined by functional scope, architecture complexity, custom feature requirements, payment gateways, and third-party integrations. Contact our team for a transparent project proposal.',
   },
   {
     question: 'Does KVAORNUX provide gambling licenses?',

@@ -263,7 +263,7 @@ export default function SportsbookApiClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Sportsbook API Integration"
       heroTitle="Sportsbook API Integration & Real-Time Odds Feed Provider"
-      heroDescription="Connect your casino or betting platform to unified sportsbook APIs, sub-140ms live WebSocket odds feeds, automated settlement webhooks, payment gateways, or responsive iframe modules built for scale."
+      heroDescription="Enterprise sports betting API provider and sports odds API gateway. Connect your casino or betting platform to unified sportsbook API integration, sub-140ms live WebSocket odds feeds, automated settlement webhooks, and responsive iframe modules."
       tabsAriaLabel="Core Sportsbook API & Feed Integration Modules"
       tabs={TABS}
       featuresSection={{

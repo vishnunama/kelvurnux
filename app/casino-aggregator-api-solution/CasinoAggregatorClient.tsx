@@ -19,8 +19,14 @@ import {
 import OpportunitiesSection from '@/src/components/opportunitiessection/Opportunitiessection';
 import ContactForm from '@/src/components/contactform/ContactForm';
 import DiscoverMore from '@/src/components/Discovermore/Discovermore';
+import FAQSection from '@/src/components/FAQSection/FAQSection';
 
-export default function CasinoAggregatorAPI() {
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export default function CasinoAggregatorAPI({ faqs = [] }: { faqs?: FaqItem[] }) {
   const elementsRef = useRef<(HTMLElement | null)[]>([]);
   const sectionRef = useRef<HTMLElement>(null);
   const [activeTab, setActiveTab] = useState('Always-Fresh Content Hub');
@@ -578,8 +584,10 @@ export default function CasinoAggregatorAPI() {
       <DiscoverMore
         customItems={aggregatorDiscoverItems}
         customTitle="Explore Aggregator Technology Capabilities"
-        customSubtitle="Modular game aggregation services, unified wallet connectivity, and promotional tools for iGaming operators."
+        customSubtitle="Modular game aggregation platform, casino content aggregator APIs, slot game API provider tools, and live casino API integration for iGaming operators."
       />
+
+      {faqs.length > 0 && <FAQSection customFaqData={faqs} hideBgImage={true} />}
 
       {/* Opportunities Section */}
       <OpportunitiesSection/>

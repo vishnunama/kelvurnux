@@ -461,7 +461,7 @@ export default function TurnkeyCasinoPlatform() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Launch your online casino and sportsbook with KVAORNUX turnkey casino software. Get a complete gaming platform with casino games, sports betting, payment integrations, an easy-to-use admin dashboard, and full source code included. Customize the platform to match your brand and business needs.
+              Launch your online casino and sportsbook with KVAORNUX turnkey casino software. As a turnkey online casino provider, we deliver a complete iGaming solution and turnkey gambling platform with casino games, sports betting, payment integrations, an admin dashboard, and full source code included.
             </p>
           </div>
 

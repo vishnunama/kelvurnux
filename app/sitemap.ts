@@ -83,6 +83,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: "https://kvaornux.com/igaming-payment-solutions",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/igaming-compliance-risk-software",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/igaming-crm-bonus-software",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/casino-affiliate-agent-software",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/igaming-pam-software",
+      priority: 0.9,
+    },
+    {
       url: "https://kvaornux.com/igaming-case-studies",
       priority: 0.9,
     },
@@ -176,6 +196,54 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: "https://kvaornux.com/blog/white-label-sportsbook-providers",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/anjouan",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/checklist",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/curacao",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/isle-of-man",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/kahnawake",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/malta",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/market-access",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/mwali",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/nevis",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/ontario",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/igaming-licensing/tobique",
       priority: 0.8,
     },
     {

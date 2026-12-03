@@ -1,0 +1,39 @@
+# Kvaornux
+
+> Kvaornux (https://kvaornux.com) is a global B2B iGaming software provider and technology company delivering turnkey, white-label, and custom online casino, sportsbook, sweepstakes, crypto casino, game aggregation, PAM, payment, CRM, affiliate, and compliance software for licensed and social gaming operators.
+
+## Core Platforms & Deployment Models
+- [Home](https://kvaornux.com/): B2B iGaming software provider for white-label, turnkey, and custom platforms.
+- [All Solutions Directory](https://kvaornux.com/solutions): Complete catalog of Kvaornux B2B iGaming software and engineering services.
+- [Online Casino Platform Software](https://kvaornux.com/online-casino-platform-software): Modular casino platform with PAM, wallet, aggregator, bonus studio, and back office.
+- [Turnkey Casino Software Solutions](https://kvaornux.com/turnkey-casino-software-solutions): Complete turnkey casino and sportsbook platform with source-code options.
+- [White Label Casino Solutions](https://kvaornux.com/white-label-casino-solutions): Fast-launch branded white-label casino software.
+- [Custom iGaming Software Development](https://kvaornux.com/custom-igaming-solution): Bespoke casino and sportsbook engineering from scratch.
+- [Casino Website Developer](https://kvaornux.com/casino-website-developer): Custom React/Next.js casino lobbies, mobile apps, and 10,000+ game integrations.
+- [Crypto Casino Software](https://kvaornux.com/crypto-casino-software): Bitcoin, multi-chain crypto casino, and crypto sportsbook software.
+
+## Sportsbook & Bookmaker Solutions
+- [Sportsbook Software](https://kvaornux.com/sportsbook-software): Enterprise sportsbook platform with live in-play odds across 80+ sports and risk controls.
+- [Turnkey Sportsbook Solutions](https://kvaornux.com/turnkey-sportsbook-solutions): Standalone turnkey sportsbook and casino platform.
+- [White Label Sportsbook](https://kvaornux.com/white-label-sportsbook): Branded white-label sportsbook platform with pre-integrated odds feeds.
+- [Sportsbook API Integration](https://kvaornux.com/sportsbook-api-integration): Sub-140ms WebSocket odds feeds, single-wallet PAM, and modular iFrame.
+- [Sportsbook Developer](https://kvaornux.com/sportsbook-developer): Dedicated custom sportsbook software development.
+- [Bookmaker & PPH Software](https://kvaornux.com/bookmaker-software): Multi-tier agent hierarchies, credit sheets, and retail betting POS.
+
+## Sweepstakes & Social Casino
+- [Sweepstakes Casino Software](https://kvaornux.com/sweepstakes-casino-software): Dual-currency Gold Coins & Sweeps Coins platform with AMOE and geofencing.
+- [Turnkey Sweepstakes Casino Software](https://kvaornux.com/turnkey-sweepstakes-casino-software): Ready-to-configure turnkey sweepstakes casino system.
+- [Custom Sweepstakes Casino Development](https://kvaornux.com/custom-sweepstakes-casino-development): Tailored dual-currency wallet and redemption engineering.
+
+## Modular Infrastructure, APIs & Operations
+- [Casino Aggregator API Solution](https://kvaornux.com/casino-aggregator-api-solution): Unified game aggregation API supporting seamless and transfer wallets.
+- [iGaming Payment Solutions](https://kvaornux.com/igaming-payment-solutions): Fiat & crypto payment gateway integration, smart PSP routing, and multi-currency wallets.
+- [iGaming PAM Software](https://kvaornux.com/igaming-pam-software): Player Account Management system, multi-brand back office, and GGR/NGR reporting.
+- [iGaming CRM & Bonus Software](https://kvaornux.com/igaming-crm-bonus-software): Multi-channel iGaming CRM, bonus wagering engine, VIP tiers, and tournaments.
+- [iGaming Affiliate & Agent Software](https://kvaornux.com/casino-affiliate-agent-software): Real-time S2S affiliate tracking, RevShare/CPA/hybrid engine, and agent hierarchies.
+- [iGaming Fraud & Compliance Software](https://kvaornux.com/igaming-compliance-risk-software): Real-time fraud detection, KYC/AML integration, geolocation, and responsible gaming controls.
+- [Hire iGaming Developers](https://kvaornux.com/hire-igaming-developer): Dedicated full-stack casino and sportsbook engineering teams.
+
+## Licensing Readiness & Case Studies
+- [iGaming Licensing & Regulations Guide](https://kvaornux.com/igaming-licensing): Jurisdiction research and software readiness (Kvaornux is a B2B software provider and does not issue gaming licenses or legal advice).
+- [iGaming Case Studies](https://kvaornux.com/igaming-case-studies): Architecture case studies covering US sweepstakes, high-load sportsbooks, crypto casinos, and game aggregators.

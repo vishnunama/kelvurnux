@@ -47,9 +47,57 @@ const col4 = [
   'spribe.svg', 'tada.svg', '3oaks.svg'
 ];
 
-const ProviderCard = ({ fileName }: { fileName: string }) => {
+const PROVIDER_NAMES: Record<string, string> = {
+  '3oaks.svg': '3 Oaks Gaming',
+  'tada.svg': 'TaDa Gaming',
+  'spribe.svg': 'Spribe',
+  'ruby.svg': 'RubyPlay',
+  'octo.svg': 'Octoplay',
+  'blueprint.svg': 'Blueprint Gaming',
+  'global.svg': 'Games Global',
+  'ela-s2b.svg': 'ELA Games',
+  'pariplay.webp': 'Pariplay',
+  'ggames.svg': 'G.Games',
+  'netgaming.svg': 'NetGaming',
+  'tomhorn.svg': 'Tom Horn Gaming',
+  'pg.svg': 'PG Soft',
+  'leap.svg': 'Leap Gaming',
+  'inspired.svg': 'Inspired Entertainment',
+  'spinomenal.svg': 'Spinomenal',
+  'redrake.svg': 'Red Rake Gaming',
+  'goldenhero.svg': 'Golden Hero',
+  'givme.svg': 'Givme Games',
+  'oryxgaming1.svg': 'ORYX Gaming',
+  'oryxgaming2.svg': 'ORYX Gaming',
+  'casinotechnology.svg': 'CT Interactive',
+  'irondog.svg': 'Iron Dog Studio',
+  '1x2.svg': '1X2gaming',
+  'betsoft.svg': 'Betsoft Gaming',
+  'playson.svg': 'Playson',
+  'playson1.svg': 'Playson',
+  'nolimitcity.svg': 'Nolimit City',
+  'wazdan.svg': 'Wazdan',
+  'skywind.svg': 'Skywind Group',
+  'bf.svg': 'BF Games',
+  'relaxgaming.svg': 'Relax Gaming',
+  'playtech.svg': 'Playtech',
+  'elk.svg': 'ELK Studios',
+  'yggdrasil.svg': 'Yggdrasil Gaming',
+  'quickspin.svg': 'Quickspin',
+  'amatic.svg': 'Amatic Industries',
+  'redtiger.svg': 'Red Tiger',
+  'novomatic.svg': 'Novomatic',
+  'netent.svg': 'NetEnt',
+  'pragmaticplay.svg': 'Pragmatic Play',
+  'playngo.svg': "Play'n GO",
+  'evolutiongaming.svg': 'Evolution Gaming',
+};
+
+const ProviderCard = ({ fileName, isDuplicate = false }: { fileName: string; isDuplicate?: boolean }) => {
+  const providerName = PROVIDER_NAMES[fileName] ?? fileName.replace(/\.(svg|webp|png|avif)$/i, '');
   return (
     <div
+      aria-hidden={isDuplicate || undefined}
       className="providers-card relative flex items-center justify-center w-full h-[3.4rem] xs:h-[3.8rem] sm:h-[5.2rem] lg:h-[6.5rem] border border-[rgba(0,235,170,0.3)] rounded-[0.5rem] overflow-hidden bg-[#0a141a] transition-all duration-300 hover:border-[#00ebaa]/70 hover:shadow-[0_0_20px_rgba(0,235,170,0.25)] shrink-0 group cursor-pointer"
       style={{
         background: 'linear-gradient(121deg, rgba(0, 235, 170, 0.25) 10.25%, rgba(0, 235, 170, 0.05) 99.99%), #0a141a',
@@ -63,7 +111,7 @@ const ProviderCard = ({ fileName }: { fileName: string }) => {
       />
       <img
         src={`/assets/providers/${fileName}`}
-        alt=""
+        alt={isDuplicate ? '' : `${providerName} casino game provider`}
         className="providers-card-img relative z-10 max-w-[78%] max-h-[62%] object-contain filter invert mix-blend-luminosity opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
         loading="lazy"
       />
@@ -204,7 +252,7 @@ export default function ProvidersSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr logo-scroll-up w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col1, ...col1].map((file, idx) => (
-                    <ProviderCard key={`c1-${idx}`} fileName={file} />
+                    <ProviderCard key={`c1-${idx}`} fileName={file} isDuplicate={idx >= col1.length} />
                   ))}
                 </div>
               </div>
@@ -213,7 +261,7 @@ export default function ProvidersSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr logo-scroll-down w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col2, ...col2].map((file, idx) => (
-                    <ProviderCard key={`c2-${idx}`} fileName={file} />
+                    <ProviderCard key={`c2-${idx}`} fileName={file} isDuplicate={idx >= col2.length} />
                   ))}
                 </div>
               </div>
@@ -222,7 +270,7 @@ export default function ProvidersSection() {
               <div className="home_providers-item flex-1 min-w-0 flex flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr logo-scroll-up w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col3, ...col3].map((file, idx) => (
-                    <ProviderCard key={`c3-${idx}`} fileName={file} />
+                    <ProviderCard key={`c3-${idx}`} fileName={file} isDuplicate={idx >= col3.length} />
                   ))}
                 </div>
               </div>
@@ -231,7 +279,7 @@ export default function ProvidersSection() {
               <div className="home_providers-item hidden xl:flex flex-1 min-w-0 flex-col justify-start items-center gap-[0.4rem] xs:gap-[0.63rem]">
                 <div className="providers-cl-wr logo-scroll-down w-full flex flex-col gap-[0.4rem] xs:gap-[0.63rem]">
                   {[...col4, ...col4].map((file, idx) => (
-                    <ProviderCard key={`c4-${idx}`} fileName={file} />
+                    <ProviderCard key={`c4-${idx}`} fileName={file} isDuplicate={idx >= col4.length} />
                   ))}
                 </div>
               </div>

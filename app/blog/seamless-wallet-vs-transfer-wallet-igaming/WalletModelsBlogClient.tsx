@@ -226,14 +226,14 @@ export default function WalletModelsBlogClient() {
 
   const customFaqData = [
     {
-      question: 'What is a seamless wallet in iGaming?',
+      question: 'What is a seamless wallet API in iGaming?',
       answer:
-        'A seamless wallet integration model maintains player balances on the central casino platform or PAM ledger. During active gameplay, game servers send real-time transaction requests directly to the operator wallet to verify funds, debit wagers, and credit winnings.',
+        'A seamless wallet API integration model maintains player balances on the central casino platform or PAM ledger. During active gameplay, game servers send real-time transaction requests directly to the operator wallet to verify funds, debit wagers, and credit winnings.',
     },
     {
-      question: 'What is a transfer wallet in iGaming?',
+      question: 'What is a transfer wallet API in iGaming?',
       answer:
-        'A transfer wallet architecture involves transferring or allocating player funds from the primary casino platform balance to a provider-side or game-side balance prior to gameplay. Unused funds or settlement totals are subsequently moved back to the central platform wallet upon session completion or settlement.',
+        'A transfer wallet API architecture involves transferring or allocating player funds from the primary casino platform balance to a provider-side or game-side balance prior to gameplay. Unused funds or settlement totals are subsequently moved back to the central platform wallet upon session completion or settlement.',
     },
     {
       question: 'What is the main difference between seamless and transfer wallets?',
