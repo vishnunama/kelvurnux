@@ -222,6 +222,42 @@ const ALL_SOLUTIONS: SolutionCard[] = [
     image: '/assets/solutions/sol-23.webp',
     category: 'Platforms',
   },
+  {
+    id: 'cricket-betting-software',
+    title: 'Cricket Betting Software & API',
+    description:
+      'Dedicated cricket betting API, ball-by-ball cricket odds API, session/fancy markets, mobile betting apps, and automated matchday risk controls.',
+    href: '/cricket-betting-software',
+    image: '/assets/solutions/sol-05.webp',
+    category: 'Sportsbook & Bookie',
+  },
+  {
+    id: 'betting-exchange-software',
+    title: 'Betting Exchange Software',
+    description:
+      'Peer-to-peer Back & Lay order-matching engine, atomic Lay-liability PAM, liquidity API bridging, white-label setups, and commission settlement.',
+    href: '/betting-exchange-software',
+    image: '/assets/solutions/sol-06.webp',
+    category: 'Sportsbook & Bookie',
+  },
+  {
+    id: 'casino-app-development',
+    title: 'Casino App Development',
+    description:
+      'Native iOS, Android, and PWA casino mobile apps with biometric login, mobile cashiers, push CRM, and sweepstakes dual-wallet support.',
+    href: '/casino-app-development',
+    image: '/assets/solutions/sol-16.webp',
+    category: 'APIs & Engineering',
+  },
+  {
+    id: 'crypto-sportsbook-software',
+    title: 'Crypto Sportsbook Software',
+    description:
+      'White-label and turnkey Bitcoin & multi-chain crypto sportsbook with live 80+ sports odds, 8-decimal PAM wallets, and automated risk controls.',
+    href: '/crypto-sportsbook-software',
+    image: '/assets/solutions/sol-10.webp',
+    category: 'Sportsbook & Bookie',
+  },
 ];
 
 const CATEGORIES = [
@@ -446,7 +482,7 @@ export default function SolutionsHubClient() {
         <div className="max-w-4xl mx-auto relative z-10">
           <h1 data-anim="from-bottom" className="sol-hub-heading">Kvaornux Solutions</h1>
           <p data-anim="from-bottom" data-anim-delay="1" className="text-sm sm:text-base md:text-lg text-[#a5a5a5] max-w-2xl mx-auto leading-relaxed font-light">
-            Explore our complete suite of turnkey iGaming platforms, white-label launches, sportsbook &amp; bookmaker
+            As a global iGaming solutions provider, Kvaornux offers turnkey iGaming platforms, white-label launches, sportsbook &amp; bookmaker
             software, game aggregator APIs, crypto &amp; sweepstakes ecosystems, and dedicated engineering teams.
           </p>
         </div>

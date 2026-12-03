@@ -492,7 +492,7 @@ export default function CasinoPlatformClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Scale your business with an enterprise online casino platform provider and online casino software engine. Our modular iGaming PAM software (player account management system), multi-currency wallet APIs, 20,000+ games aggregator, and iGaming back office software power single and multi-brand casino management software deployments.
+              Scale your business with an enterprise online casino platform provider and gambling software provider. Our modular iGaming PAM software (player account management system), multi-currency wallet APIs, 20,000+ games aggregator, and iGaming back office software power single and multi-brand casino management software deployments.
             </p>
           </div>
         </div>

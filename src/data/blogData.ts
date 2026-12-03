@@ -246,6 +246,45 @@ export const ALL_BLOG_POSTS: BlogPost[] = [
     authorName: 'Kvaornux Editorial Team',
     authorAvatar: '/assets/favicon.webp',
   },
+  {
+    slug: 'white-label-casino-cost',
+    href: '/blog/white-label-casino-cost',
+    title: 'White Label Casino Cost & Online Casino Pricing Guide (2026)',
+    description:
+      'Understand white label casino cost, white label casino pricing, and how much it costs to start an online casino across white label, turnkey, and custom builds.',
+    date: '03.12.2026',
+    readTime: '7 min read',
+    image: '/assets/features/gambling-software-for-sale-banner.webp',
+    tags: ['White Label', 'Casino Pricing', 'B2B Guide'],
+    authorName: 'Kvaornux Editorial Team',
+    authorAvatar: '/assets/favicon.webp',
+  },
+  {
+    slug: 'sportsbook-software-pricing',
+    href: '/blog/sportsbook-software-pricing',
+    title: 'Sportsbook Software Pricing: White Label, Turnkey & API Cost Guide',
+    description:
+      'Compare sportsbook software pricing, sportsbook software cost, and white label sportsbook cost across turnkey, white label, and API integration models.',
+    date: '03.12.2026',
+    readTime: '6 min read',
+    image: '/assets/features/white-label-sportsbook-providers-banner.webp',
+    tags: ['Sportsbook', 'Pricing', 'White Label'],
+    authorName: 'Kvaornux Editorial Team',
+    authorAvatar: '/assets/favicon.webp',
+  },
+  {
+    slug: 'sweepstakes-casino-development-cost',
+    href: '/blog/sweepstakes-casino-development-cost',
+    title: 'Sweepstakes Casino Development Cost: Turnkey vs. Custom Guide',
+    description:
+      'Understand sweepstakes casino development cost across turnkey and custom builds, including dual-currency wallets, AMOE, game integrations, KYC, and geolocation.',
+    date: '03.12.2026',
+    readTime: '6 min read',
+    image: '/assets/features/choosing-sweepstakes-casino-software-provider-banner.webp',
+    tags: ['Sweepstakes', 'Pricing', 'Dual Currency'],
+    authorName: 'Kvaornux Editorial Team',
+    authorAvatar: '/assets/favicon.webp',
+  },
 ];
 
 export function getPreviousBlogPost(currentSlug: string): BlogPost {

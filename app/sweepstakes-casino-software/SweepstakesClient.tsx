@@ -424,7 +424,7 @@ export default function SweepstakesClient() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              As a sweepstakes casino software provider, Kvaornux delivers dual currency casino software, social casino software, and white label social casino solutions. Our Gold Coins and Sweeps Coins platform connects compatible game providers, iGaming geolocation integration, AMOE workflows, and prize-redemption back-office tools.
+              As a sweepstakes casino software provider, Kvaornux delivers dual currency casino software, social casino software, and white label sweepstakes casino solutions (including white label social casino and sweepstakes casino software USA builds where legally applicable). Our Gold Coins and Sweeps Coins platform connects compatible game providers, iGaming geolocation integration, AMOE workflows, and prize-redemption back-office tools.
             </p>
           </div>
 

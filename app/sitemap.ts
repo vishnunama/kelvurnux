@@ -103,6 +103,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: "https://kvaornux.com/cricket-betting-software",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/betting-exchange-software",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/casino-app-development",
+      priority: 0.9,
+    },
+    {
+      url: "https://kvaornux.com/crypto-sportsbook-software",
+      priority: 0.9,
+    },
+    {
       url: "https://kvaornux.com/igaming-case-studies",
       priority: 0.9,
     },
@@ -196,6 +212,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: "https://kvaornux.com/blog/white-label-sportsbook-providers",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/blog/white-label-casino-cost",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/blog/sportsbook-software-pricing",
+      priority: 0.8,
+    },
+    {
+      url: "https://kvaornux.com/blog/sweepstakes-casino-development-cost",
       priority: 0.8,
     },
     {

@@ -6,6 +6,36 @@ import PartnershipBanner from '@/src/components/partnershipbanner/PartnershipBan
 
 const blogs = [
   {
+    title: "White Label Casino Cost & Online Casino Pricing Guide (2026)",
+    description:
+      "Understand white label casino cost, white label casino pricing, and how much it costs to start an online casino across white label, turnkey, and custom builds.",
+    href: "/blog/white-label-casino-cost",
+    tag: "Casino Pricing",
+    readTime: "7 min read",
+    date: "03.12.2026",
+    image: "/assets/features/gambling-software-for-sale-banner.webp",
+  },
+  {
+    title: "Sportsbook Software Pricing: White Label, Turnkey & API Cost Guide",
+    description:
+      "Compare sportsbook software pricing, sportsbook software cost, and white label sportsbook cost across turnkey, white label, and API integration models.",
+    href: "/blog/sportsbook-software-pricing",
+    tag: "Sportsbook Pricing",
+    readTime: "6 min read",
+    date: "03.12.2026",
+    image: "/assets/features/white-label-sportsbook-providers-banner.webp",
+  },
+  {
+    title: "Sweepstakes Casino Development Cost: Turnkey vs. Custom Guide",
+    description:
+      "Understand sweepstakes casino development cost across turnkey and custom builds, including dual-currency wallets, AMOE, game integrations, KYC, and geolocation.",
+    href: "/blog/sweepstakes-casino-development-cost",
+    tag: "Sweepstakes Pricing",
+    readTime: "6 min read",
+    date: "03.12.2026",
+    image: "/assets/features/choosing-sweepstakes-casino-software-provider-banner.webp",
+  },
+  {
     title: "White Label Sportsbook Providers: How to Compare",
     description:
       "Compare white label sportsbook providers by sports coverage, trading controls, fees, match-day support and player data access before signing.",

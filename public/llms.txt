@@ -10,7 +10,9 @@
 - [White Label Casino Solutions](https://kvaornux.com/white-label-casino-solutions): Fast-launch branded white-label casino software.
 - [Custom iGaming Software Development](https://kvaornux.com/custom-igaming-solution): Bespoke casino and sportsbook engineering from scratch.
 - [Casino Website Developer](https://kvaornux.com/casino-website-developer): Custom React/Next.js casino lobbies, mobile apps, and 10,000+ game integrations.
+- [Casino App Development](https://kvaornux.com/casino-app-development): Native iOS, Android, and PWA mobile casino software with biometrics, push CRM, and sweepstakes apps.
 - [Crypto Casino Software](https://kvaornux.com/crypto-casino-software): Bitcoin, multi-chain crypto casino, and crypto sportsbook software.
+- [Crypto Sportsbook Software](https://kvaornux.com/crypto-sportsbook-software): White-label and turnkey Bitcoin & multi-chain crypto sportsbook with 80+ sports and 8-decimal PAM.
 
 ## Sportsbook & Bookmaker Solutions
 - [Sportsbook Software](https://kvaornux.com/sportsbook-software): Enterprise sportsbook platform with live in-play odds across 80+ sports and risk controls.
@@ -19,6 +21,8 @@
 - [Sportsbook API Integration](https://kvaornux.com/sportsbook-api-integration): Sub-140ms WebSocket odds feeds, single-wallet PAM, and modular iFrame.
 - [Sportsbook Developer](https://kvaornux.com/sportsbook-developer): Dedicated custom sportsbook software development.
 - [Bookmaker & PPH Software](https://kvaornux.com/bookmaker-software): Multi-tier agent hierarchies, credit sheets, and retail betting POS.
+- [Cricket Betting Software & API](https://kvaornux.com/cricket-betting-software): Dedicated cricket betting API, ball-by-ball cricket odds API, session/fancy markets, and mobile apps.
+- [Betting Exchange Software](https://kvaornux.com/betting-exchange-software): Peer-to-peer Back & Lay order-matching engine, Lay-liability PAM, white-label exchange, and WebSocket API.
 
 ## Sweepstakes & Social Casino
 - [Sweepstakes Casino Software](https://kvaornux.com/sweepstakes-casino-software): Dual-currency Gold Coins & Sweeps Coins platform with AMOE and geofencing.
