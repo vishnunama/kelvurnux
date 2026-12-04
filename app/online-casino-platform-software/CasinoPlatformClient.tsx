@@ -611,7 +611,7 @@ export default function CasinoPlatformClient() {
                 data-anim="from-top"
                 className="text-center md:text-left text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight"
               >
-                Everything Operators Need in a Modern Casino Platform
+                Complete Casino Management Software for Modern Operators
               </h2>
 
               <p

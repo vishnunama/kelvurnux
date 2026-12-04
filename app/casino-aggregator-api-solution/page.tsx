@@ -3,17 +3,17 @@ import CasinoAggregatorClient from './CasinoAggregatorClient';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Casino Aggregator API Solution | Game Integration API | Kvaornux',
+    absolute: 'Casino Content Aggregator & Game API Solution | Kvaornux',
   },
   description:
-    'Access thousands of casino games through a single unified aggregator API with top game providers, seamless wallet integration, and real-time reporting.',
+    'Enterprise casino content aggregator and casino aggregator API. Connect thousands of slots, live casino, and crash games through one unified API with seamless wallet integration.',
   alternates: {
     canonical: '/casino-aggregator-api-solution',
   },
   openGraph: {
-    title: 'Casino Aggregator API Solution | Game Integration API | Kvaornux',
+    title: 'Casino Content Aggregator & Game API Solution | Kvaornux',
     description:
-      'Access thousands of casino games through a single unified aggregator API with top game providers, seamless wallet integration, and real-time reporting.',
+      'Enterprise casino content aggregator and casino aggregator API. Connect thousands of slots, live casino, and crash games through one unified API with seamless wallet integration.',
     url: 'https://kvaornux.com/casino-aggregator-api-solution',
     siteName: 'Kvaornux',
     type: 'website',
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Casino Aggregator API Solution | Game Integration API | Kvaornux',
+    title: 'Casino Content Aggregator & Game API Solution | Kvaornux',
     description:
-      'Access thousands of casino games through a single unified aggregator API with top game providers, seamless wallet integration, and real-time reporting.',
+      'Enterprise casino content aggregator and casino aggregator API. Connect thousands of slots, live casino, and crash games through one unified API with seamless wallet integration.',
     images: ['https://kvaornux.com/assets/og-image.webp'],
   },
 };

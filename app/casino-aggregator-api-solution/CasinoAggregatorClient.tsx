@@ -391,7 +391,7 @@ export default function CasinoAggregatorAPI({ faqs = [] }: { faqs?: FaqItem[] })
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Connect your casino to slots, live casino, crash, table games and more through one API. Manage game content from one back office, with integration support from our team.
+              As an enterprise casino content aggregator and iGaming game aggregator, Kvaornux connects your casino to slots, live casino, crash, and table games through one unified API—with seamless and transfer wallet integration support.
             </p>
           </div>
 

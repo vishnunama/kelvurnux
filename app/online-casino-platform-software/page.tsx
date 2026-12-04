@@ -3,17 +3,17 @@ import CasinoPlatformClient from './CasinoPlatformClient';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Online Casino Platform Software for iGaming Operators | Kvaornux',
+    absolute: 'Online Casino Platform & Casino Management Software | Kvaornux',
   },
   description:
-    'Scalable online casino platform software for iGaming operators. Modular microservices architecture, PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
+    'Scalable online casino platform software and casino management software for iGaming operators. Modular PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
   alternates: {
     canonical: 'https://kvaornux.com/online-casino-platform-software',
   },
   openGraph: {
-    title: 'Online Casino Platform Software for iGaming Operators | Kvaornux',
+    title: 'Online Casino Platform & Casino Management Software | Kvaornux',
     description:
-      'Scalable online casino platform software for iGaming operators. Modular microservices architecture, PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
+      'Scalable online casino platform software and casino management software for iGaming operators. Modular PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
     url: 'https://kvaornux.com/online-casino-platform-software',
     siteName: 'Kvaornux',
     type: 'website',
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Online Casino Platform Software for iGaming Operators | Kvaornux',
+    title: 'Online Casino Platform & Casino Management Software | Kvaornux',
     description:
-      'Scalable online casino platform software for iGaming operators. Modular microservices architecture, PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
+      'Scalable online casino platform software and casino management software for iGaming operators. Modular PAM engine, unified wallet API, 20,000+ games aggregator, and real-time back office.',
     images: ['https://kvaornux.com/assets/og-image.webp'],
   },
 };
