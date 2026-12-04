@@ -192,7 +192,7 @@ const ALL_SOLUTIONS: SolutionCard[] = [
     description:
       'Real-time iGaming fraud prevention, automated KYC/AML API integration, precision geolocation geofencing, and configurable responsible gaming controls.',
     href: '/igaming-compliance-risk-software',
-    image: '/assets/solutions/sol-18.webp',
+    image: '/assets/solutions/sol-20.webp',
     category: 'Platforms',
   },
   {
