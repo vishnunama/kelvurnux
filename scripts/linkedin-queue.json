@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:08:21.646Z",
+  "updatedAt": "2026-12-04T05:28:01.356Z",
   "items": [
     {
       "slug": "/about-us",
@@ -355,9 +355,9 @@
     },
     {
       "slug": "/igaming-licensing",
-      "title": "iGaming Licensing & Regulations",
-      "description": "Explore gaming licence requirements, costs, application steps and official resources. Plan the software for your casino or sportsbook with Kvaornux.",
-      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+Licensing+%26+Regulations&category=Licensing+Guide&subtitle=Explore+gaming+licence+requirements%2C+costs%2C+application+steps+and+official+resources.+Plan+the+software+for+your+casino+or+sportsb&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Flicensing%2Fchecklist-hero.jpg",
+      "title": "iGaming Licensing & Regulations Guide",
+      "description": "Explore gaming licence requirements, costs, application steps, and iGaming licensing solutions for software readiness. Plan your casino or sportsbook architecture with Kvaornux.",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+Licensing+%26+Regulations+Guide&category=Licensing+Guide&subtitle=Explore+gaming+licence+requirements%2C+costs%2C+application+steps%2C+and+iGaming+licensing+solutions+for+software+readiness.+Plan+your+c&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Flicensing%2Fchecklist-hero.jpg",
       "pageUrl": "https://kvaornux.com/igaming-licensing",
       "status": "pending",
       "addedAt": "2026-11-30T18:46:59.708Z",
@@ -616,6 +616,150 @@
       "addedAt": "2026-11-30T18:46:59.721Z",
       "postedAt": null,
       "category": "Platform Solution"
+    },
+    {
+      "slug": "/betting-exchange-software",
+      "title": "Betting Exchange Software & White Label P2P Platform",
+      "category": "Platform Solution",
+      "description": "Enterprise sports betting exchange software and white label betting exchange platform. Back & Lay order matching, atomic Lay-liability PAM, commission engine, and betting exchange API.",
+      "visualUrl": "https://kvaornux.com/assets/features/gambling-software-for-sale-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Betting+Exchange+Software+%26+White+Label+P2P+Platform&category=Platform+Solution&subtitle=Enterprise+sports+betting+exchange+software+and+white+label+betting+exchange+platform.+Back+%26+Lay+order+matching%2C+atomic+Lay-liabi&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fgambling-software-for-sale-banner.jpg",
+      "pageUrl": "https://kvaornux.com/betting-exchange-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.347Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sportsbook-software-pricing",
+      "title": "Sportsbook Software Pricing & White Label Cost Guide",
+      "category": "iGaming Blog",
+      "description": "Compare sportsbook software pricing, sportsbook software cost, and white label sportsbook cost across turnkey, white label, and API integration models.",
+      "visualUrl": "https://kvaornux.com/assets/features/sportsbook-integration-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Sportsbook+Software+Pricing+%26+White+Label+Cost+Guide&category=iGaming+Blog&subtitle=Compare+sportsbook+software+pricing%2C+sportsbook+software+cost%2C+and+white+label+sportsbook+cost+across+turnkey%2C+white+label%2C+and+AP&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fsportsbook-integration-banner.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sportsbook-software-pricing",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.349Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/sweepstakes-casino-development-cost",
+      "title": "Sweepstakes Casino Development Cost & Pricing Guide",
+      "category": "iGaming Blog",
+      "description": "Understand sweepstakes casino development cost across turnkey and custom builds, including dual-currency wallets, AMOE, game integrations, KYC, and geolocation.",
+      "visualUrl": "https://kvaornux.com/assets/features/what-is-sweepstakes-casino-software-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Sweepstakes+Casino+Development+Cost+%26+Pricing+Guide&category=iGaming+Blog&subtitle=Understand+sweepstakes+casino+development+cost+across+turnkey+and+custom+builds%2C+including+dual-currency+wallets%2C+AMOE%2C+game+integ&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fwhat-is-sweepstakes-casino-software-banner.jpg",
+      "pageUrl": "https://kvaornux.com/blog/sweepstakes-casino-development-cost",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.349Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/blog/white-label-casino-cost",
+      "title": "White Label Casino Cost & Online Casino Pricing Guide",
+      "category": "iGaming Blog",
+      "description": "Understand white label casino cost, white label casino pricing, and how much it costs to start an online casino across white label, turnkey, and custom builds.",
+      "visualUrl": "https://kvaornux.com/assets/features/white-label-casino-integration-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=White+Label+Casino+Cost+%26+Online+Casino+Pricing+Guide&category=iGaming+Blog&subtitle=Understand+white+label+casino+cost%2C+white+label+casino+pricing%2C+and+how+much+it+costs+to+start+an+online+casino+across+white+label&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fwhite-label-casino-integration-banner.jpg",
+      "pageUrl": "https://kvaornux.com/blog/white-label-casino-cost",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.350Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/casino-affiliate-agent-software",
+      "title": "iGaming Affiliate Software & Agent Management",
+      "category": "Platform Solution",
+      "description": "Enterprise iGaming affiliate software and casino affiliate management software. Track RevShare, CPA, hybrid deals, S2S postbacks, and multi-tier agent networks in real time.",
+      "visualUrl": "https://kvaornux.com/assets/features/gambling-software-for-sale-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+Affiliate+Software+%26+Agent+Management&category=Platform+Solution&subtitle=Enterprise+iGaming+affiliate+software+and+casino+affiliate+management+software.+Track+RevShare%2C+CPA%2C+hybrid+deals%2C+S2S+postbacks%2C+&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fgambling-software-for-sale-banner.jpg",
+      "pageUrl": "https://kvaornux.com/casino-affiliate-agent-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.351Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/casino-app-development",
+      "title": "Casino App Development & Mobile Casino Software",
+      "category": "Platform Solution",
+      "description": "Enterprise casino app development company for iOS, Android, and PWA. Online casino app development, sweepstakes casino mobile apps, biometric cashiers, and 20,000+ games.",
+      "visualUrl": "https://kvaornux.com/assets/features/gambling-software-for-sale-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Casino+App+Development+%26+Mobile+Casino+Software&category=Platform+Solution&subtitle=Enterprise+casino+app+development+company+for+iOS%2C+Android%2C+and+PWA.+Online+casino+app+development%2C+sweepstakes+casino+mobile+apps&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fgambling-software-for-sale-banner.jpg",
+      "pageUrl": "https://kvaornux.com/casino-app-development",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.351Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/cricket-betting-software",
+      "title": "Cricket Betting Software & Cricket Betting API",
+      "category": "Platform Solution",
+      "description": "Enterprise cricket betting software, cricket betting API, and cricket odds API. Build cricket betting websites and mobile apps with ball-by-ball odds, session markets, and risk controls.",
+      "visualUrl": "https://kvaornux.com/assets/features/start-your-own-igaming-business-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Cricket+Betting+Software+%26+Cricket+Betting+API&category=Platform+Solution&subtitle=Enterprise+cricket+betting+software%2C+cricket+betting+API%2C+and+cricket+odds+API.+Build+cricket+betting+websites+and+mobile+apps+wit&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fstart-your-own-igaming-business-banner.jpg",
+      "pageUrl": "https://kvaornux.com/cricket-betting-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.351Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/crypto-sportsbook-software",
+      "title": "Crypto Sportsbook Software & White Label Bitcoin Betting",
+      "category": "Platform Solution",
+      "description": "Enterprise crypto sportsbook software, Bitcoin sportsbook software, and white label crypto sportsbook platform. Live odds across 80+ sports, 8-decimal PAM wallets, and risk controls.",
+      "visualUrl": "https://kvaornux.com/assets/features/crypto-casino-white-label-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=Crypto+Sportsbook+Software+%26+White+Label+Bitcoin+Betting&category=Platform+Solution&subtitle=Enterprise+crypto+sportsbook+software%2C+Bitcoin+sportsbook+software%2C+and+white+label+crypto+sportsbook+platform.+Live+odds+across+8&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fcrypto-casino-white-label-banner.jpg",
+      "pageUrl": "https://kvaornux.com/crypto-sportsbook-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.351Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-compliance-risk-software",
+      "title": "iGaming Fraud Detection & Compliance Software",
+      "category": "Platform Solution",
+      "description": "Enterprise iGaming fraud detection software, iGaming fraud prevention, iGaming KYC integration, geolocation, and iGaming compliance software for casino and sportsbook operators.",
+      "visualUrl": "https://kvaornux.com/assets/features/start-your-own-igaming-business-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+Fraud+Detection+%26+Compliance+Software&category=Platform+Solution&subtitle=Enterprise+iGaming+fraud+detection+software%2C+iGaming+fraud+prevention%2C+iGaming+KYC+integration%2C+geolocation%2C+and+iGaming+complianc&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fstart-your-own-igaming-business-banner.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-compliance-risk-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.352Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-crm-bonus-software",
+      "title": "iGaming CRM Platform & Casino Bonus Software",
+      "category": "Platform Solution",
+      "description": "Enterprise iGaming CRM platform and iGaming CRM software for operators. Multi-channel CRM for iGaming, online casino bonus software, VIP loyalty, and retention automation.",
+      "visualUrl": "https://kvaornux.com/assets/features/start-your-own-igaming-business-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+CRM+Platform+%26+Casino+Bonus+Software&category=Platform+Solution&subtitle=Enterprise+iGaming+CRM+platform+and+iGaming+CRM+software+for+operators.+Multi-channel+CRM+for+iGaming%2C+online+casino+bonus+softwar&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fstart-your-own-igaming-business-banner.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-crm-bonus-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.352Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-pam-software",
+      "title": "iGaming PAM Software & Player Account Management",
+      "category": "Platform Solution",
+      "description": "Enterprise iGaming PAM software, player account management software, and player account management system. Integrated fiat & crypto wallets, iGaming back office solutions, and reporting.",
+      "visualUrl": "https://kvaornux.com/assets/features/start-your-own-igaming-business-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+PAM+Software+%26+Player+Account+Management&category=Platform+Solution&subtitle=Enterprise+iGaming+PAM+software%2C+player+account+management+software%2C+and+player+account+management+system.+Integrated+fiat+%26+crypt&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fstart-your-own-igaming-business-banner.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-pam-software",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.354Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/igaming-payment-solutions",
+      "title": "iGaming Payment Solutions & Gateway Integration",
+      "category": "Platform Solution",
+      "description": "Enterprise iGaming payment solutions and iGaming payment gateway integration. Connect fiat cards, local bank rails, crypto cashiers, and multi-currency wallets with automated reconciliation.",
+      "visualUrl": "https://kvaornux.com/assets/features/start-your-own-igaming-business-banner.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+Payment+Solutions+%26+Gateway+Integration&category=Platform+Solution&subtitle=Enterprise+iGaming+payment+solutions+and+iGaming+payment+gateway+integration.+Connect+fiat+cards%2C+local+bank+rails%2C+crypto+cashier&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Ffeatures%2Fstart-your-own-igaming-business-banner.jpg",
+      "pageUrl": "https://kvaornux.com/igaming-payment-solutions",
+      "status": "pending",
+      "addedAt": "2026-12-04T05:28:01.354Z",
+      "postedAt": null
     }
   ]
 }
