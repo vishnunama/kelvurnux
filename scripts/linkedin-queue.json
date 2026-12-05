@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:38:13.381Z",
+  "updatedAt": "2026-12-05T13:38:15.516Z",
   "items": [
     {
       "slug": "/about-us",
@@ -62,9 +62,9 @@
       "description": "Compare casino game aggregation with direct provider integration, including API architecture, maintenance, commercial control, scalability and operational differences.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-game-aggregator-vs-direct-provider-integration.png",
       "pageUrl": "https://kvaornux.com/blog/game-aggregator-vs-direct-provider-integration",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.687Z",
-      "postedAt": null,
+      "postedAt": "2026-12-05T13:38:15.516Z",
       "category": "iGaming Blog"
     },
     {
