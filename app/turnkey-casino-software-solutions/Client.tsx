@@ -266,7 +266,7 @@ export default function TurnkeyCasinoPlatform() {
     },
     {
       id: 2,
-      title: 'Customize Your Casino & Sportsbook',
+      title: 'Customize Your Casino Brand',
       text: (
         <>
           Apply your brand logo, color palette, and custom domain. We configure the player interface for smooth performance across mobile and desktop devices.
@@ -296,7 +296,7 @@ export default function TurnkeyCasinoPlatform() {
       title: 'Launch Your Gaming Business',
       text: (
         <>
-          Deploy your branded casino and sportsbook to live operations with platform source code delivered, supported by ongoing technical assistance.
+          Deploy your branded turnkey casino to live operations with platform source code delivered, supported by ongoing technical assistance.
         </>
       ),
     },
@@ -461,7 +461,7 @@ export default function TurnkeyCasinoPlatform() {
               data-anim="from-bottom"
               data-anim-delay="1"
             >
-              Launch your online casino and sportsbook with KVAORNUX turnkey casino software. As a turnkey online casino provider, we deliver a complete iGaming solution and turnkey gambling platform with casino games, sports betting, payment integrations, an admin dashboard, and full source code included.
+              Launch your online casino with KVAORNUX turnkey iGaming software and turnkey casino software. As a turnkey online casino provider, we deliver a complete turnkey iGaming platform and turnkey gambling platform with casino games, payment integrations, an admin dashboard, and full source code included.
             </p>
           </div>
 
@@ -607,7 +607,7 @@ export default function TurnkeyCasinoPlatform() {
                 data-anim-delay="1"
                 className="hidden md:block text-base lg:text-lg text-gray-400 leading-relaxed"
               >
-                Everything you need to launch and scale your turnkey casino and sportsbook — from frontend and backend software to game integrations, admin tools, and source code included.
+                Everything you need to launch and scale your turnkey casino and iGaming platform — from frontend and backend software to game integrations, admin tools, and source code included.
               </p>
 
               <div
@@ -674,7 +674,7 @@ export default function TurnkeyCasinoPlatform() {
       <StepsSection
         sectionId="launch-process"
         scrollSticky={false}
-        customTitle="How to Launch Your Online Casino & Sportsbook"
+        customTitle="How to Launch Your Turnkey Online Casino"
         customSubtitle="Follow our structured five-step path from initial planning and branding to game configuration, testing, and going live."
         customSteps={turnkeyLaunchSteps}
         customCtaText="Discuss Your Project"
@@ -816,7 +816,7 @@ export default function TurnkeyCasinoPlatform() {
                   Turnkey Casino Software
                 </h3>
                 <p className="text-sm sm:text-base text-[#a5d8d0] mb-6 leading-relaxed font-normal">
-                  Get a complete casino and sportsbook software platform configured for your business, with frontend, backend, admin dashboard, and source code included.
+                  Get a complete turnkey casino and iGaming software platform configured for your business, with frontend, backend, admin dashboard, and source code included.
                 </p>
 
                 <ul className="space-y-3 mb-8">
@@ -825,7 +825,7 @@ export default function TurnkeyCasinoPlatform() {
                       <path d="M12 2L2 12l10 10 10-10L12 2z" />
                     </svg>
                     <span className="text-sm sm:text-[0.95rem] text-[#e2e8f0] font-medium leading-relaxed">
-                      Complete casino and sportsbook platform
+                      Complete turnkey casino &amp; iGaming platform
                     </span>
                   </li>
                   <li className="flex items-start gap-2.5">
@@ -984,7 +984,7 @@ export default function TurnkeyCasinoPlatform() {
       <DiscoverMore
         customItems={turnkeyCasinoDiscoverItems}
         customTitle="Explore Turnkey Casino Capabilities"
-        customSubtitle="Complete casino and sportsbook software, platform source code, and integration infrastructure for ambitious operators."
+        customSubtitle="Complete turnkey casino and iGaming software, platform source code, and integration infrastructure for ambitious operators."
       />
 
       {/* FAQ Section */}

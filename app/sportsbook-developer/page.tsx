@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Sportsbook Developer for Custom Sports Betting Websites',
     description:
-      'Hire a dedicated sportsbook developer or sportsbook development company for custom sports betting websites, sportsbook API integration, live betting engines, and turnkey solutions.',
+      'Hire a dedicated sportsbook developer or sportsbook software development company for custom sports betting websites, sportsbook API integration, live betting engines, and turnkey solutions.',
     url: 'https://kvaornux.com/sportsbook-developer',
     siteName: 'Kvaornux',
     type: 'website',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Sportsbook Developer for Custom Sports Betting Websites',
     description:
-      'Hire a dedicated sportsbook developer or sportsbook development company for custom sports betting websites, sportsbook API integration, live betting engines, and turnkey solutions.',
+      'Hire a dedicated sportsbook developer or sportsbook software development company for custom sports betting websites, sportsbook API integration, live betting engines, and turnkey solutions.',
     images: ['https://kvaornux.com/assets/features/products-and-portfolio-of-white-label-sportsbook-platform.webp'],
   },
 };

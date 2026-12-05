@@ -265,7 +265,7 @@ export default function SportsbookSoftwareClient() {
     <SolutionDetailLayout
       breadcrumbLabel="Sportsbook Software"
       heroTitle="Sportsbook Software & Sports Betting Platform for Operators"
-      heroDescription="Partner with an enterprise sportsbook software provider and sports betting platform provider. As a sports betting software development company, Kvaornux delivers sub-second in-play odds across 80+ sports—including cricket betting software, betting exchange software provider modules, sportsbook payment solutions, and single-wallet PAM."
+      heroDescription="Partner with an enterprise sportsbook B2B and sportsbook software provider. As a sports betting software development company, Kvaornux delivers sub-second in-play odds across 80+ sports—including cricket betting software, betting exchange software provider modules, sportsbook payment solutions, and single-wallet PAM."
       tabsAriaLabel="Core Sportsbook Software Modules"
       tabs={TABS}
       featuresSection={{

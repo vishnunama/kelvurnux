@@ -4,17 +4,17 @@ import { TURNKEY_FAQS } from "./faqData";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Turnkey Casino Software & Solutions | KVAORNUX",
+    absolute: "Turnkey Casino & iGaming Software Solutions | Kvaornux",
   },
   description:
-    "Launch your casino and sportsbook with KVAORNUX turnkey casino software. Get a complete gaming platform with source code, game integrations, and admin tools.",
+    "Launch your online casino with Kvaornux turnkey iGaming software and turnkey casino software. Complete turnkey iGaming platform with source code, game integrations, and admin tools.",
   alternates: {
     canonical: "/turnkey-casino-software-solutions",
   },
   openGraph: {
-    title: "Turnkey Casino Software & Solutions | KVAORNUX",
+    title: "Turnkey Casino & iGaming Software Solutions | Kvaornux",
     description:
-      "Launch your casino and sportsbook with KVAORNUX turnkey casino software. Get a complete gaming platform with source code, game integrations, and admin tools.",
+      "Launch your online casino with Kvaornux turnkey iGaming software and turnkey casino software. Complete turnkey iGaming platform with source code, game integrations, and admin tools.",
     url: "https://kvaornux.com/turnkey-casino-software-solutions",
     siteName: "Kvaornux",
     type: "website",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Turnkey Casino Software & Solutions | KVAORNUX",
+    title: "Turnkey Casino & iGaming Software Solutions | Kvaornux",
     description:
-      "Launch your casino and sportsbook with KVAORNUX turnkey casino software. Get a complete gaming platform with source code, game integrations, and admin tools.",
+      "Launch your online casino with Kvaornux turnkey iGaming software and turnkey casino software. Complete turnkey iGaming platform with source code, game integrations, and admin tools.",
     images: ["https://kvaornux.com/assets/og-image.webp"],
   },
 };
