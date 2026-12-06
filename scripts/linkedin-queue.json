@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:49:39.211Z",
+  "updatedAt": "2026-12-06T13:49:41.551Z",
   "items": [
     {
       "slug": "/about-us",
@@ -84,9 +84,9 @@
       "description": "Learn how iGaming software development works, from platform architecture, PAM and wallets to casino, sportsbook, game aggregation, payments, security and integrations.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-igaming-software-development.png",
       "pageUrl": "https://kvaornux.com/blog/igaming-software-development",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.689Z",
-      "postedAt": null,
+      "postedAt": "2026-12-06T13:49:41.551Z",
       "category": "iGaming Blog"
     },
     {
