@@ -278,17 +278,9 @@
 
 'use client';
 
-import { useEffect, useState } from 'react';
-
 export default function HeroSection() {
-  const [isLoaded, setIsLoaded] = useState(false);
-
-  useEffect(() => {
-    setIsLoaded(true);
-  }, []);
-
   return (
-    <section className="hero-section relative overflow-hidden bg-[#0b0b0f]">
+    <section className="hero-section relative overflow-hidden bg-[#0b0b0f] pt-64 pb-[4.5rem] md:py-24">
       {/* Static High Performance Gradient Background */}
       <div
         className="absolute inset-0 pointer-events-none"
@@ -314,7 +306,7 @@ export default function HeroSection() {
       />
 
       {/* Hero Image */}
-      <div className="hero-img">
+      <div className="hero-img h-[320px] md:h-full">
         <div className="hero-img-overlay" />
         <img
           src="/assets/hero-img-v3.webp"
@@ -330,8 +322,8 @@ export default function HeroSection() {
       </div>
 
       {/* Container */}
-      <div className="container-hero">
-        <div className="hero-content-wrap">
+      <div className="container-hero px-5 md:px-12 lg:px-20">
+        <div className="hero-content-wrap max-w-full md:max-w-[65%] lg:max-w-[52%]">
 
           {/* Small Text */}
           <div
