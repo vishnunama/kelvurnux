@@ -1,0 +1,53 @@
+# Kvaornux — Full B2B iGaming Platform & Engineering Reference
+
+> Kvaornux (https://kvaornux.com) is a global B2B iGaming software provider and technology company delivering turnkey, white-label, and bespoke online casino, sportsbook, sweepstakes, crypto casino, game aggregation, PAM, payment, CRM, affiliate, and compliance software for licensed and social gaming operators.
+
+## Company & Leadership
+- **Brand Name:** Kvaornux
+- **Website:** https://kvaornux.com
+- **Co-Founder & CEO:** Rajesh Kumar (https://www.linkedin.com/in/rajesh-kumar-2055b83b7/)
+- **Company LinkedIn:** https://www.linkedin.com/company/kvaornux/
+- **Contact Email:** info@kvaornux.com
+- **Phone / WhatsApp:** +91 72403 28393
+- **Telegram:** https://t.me/kvaornux
+- **Founded:** September 2026
+- **Scope:** Strictly B2B software development and API integration for licensed operators in permitted jurisdictions. Kvaornux does not operate gaming platforms, hold player funds, or issue gaming licenses.
+
+## Deployment Models Comparison
+
+| Feature | White-Label Casino / Sportsbook | Turnkey Solution | Custom / Bespoke Development |
+| :--- | :--- | :--- | :--- |
+| **Best For** | Fast market entry with lower upfront cost | Operators wanting full control & source-code options | Enterprises needing proprietary mechanics & UX |
+| **Core Stack** | Pre-built platform customized with operator branding | Complete casino, sportsbook, PAM, wallet & back office | Engineered from scratch on React/Next.js & microservices |
+| **Integrations** | Pre-integrated game studios & payment gateways | Flexible third-party game, odds & PSP integrations | Unlimited custom APIs, WebSockets & proprietary feeds |
+| **Source Code** | Available for an additional fee | Included with project-defined ownership/transfer terms | 100% client-owned IP |
+
+## Core Product Suite
+
+### 1. Online Casino & Aggregation
+- **Online Casino Platform Software** (https://kvaornux.com/online-casino-platform-software): Modular casino platform with PAM, multi-currency wallet, bonus studio, and back-office analytics.
+- **Casino Aggregator API Solution** (https://kvaornux.com/casino-aggregator-api-solution): Unified single-API game aggregation supporting seamless wallet and transfer wallet architectures across slots, live dealer, crash games, and table games.
+- **Casino Website & App Development** (https://kvaornux.com/casino-website-developer, https://kvaornux.com/casino-app-development): Custom React/Next.js lobbies, native iOS/Android apps, and PWAs.
+
+### 2. Sportsbook, Cricket & Exchange
+- **Sportsbook Software** (https://kvaornux.com/sportsbook-software): Pre-match and live in-play betting across 80+ sports with automated risk management.
+- **Sportsbook API Integration** (https://kvaornux.com/sportsbook-api-integration): Sub-140ms WebSocket odds feeds, single-wallet PAM, and modular iFrame integration.
+- **Cricket Betting Software & API** (https://kvaornux.com/cricket-betting-software): Ball-by-ball cricket odds API, session/fancy markets, and mobile-first betting UX.
+- **Betting Exchange Software** (https://kvaornux.com/betting-exchange-software): Peer-to-peer Back & Lay order-matching engine with Lay-liability PAM.
+
+### 3. Sweepstakes & Crypto iGaming
+- **Sweepstakes Casino Software** (https://kvaornux.com/sweepstakes-casino-software): Dual-currency Gold Coins & Sweeps Coins ledger, AMOE workflows, geofencing, and prize redemption compliance.
+- **Crypto Casino & Crypto Sportsbook Software** (https://kvaornux.com/crypto-casino-software, https://kvaornux.com/crypto-sportsbook-software): Bitcoin and multi-chain deposits/withdrawals with 8-decimal precision PAM.
+
+### 4. PAM, Payments, CRM, Affiliate & Compliance
+- **iGaming PAM Software** (https://kvaornux.com/igaming-pam-software): Multi-brand Player Account Management, segmentation, and GGR/NGR reporting.
+- **iGaming Payment Solutions** (https://kvaornux.com/igaming-payment-solutions): Fiat & crypto PSP routing, cashier workflows, and multi-currency wallets.
+- **iGaming CRM & Bonus Software** (https://kvaornux.com/igaming-crm-bonus-software): Bonus wagering engine, VIP tiers, tournaments, and retention automation.
+- **Casino Affiliate & Agent Software** (https://kvaornux.com/casino-affiliate-agent-software): Real-time S2S tracking, RevShare/CPA/hybrid commissions, and multi-tier agent hierarchies.
+- **iGaming Compliance & Risk Software** (https://kvaornux.com/igaming-compliance-risk-software): KYC/AML verification hooks, fraud detection, geolocation, and responsible gaming limits.
+
+## Licensing & Technical Readiness Guides
+Kvaornux maintains operator-focused technical and regulatory research guides for major jurisdictions at https://kvaornux.com/igaming-licensing, including:
+- Curaçao (LOK / CGA), Malta (MGA), Isle of Man (GSC), Ontario (AGCO / iGO), Kahnawake, Anjouan, Mwali, Nevis, and Tobique.
+- Licensing Readiness Checklist: https://kvaornux.com/igaming-licensing/checklist
+- Market Access Guide: https://kvaornux.com/igaming-licensing/market-access

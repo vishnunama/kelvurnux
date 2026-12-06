@@ -65,7 +65,7 @@ const styles = `
   .sol-card-img {
     z-index: 2;
     height: 340px;
-    margin-bottom: -175px;
+    margin-bottom: -238px;
     display: flex;
     justify-content: center;
     align-items: flex-start;
@@ -84,7 +84,7 @@ const styles = `
     flex-grow: 1;
     display: flex;
     flex-direction: column;
-    padding: 165px 18px 18px;
+    padding: 215px 18px 18px;
   }
 
   .sol-card-inner::before {
@@ -132,11 +132,11 @@ const styles = `
   @media (max-width: 768px) {
     .sol-card-img {
       height: 250px;
-      margin-bottom: -120px;
+      margin-bottom: -175px;
     }
 
     .sol-card-inner {
-      padding: 120px 14px 14px;
+      padding: 165px 14px 14px;
     }
 
     .sol-card-content {
@@ -268,15 +268,12 @@ export default function SolutionsSection() {
               }}
               style={{ overflow: 'visible' }}
             >
-              {solutionsData.map((solution, index) => (
+              {solutionsData.map((solution) => (
                 <SwiperSlide
                   key={solution.id}
                   style={{ width: 'auto', height: 'auto', overflow: 'visible' }}
                 >
                   <div
-                    ref={(el) => { if (el) elementsRef.current[2 + index] = el; }}
-                    data-anim="from-bottom"
-                    data-anim-delay={index + 1}
                     className="w-[84vw] sm:w-[400px] md:w-[440px] lg:w-[470px] h-full flex flex-col"
                   >
                     <Link href={solution.ctaHref} className="sol-card flex-grow">

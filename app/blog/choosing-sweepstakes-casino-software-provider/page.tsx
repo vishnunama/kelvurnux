@@ -27,7 +27,18 @@ export default function Page() {
     headline: articleTitle, description: articleDescription, url,
     image: 'https://kvaornux.com' + articleImage,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    author: { '@type': 'Organization', name: 'Kvaornux Editorial Team' },
+    author: {
+      "@type": "Person",
+      name: "Rajesh Kumar",
+      jobTitle: "Co-Founder & CEO",
+      url: "https://www.linkedin.com/in/rajesh-kumar-2055b83b7/",
+      sameAs: ["https://www.linkedin.com/in/rajesh-kumar-2055b83b7/"],
+      worksFor: {
+        "@type": "Organization",
+        name: "Kvaornux",
+        url: "https://kvaornux.com",
+      },
+    },
     publisher: { '@type': 'Organization', name: 'Kvaornux', url: 'https://kvaornux.com/' },
   };
   const breadcrumb = {

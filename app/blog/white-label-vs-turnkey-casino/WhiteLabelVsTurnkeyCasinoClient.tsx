@@ -463,7 +463,7 @@ export default function WhiteLabelVsTurnkeyCasinoClient() {
         readTime="5 min read"
         tags={['White Label', 'Turnkey Casino', 'Platform Comparison', 'Casino Source Code']}
         bannerImage="/assets/features/white-label-vs-turnkey-casino-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="White Label vs Turnkey Casino"
       />

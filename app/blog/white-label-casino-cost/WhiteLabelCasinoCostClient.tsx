@@ -211,7 +211,7 @@ export default function WhiteLabelCasinoCostClient() {
         readTime="7 min read"
         tags={['White Label', 'Casino Pricing', 'B2B Guide']}
         bannerImage="/assets/features/gambling-software-for-sale-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="White Label Casino Cost"
       />

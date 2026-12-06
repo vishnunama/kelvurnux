@@ -309,10 +309,12 @@ export default function BrandValuesSection() {
         {/* Background Image */}
         <div className="section-bg absolute top-0 inset-x-0 h-[450px] sm:h-[550px] md:h-[650px] pointer-events-none z-0 overflow-hidden">
           <img
-            width="1440"
+            width="1376"
+            height="768"
             loading="lazy"
+            decoding="async"
             alt=""
-            src="/assets/brand-values-bg-v2.jpg"
+            src="/assets/brand-values-bg-v2.webp"
             className="image-cover is-live-casino w-full h-full object-cover object-top"
           />
           {/* Gradient: Top fades from #0b0b0f to match upper section, middle stays clear, bottom fades into #0b0b0f */}

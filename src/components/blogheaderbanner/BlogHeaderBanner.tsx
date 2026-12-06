@@ -12,6 +12,7 @@ interface BlogHeaderBannerProps {
   authorName?: string;
   authorRole?: string;
   authorAvatar?: string;
+  authorLinkedIn?: string;
   factCheckerName?: string;
   factCheckerRole?: string;
   factCheckerAvatar?: string;
@@ -24,9 +25,10 @@ const BlogHeaderBanner: FC<BlogHeaderBannerProps> = ({
   readTime = '15 min read',
   tags = ['Casino', 'Sportsbook', 'Turnkey', 'White Label'],
   bannerImage = '/assets/features/casino-game-providers-api-aggregator.webp',
-  authorName = 'Kvaornux Editorial Team',
-  authorRole = 'iGaming Expert',
-  authorAvatar,
+  authorName = 'Rajesh Kumar',
+  authorRole = 'Co-Founder & CEO',
+  authorAvatar = '/assets/rajesh-kumar.jpg',
+  authorLinkedIn = 'https://www.linkedin.com/in/rajesh-kumar-2055b83b7/',
   factCheckerName = 'Technical Review Team',
   factCheckerRole = 'B2B Solutions Manager',
   factCheckerAvatar,
@@ -232,23 +234,56 @@ const BlogHeaderBanner: FC<BlogHeaderBannerProps> = ({
         }
 
         .post-banner-author-icon {
-          width: 1.6rem;
-          height: 1.6rem;
+          width: 2.25rem;
+          height: 2.25rem;
           border-radius: 50%;
           overflow: hidden;
-          border: none;
+          border: 1.5px solid rgba(0, 235, 170, 0.45);
           flex-shrink: 0;
           background: #1f252e;
           display: flex;
           align-items: center;
           justify-content: center;
-          padding: 0.25rem;
         }
 
         .post-banner-author-icon img {
           width: 100%;
           height: 100%;
           object-fit: cover;
+          object-position: top center;
+        }
+
+        .post-banner-author-link {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.6rem;
+          text-decoration: none;
+          transition: opacity 0.2s ease;
+        }
+
+        .post-banner-author-link:hover .post-banner-author-name {
+          color: #00ebaa;
+        }
+
+        .linkedin-badge {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 2rem;
+          height: 2rem;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.14);
+          border: 1px solid rgba(255, 255, 255, 0.22);
+          color: #ffffff !important;
+          margin-left: 0.5rem;
+          vertical-align: middle;
+          transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .post-banner-author-link:hover .linkedin-badge {
+          transform: translateY(-1px);
+          background: rgba(0, 235, 170, 0.18);
+          border-color: rgba(0, 235, 170, 0.5);
         }
 
         .post-banner-author-name {
@@ -384,19 +419,50 @@ const BlogHeaderBanner: FC<BlogHeaderBannerProps> = ({
         <div className="post-banner-authors">
           <div className="post-banner-author-content">
             <span className="post-banner-author-title">Author:</span>
-            <div className="post-banner-author-icon">
-              {authorAvatar ? (
-                <img src={authorAvatar} alt={authorName} />
-              ) : (
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="12" cy="7" r="4" stroke="#9ca3af" strokeWidth="2" />
-                  <path d="M4 21C4 16.5817 7.58172 13 12 13C16.4183 13 20 16.5817 20 21" stroke="#9ca3af" strokeWidth="2" strokeLinecap="round" />
-                </svg>
-              )}
-            </div>
-            <div className="post-banner-author-name">
-              {authorName} {authorRole ? <span>/ {authorRole}</span> : null}
-            </div>
+            {authorLinkedIn ? (
+              <a
+                href={authorLinkedIn}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${authorName} on LinkedIn`}
+                className="post-banner-author-link"
+              >
+                <div className="post-banner-author-icon">
+                  {authorAvatar ? (
+                    <img src={authorAvatar} alt={authorName} />
+                  ) : (
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="12" cy="7" r="4" stroke="#9ca3af" strokeWidth="2" />
+                      <path d="M4 21C4 16.5817 7.58172 13 12 13C16.4183 13 20 16.5817 20 21" stroke="#9ca3af" strokeWidth="2" strokeLinecap="round" />
+                    </svg>
+                  )}
+                </div>
+                <div className="post-banner-author-name">
+                  {authorName} {authorRole ? <span>/ {authorRole}</span> : null}
+                  <span className="linkedin-badge" title="View LinkedIn Profile">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            ) : (
+              <>
+                <div className="post-banner-author-icon">
+                  {authorAvatar ? (
+                    <img src={authorAvatar} alt={authorName} />
+                  ) : (
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="12" cy="7" r="4" stroke="#9ca3af" strokeWidth="2" />
+                      <path d="M4 21C4 16.5817 7.58172 13 12 13C16.4183 13 20 16.5817 20 21" stroke="#9ca3af" strokeWidth="2" strokeLinecap="round" />
+                    </svg>
+                  )}
+                </div>
+                <div className="post-banner-author-name">
+                  {authorName} {authorRole ? <span>/ {authorRole}</span> : null}
+                </div>
+              </>
+            )}
           </div>
 
           {factCheckerName ? (

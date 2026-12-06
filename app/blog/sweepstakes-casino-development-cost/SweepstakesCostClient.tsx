@@ -159,7 +159,7 @@ export default function SweepstakesCostClient() {
         readTime="6 min read"
         tags={['Sweepstakes', 'Pricing', 'Dual Currency']}
         bannerImage="/assets/features/choosing-sweepstakes-casino-software-provider-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Sweepstakes Casino Development Cost"
       />

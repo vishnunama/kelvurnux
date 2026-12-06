@@ -471,7 +471,7 @@ export default function SportsbookIntegrationClient() {
         readTime="6 min read"
         tags={['Sportsbook Integration', 'Sports Betting API', 'Turnkey', 'Shared Wallet']}
         bannerImage="/assets/features/sportsbook-integration-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Sportsbook Integration"
       />

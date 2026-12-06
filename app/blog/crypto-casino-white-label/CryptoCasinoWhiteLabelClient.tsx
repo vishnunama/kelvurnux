@@ -519,7 +519,7 @@ export default function CryptoCasinoWhiteLabelClient() {
         readTime="8 min read"
         tags={['Crypto Casino', 'White Label', 'Operator Checklist', 'Turnkey']}
         bannerImage="/assets/features/crypto-casino-white-label-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Crypto Casino White Label"
       />

@@ -170,7 +170,7 @@ export default function SportsbookPricingClient() {
         readTime="6 min read"
         tags={['Sportsbook', 'Pricing', 'White Label']}
         bannerImage="/assets/features/white-label-sportsbook-providers-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Sportsbook Software Pricing"
       />

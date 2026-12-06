@@ -550,7 +550,7 @@ export default function WhiteLabelCasinoIntegrationClient() {
         readTime="6 min read"
         tags={['White Label', 'Game API', 'Payment Integration', 'Casino Wallet']}
         bannerImage="/assets/features/white-label-casino-integration-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="White Label Casino Integration"
       />

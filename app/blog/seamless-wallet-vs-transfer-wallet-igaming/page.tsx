@@ -51,8 +51,16 @@ export default function Page() {
     datePublished: '2026-09-28',
     dateModified: '2026-09-28',
     author: {
-      '@type': 'Organization',
-      name: 'Kvaornux Editorial Team',
+      "@type": "Person",
+      name: "Rajesh Kumar",
+      jobTitle: "Co-Founder & CEO",
+      url: "https://www.linkedin.com/in/rajesh-kumar-2055b83b7/",
+      sameAs: ["https://www.linkedin.com/in/rajesh-kumar-2055b83b7/"],
+      worksFor: {
+        "@type": "Organization",
+        name: "Kvaornux",
+        url: "https://kvaornux.com",
+      },
     },
     publisher: {
       '@type': 'Organization',

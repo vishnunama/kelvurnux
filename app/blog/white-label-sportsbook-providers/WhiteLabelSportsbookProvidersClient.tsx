@@ -487,7 +487,7 @@ export default function WhiteLabelSportsbookProvidersClient() {
         readTime="7 min read"
         tags={['Sportsbook', 'White Label', 'Sports Betting', 'Trading & Risk']}
         bannerImage="/assets/features/white-label-sportsbook-providers-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="White Label Sportsbook Providers"
       />

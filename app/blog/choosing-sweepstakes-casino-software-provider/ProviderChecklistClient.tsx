@@ -797,7 +797,7 @@ export default function ProviderChecklistClient() {
         readTime="14 min read"
         tags={['Sweepstakes Software Providers', 'Turnkey vs Custom', 'AMOE Rules', 'Buyer Guide']}
         bannerImage="/assets/features/choosing-sweepstakes-casino-software-provider-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Sweepstakes Software Providers"
       />

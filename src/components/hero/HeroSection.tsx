@@ -317,7 +317,11 @@ export default function HeroSection() {
       <div className="hero-img">
         <div className="hero-img-overlay" />
         <img
-          src="/assets/hero-img-v3.jpg"
+          src="/assets/hero-img-v3.webp"
+          srcSet="/assets/hero-img-v3-768.webp 768w, /assets/hero-img-v3.webp 1376w"
+          sizes="100vw"
+          width={1376}
+          height={768}
           fetchPriority="high"
           decoding="async"
           alt="Kvaornux B2B iGaming Technology Solution"

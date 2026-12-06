@@ -1,7 +1,9 @@
 import type { MetadataRoute } from "next";
 
+const LAST_MODIFIED = new Date("2026-12-07");
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const entries: MetadataRoute.Sitemap = [
     {
       url: "https://kvaornux.com/",
       priority: 1.0,
@@ -295,4 +297,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
   ];
+
+  return entries.map((entry) => ({
+    ...entry,
+    lastModified: entry.lastModified ?? LAST_MODIFIED,
+    changeFrequency:
+      entry.changeFrequency ?? ((entry.priority ?? 0.5) >= 0.8 ? "weekly" : "monthly"),
+  }));
 }

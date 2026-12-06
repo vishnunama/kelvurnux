@@ -444,7 +444,7 @@ export default function GamblingSoftwareForSaleClient() {
         readTime="6 min read"
         tags={['Gambling Software for Sale', 'Casino Source Code', 'Casino Game API', 'White Label', 'Turnkey']}
         bannerImage="/assets/features/gambling-software-for-sale-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Gambling Software for Sale"
       />

@@ -82,8 +82,90 @@ export default function JurisdictionDetailClient({ data }: Props) {
     ...(hasFaqs ? [{ id: 'frequently-asked-questions', title: 'Frequently Asked Questions' }] : []),
   ];
 
+  const pageUrl = `https://kvaornux.com/igaming-licensing/${data.slug}`;
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: 'https://kvaornux.com/',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'iGaming Licensing',
+        item: 'https://kvaornux.com/igaming-licensing',
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: data.jurisdiction,
+        item: pageUrl,
+      },
+    ],
+  };
+
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: data.title,
+    description: data.summary,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': pageUrl,
+    },
+    author: {
+      '@type': 'Organization',
+      name: 'Kvaornux',
+      url: 'https://kvaornux.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Kvaornux',
+      url: 'https://kvaornux.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://kvaornux.com/assets/logo.webp',
+      },
+    },
+    ...(data.reviewDate ? { dateModified: data.reviewDate } : {}),
+  };
+
+  const faqSchema = hasFaqs
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: data.faqs!.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+          },
+        })),
+      }
+    : null;
+
   return (
     <div className="min-h-screen bg-[#0b0b0f] text-white selection:bg-[#00ebaa] selection:text-black">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <style>{`
         @keyframes from-bottom {
           from { opacity: 0; transform: translateY(20px); }

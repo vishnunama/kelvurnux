@@ -468,7 +468,7 @@ export default function StartYourOwnIgamingBusinessClient() {
         readTime="7 min read"
         tags={['iGaming Launch', 'Operator Checklist', 'Platform Demo', 'Turnkey']}
         bannerImage="/assets/features/start-your-own-igaming-business-banner.webp"
-        authorRole="Editorial Team"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         breadcrumbCurrent="Start Your Own iGaming Business"
       />

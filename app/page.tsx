@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
-import BrandValuesSection from "@/src/components/brandvaluessection/Brandvaluessection";
-import ContactForm from "@/src/components/contactform/ContactForm";
-import FAQSection from "@/src/components/FAQSection/FAQSection";
-import FeaturesSection from "@/src/components/features/FeaturesSection";
+import dynamic from "next/dynamic";
 import HeroSection from "@/src/components/hero/HeroSection";
-import OpportunitiesSection from "@/src/components/opportunitiessection/Opportunitiessection";
-import ProvidersSection from "@/src/components/providerssection/ProvidersSection";
-import PaymentGatewaysSection from "@/src/components/paymentgateways/PaymentGatewaysSection";
-import SolutionsSection from "@/src/components/solutionssection/Solutionssection";
-import StepsSection from "@/src/components/stepssection/StepsSection";
-import TestimonialsSection from "@/src/components/testimonials/TestimonialsSection";
+import FeaturesSection from "@/src/components/features/FeaturesSection";
+import BrandValuesSection from "@/src/components/brandvaluessection/Brandvaluessection";
+
+const ProvidersSection = dynamic(() => import("@/src/components/providerssection/ProvidersSection"));
+const PaymentGatewaysSection = dynamic(() => import("@/src/components/paymentgateways/PaymentGatewaysSection"));
+const SolutionsSection = dynamic(() => import("@/src/components/solutionssection/Solutionssection"));
+const StepsSection = dynamic(() => import("@/src/components/stepssection/StepsSection"));
+const TestimonialsSection = dynamic(() => import("@/src/components/testimonials/TestimonialsSection"));
+const BlogInsightsSection = dynamic(() => import("@/src/components/blogsection/BlogInsightsSection"));
+const FAQSection = dynamic(() => import("@/src/components/FAQSection/FAQSection"));
+const OpportunitiesSection = dynamic(() => import("@/src/components/opportunitiessection/Opportunitiessection"));
+const ContactForm = dynamic(() => import("@/src/components/contactform/ContactForm"));
 
 export const metadata: Metadata = {
   title: {
@@ -106,6 +109,14 @@ export default function Home() {
       'Kvaornux is an iGaming technology company providing casino platforms, sportsbook technology, game aggregation, PAM and wallet systems, back-office tools, payment integrations and bespoke iGaming development.',
     email: 'info@kvaornux.com',
     telephone: '+917240328393',
+    foundingDate: '2026-09-07',
+    founder: {
+      '@type': 'Person',
+      name: 'Rajesh Kumar',
+      jobTitle: 'Co-Founder & CEO',
+      url: 'https://www.linkedin.com/in/rajesh-kumar-2055b83b7/',
+      sameAs: ['https://www.linkedin.com/in/rajesh-kumar-2055b83b7/'],
+    },
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+917240328393',
@@ -122,6 +133,19 @@ export default function Home() {
     url: 'https://kvaornux.com',
   };
 
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: homepageFaqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+
   return (
     <div className="bg-[#0b0b0f]">
       <script
@@ -132,6 +156,10 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <HeroSection />
       <FeaturesSection />
       <BrandValuesSection />
@@ -140,6 +168,7 @@ export default function Home() {
       <SolutionsSection />
       <StepsSection startFromFirst={true} />
       <TestimonialsSection />
+      <BlogInsightsSection />
       <FAQSection customFaqData={homepageFaqs} />
       <OpportunitiesSection />
       <section id="contact-form-section">

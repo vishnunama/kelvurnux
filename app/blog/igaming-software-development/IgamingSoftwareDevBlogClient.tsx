@@ -983,8 +983,8 @@ export default function IgamingSoftwareDevBlogClient() {
         tags={['iGaming Development', 'Platform Architecture', 'PAM & Wallet', 'Game Aggregation']}
         bannerImage="/assets/features/igaming-software-development-banner.webp"
         breadcrumbCurrent="iGaming Software Development"
-        authorName="Kvaornux"
-        authorRole=""
+        authorName="Rajesh Kumar"
+        authorRole="Co-Founder & CEO"
         factCheckerName=""
         factCheckerRole=""
       />
