@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:23:00.644Z",
+  "updatedAt": "2026-12-06T06:23:02.809Z",
   "items": [
     {
       "slug": "/about-us",
@@ -73,9 +73,9 @@
       "description": "Learn how casino game API integration works, from authentication and game launch to wallet transactions, bet and win callbacks, refunds, logging and testing.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-how-casino-game-api-integration-works.png",
       "pageUrl": "https://kvaornux.com/blog/how-casino-game-api-integration-works",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.688Z",
-      "postedAt": null,
+      "postedAt": "2026-12-06T06:23:02.809Z",
       "category": "iGaming Blog"
     },
     {
