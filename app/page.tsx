@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
+import { preload } from "react-dom";
 import HeroSection from "@/src/components/hero/HeroSection";
 import FeaturesSection from "@/src/components/features/FeaturesSection";
 import BrandValuesSection from "@/src/components/brandvaluessection/Brandvaluessection";
@@ -99,6 +100,13 @@ const homepageFaqs = [
 ];
 
 export default function Home() {
+  preload("/assets/hero-img-v3-768.webp", {
+    as: "image",
+    imageSrcSet: "/assets/hero-img-v3-768.webp 768w, /assets/hero-img-v3.webp 1376w",
+    imageSizes: "100vw",
+    fetchPriority: "high",
+  });
+
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',

@@ -335,14 +335,12 @@ export default function HeroSection() {
 
           {/* Small Text */}
           <div
-            className={`text-base md:text-lg font-normal transition-all duration-700 ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-              }`}
+            className="text-base md:text-lg font-normal transition-[opacity,transform] duration-500 opacity-100 translate-y-0"
             style={{
               background: 'linear-gradient(147deg, rgba(255, 255, 255, 0.33) 10%, rgba(61, 75, 71, 0.33) 90%), #fff',
               backgroundClip: 'text',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
-              transitionDelay: isLoaded ? '0.1s' : '0s',
             }}
           >
             GLOBAL B2B iGAMING TECHNOLOGY
@@ -350,14 +348,12 @@ export default function HeroSection() {
 
           {/* Main Title */}
           <h1
-            className={`font-bold leading-tight tracking-tight transition-all duration-700 hero-h1 ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-              }`}
+            className="font-bold leading-tight tracking-tight transition-[opacity,transform] duration-500 hero-h1 opacity-100 translate-y-0"
             style={{
               background: 'linear-gradient(147deg, rgba(255, 255, 255, 0.33) 10%, rgba(61, 75, 71, 0.33) 90%), #fff',
               backgroundClip: 'text',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
-              transitionDelay: isLoaded ? '0.2s' : '0s',
             }}
           >
             iGaming Software Built Around Your Business
@@ -365,22 +361,14 @@ export default function HeroSection() {
 
           {/* Subtitle */}
           <p
-            className={`font-normal leading-relaxed text-[#a5a5a5] transition-all duration-700 hero-subtitle ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-              }`}
-            style={{
-              transitionDelay: isLoaded ? '0.3s' : '0s',
-            }}
+            className="font-normal leading-relaxed text-[#a5a5a5] transition-[opacity,transform] duration-500 hero-subtitle opacity-100 translate-y-0"
           >
             As an enterprise iGaming software provider, Kvaornux delivers B2B iGaming solutions across white-label casino, turnkey casino and sportsbook, and sweepstakes platforms—customizing your design, games, and payments.
           </p>
 
           {/* Dual Action CTA Buttons */}
           <div
-            className={`transition-all duration-700 flex flex-wrap items-center gap-3 sm:gap-4 w-full ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-              }`}
-            style={{
-              transitionDelay: isLoaded ? '0.4s' : '0s',
-            }}
+            className="transition-[opacity,transform] duration-500 flex flex-wrap items-center gap-3 sm:gap-4 w-full opacity-100 translate-y-0"
           >
             <button
               onClick={() => {

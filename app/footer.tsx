@@ -45,6 +45,8 @@ export default function Footer() {
               <img
                 src="/assets/logo.webp"
                 alt="Kvaornux"
+                width={170}
+                height={44}
                 className="h-9 md:h-11 w-auto object-contain block bg-transparent"
               />
             </Link>

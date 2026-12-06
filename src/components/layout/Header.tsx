@@ -657,6 +657,8 @@ export default function Header() {
             <img
               src="/assets/logo.webp"
               alt="Kvaornux"
+              width={185}
+              height={48}
               className="h-10 md:h-12 w-auto object-contain block bg-transparent"
             />
           </Link>
