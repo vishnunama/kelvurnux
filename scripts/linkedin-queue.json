@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:00:33.205Z",
+  "updatedAt": "2026-12-10T20:00:35.481Z",
   "items": [
     {
       "slug": "/about-us",
@@ -128,9 +128,9 @@
       "description": "Learn how sweepstakes casino API integration connects games, aggregators and dual-currency wallets, including Gold Coin and Sweeps Coin sessions, wallet callbacks, bet/win transactions, rollbacks and reconciliation.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-sweepstakes-casino-api-integration.png",
       "pageUrl": "https://kvaornux.com/blog/sweepstakes-casino-api-integration",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.692Z",
-      "postedAt": null,
+      "postedAt": "2026-12-10T20:00:35.481Z",
       "category": "iGaming Blog"
     },
     {
