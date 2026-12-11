@@ -8,7 +8,6 @@ import {
   Cpu,
   Globe,
   Layers,
-  Send,
   ShieldCheck,
 } from 'lucide-react';
 import ContactForm from '@/src/components/contactform/ContactForm';
@@ -398,7 +397,7 @@ export default function CostCalculatorClient() {
                 </div>
               </div>
 
-              <div className="space-y-3">
+              <div>
                 <button
                   type="button"
                   onClick={scrollToContactForm}
@@ -407,16 +406,6 @@ export default function CostCalculatorClient() {
                   Request Custom Quote &amp; Demo
                   <ChevronRight className="w-4 h-4 ml-1" />
                 </button>
-
-                <a
-                  href="https://t.me/kvaornux"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-secondary w-full text-xs"
-                >
-                  <Send className="w-3.5 h-3.5 mr-2" />
-                  Discuss Directly on Telegram (@kvaornux)
-                </a>
               </div>
             </div>
           </div>
