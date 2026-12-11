@@ -4,17 +4,17 @@ import { SWEEPSTAKES_FAQS } from './faqData';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Sweepstakes Casino Software & Platform Solutions | Kvaornux',
+    absolute: 'Sweepstakes Casino Software (US GC/SC & AMOE) | Kvaornux',
   },
   description:
-    'Launch your sweepstakes casino platform with dual-currency wallets, game integrations, AMOE support, and back-office management. Explore turnkey and custom software solutions.',
+    'Launch your US-ready sweepstakes casino software with Gold Coins & Sweeps Coins wallets, AMOE workflows, geofencing & 20,000+ games. Turnkey & custom builds.',
   alternates: {
     canonical: 'https://kvaornux.com/sweepstakes-casino-software',
   },
   openGraph: {
-    title: 'Sweepstakes Casino Software & Platform Solutions | Kvaornux',
+    title: 'Sweepstakes Casino Software (US GC/SC & AMOE) | Kvaornux',
     description:
-      'Launch your sweepstakes casino platform with dual-currency wallets, game integrations, AMOE support, and back-office management. Explore turnkey and custom software solutions.',
+      'Launch your US-ready sweepstakes casino software with Gold Coins & Sweeps Coins wallets, AMOE workflows, geofencing & 20,000+ games. Turnkey & custom builds.',
     url: 'https://kvaornux.com/sweepstakes-casino-software',
     siteName: 'Kvaornux',
     type: 'website',
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
         url: 'https://kvaornux.com/assets/og-image.webp',
         width: 1200,
         height: 630,
-        alt: 'Sweepstakes Casino Software & Platform Solutions | Kvaornux',
+        alt: 'Sweepstakes Casino Software (US GC/SC & AMOE) | Kvaornux',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sweepstakes Casino Software & Platform Solutions | Kvaornux',
+    title: 'Sweepstakes Casino Software (US GC/SC & AMOE) | Kvaornux',
     description:
-      'Launch your sweepstakes casino platform with dual-currency wallets, game integrations, AMOE support, and back-office management. Explore turnkey and custom software solutions.',
+      'Launch your US-ready sweepstakes casino software with Gold Coins & Sweeps Coins wallets, AMOE workflows, geofencing & 20,000+ games. Turnkey & custom builds.',
     images: ['https://kvaornux.com/assets/og-image.webp'],
   },
 };

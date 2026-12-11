@@ -1,6 +1,6 @@
 export const articleTitle = "How to Choose a Sweepstakes Casino Software Provider";
-export const articleSeoTitle = "Sweepstakes Software Providers: B2B Buyer's Guide";
-export const articleDescription = "Compare sweepstakes software providers on features, AMOE support, game integrations, development costs, contracts, and source code ownership.";
+export const articleSeoTitle = "Best Sweepstakes Software Providers (2026–2027 Guide) | Kvaornux";
+export const articleDescription = "Compare top B2B sweepstakes casino software providers on dual-currency GC/SC wallets, AMOE compliance, game APIs, pricing & source-code ownership.";
 export const articleImage = "/assets/features/choosing-sweepstakes-casino-software-provider-banner.webp";
 export const faqList = [
   {

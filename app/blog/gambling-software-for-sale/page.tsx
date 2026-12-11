@@ -4,10 +4,10 @@ import GamblingSoftwareForSaleClient from './GamblingSoftwareForSaleClient';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Gambling Software for Sale: Casino Buyer’s Guide | KVAORNUX',
+    absolute: 'Gambling & Casino Software for Sale (Pricing Guide) | Kvaornux',
   },
   description:
-    'Buying gambling software? Compare casino platform quotes, source code rights, game API fees and support before you sign.',
+    'Compare gambling & online casino software for sale: white-label vs turnkey pricing, source-code ownership, game aggregator API fees & launch timelines.',
   robots: {
     index: true,
     follow: true,
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: '/blog/gambling-software-for-sale',
   },
   openGraph: {
-    title: 'Gambling Software for Sale: Casino Buyer’s Guide | KVAORNUX',
+    title: 'Gambling & Casino Software for Sale (Pricing Guide) | Kvaornux',
     description:
-      'Buying gambling software? Compare casino platform quotes, source code rights, game API fees and support before you sign.',
+      'Compare gambling & online casino software for sale: white-label vs turnkey pricing, source-code ownership, game aggregator API fees & launch timelines.',
     url: 'https://kvaornux.com/blog/gambling-software-for-sale',
     siteName: 'Kvaornux',
     type: 'article',
@@ -31,15 +31,15 @@ export const metadata: Metadata = {
         url: 'https://kvaornux.com/assets/features/gambling-software-for-sale-banner.webp',
         width: 1200,
         height: 630,
-        alt: 'Gambling Software for Sale: Casino Buyer’s Guide | KVAORNUX',
+        alt: 'Gambling & Casino Software for Sale (Pricing Guide) | Kvaornux',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gambling Software for Sale: Casino Buyer’s Guide | KVAORNUX',
+    title: 'Gambling & Casino Software for Sale (Pricing Guide) | Kvaornux',
     description:
-      'Buying gambling software? Compare casino platform quotes, source code rights, game API fees and support before you sign.',
+      'Compare gambling & online casino software for sale: white-label vs turnkey pricing, source-code ownership, game aggregator API fees & launch timelines.',
     images: ['https://kvaornux.com/assets/features/gambling-software-for-sale-banner.webp'],
   },
 };

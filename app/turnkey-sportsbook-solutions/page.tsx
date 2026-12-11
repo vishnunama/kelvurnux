@@ -7,14 +7,14 @@ export const metadata: Metadata = {
     absolute: "Turnkey Sportsbook Solutions | Sports Betting Software | Kvaornux",
   },
   description:
-    "Launch your turnkey sportsbook platform with enterprise turnkey sportsbook software and turnkey sports betting solutions. Full bookmaking autonomy, official odds feeds, live streaming, casino integration, KYC verification, and B2B betting provider support.",
+    "Launch your turnkey sportsbook platform with 80+ sports, sub-140ms live odds feeds, risk desk, single-wallet PAM & casino integration. Request a live demo.",
   alternates: {
     canonical: "/turnkey-sportsbook-solutions",
   },
   openGraph: {
     title: "Turnkey Sportsbook Solutions | Sports Betting Software | Kvaornux",
     description:
-      "Launch your turnkey sportsbook platform with enterprise turnkey sportsbook software and turnkey sports betting solutions. Full bookmaking autonomy, official odds feeds, live streaming, casino integration, KYC verification, and B2B betting provider support.",
+      "Launch your turnkey sportsbook platform with 80+ sports, sub-140ms live odds feeds, risk desk, single-wallet PAM & casino integration. Request a live demo.",
     url: "https://kvaornux.com/turnkey-sportsbook-solutions",
     siteName: "Kvaornux",
     type: "website",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Turnkey Sportsbook Solutions | Sports Betting Software | Kvaornux",
     description:
-      "Launch your turnkey sportsbook platform with enterprise turnkey sportsbook software and turnkey sports betting solutions. Full bookmaking autonomy, official odds feeds, live streaming, casino integration, KYC verification, and B2B betting provider support.",
+      "Launch your turnkey sportsbook platform with 80+ sports, sub-140ms live odds feeds, risk desk, single-wallet PAM & casino integration. Request a live demo.",
     images: ["https://kvaornux.com/assets/og-image.webp"],
   },
 };
