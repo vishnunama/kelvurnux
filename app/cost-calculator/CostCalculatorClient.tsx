@@ -6,6 +6,7 @@ import {
   ChevronRight,
   Clock,
   Cpu,
+  DollarSign,
   Globe,
   Layers,
   ShieldCheck,
@@ -26,6 +27,7 @@ interface ModelOption {
   desc: string;
   weeksMin: number;
   weeksMax: number;
+  budgetLevel: number;
 }
 
 const MODELS: ModelOption[] = [
@@ -36,6 +38,7 @@ const MODELS: ModelOption[] = [
     desc: 'Fastest go-live with pre-integrated games, payments & branding.',
     weeksMin: 1,
     weeksMax: 2,
+    budgetLevel: 1,
   },
   {
     id: 'turnkey',
@@ -44,6 +47,7 @@ const MODELS: ModelOption[] = [
     desc: 'Full ownership, custom back-office, and your own gaming license.',
     weeksMin: 2,
     weeksMax: 4,
+    budgetLevel: 3,
   },
   {
     id: 'crypto',
@@ -52,6 +56,7 @@ const MODELS: ModelOption[] = [
     desc: 'Multi-chain wallets (BTC, ETH, USDT), instant settlements & provably fair.',
     weeksMin: 1,
     weeksMax: 3,
+    budgetLevel: 2,
   },
   {
     id: 'sweepstakes',
@@ -60,6 +65,7 @@ const MODELS: ModelOption[] = [
     desc: 'Dual-currency Gold & Sweeps Coin architecture with redemption flows.',
     weeksMin: 2,
     weeksMax: 4,
+    budgetLevel: 2,
   },
   {
     id: 'sportsbook',
@@ -68,6 +74,7 @@ const MODELS: ModelOption[] = [
     desc: 'Real-time pre-match & live odds feeds, bet-slip engine & risk tools.',
     weeksMin: 2,
     weeksMax: 4,
+    budgetLevel: 2,
   },
 ];
 
@@ -115,6 +122,20 @@ export default function CostCalculatorClient() {
     const weeksMin = model.weeksMin + (mods.length >= 4 ? 1 : 0);
     const weeksMax = model.weeksMax + extraWeeks;
 
+    const score =
+      model.budgetLevel +
+      (mods.length >= 4 ? 2 : mods.length >= 2 ? 1 : 0) +
+      (selectedLicense === 'tier1' ? 2 : selectedLicense === 'own' ? 0 : 1);
+
+    const budgetTier =
+      score <= 2
+        ? 'Low'
+        : score <= 4
+          ? 'Moderate'
+          : score <= 5
+            ? 'Moderate – High'
+            : 'High';
+
     return {
       modelLabel: model.label,
       contactCategory: model.contactCategory,
@@ -123,6 +144,7 @@ export default function CostCalculatorClient() {
       timelineLabel: timeline,
       weeksMin,
       weeksMax,
+      budgetTier,
     };
   }, [selectedModel, selectedModules, selectedLicense, selectedTimeline]);
 
@@ -353,14 +375,28 @@ export default function CostCalculatorClient() {
               </div>
 
               <div className="calc-inner-glass">
-                <div className="text-xs text-gray-300 mb-1">
-                  Estimated Go-Live Timeline
+                <div className="grid grid-cols-2 gap-4">
+                  <div>
+                    <div className="flex items-center gap-1.5 text-xs text-gray-300 mb-1">
+                      <Clock className="w-3.5 h-3.5 text-[#00ebaa]" />
+                      Go-Live Timeline
+                    </div>
+                    <div className="text-xl sm:text-2xl font-extrabold text-white">
+                      {estimate.weeksMin}–{estimate.weeksMax} Weeks
+                    </div>
+                  </div>
+                  <div>
+                    <div className="flex items-center gap-1.5 text-xs text-gray-300 mb-1">
+                      <DollarSign className="w-3.5 h-3.5 text-[#00ebaa]" />
+                      Estimated Cost
+                    </div>
+                    <div className="text-xl sm:text-2xl font-extrabold text-[#00ebaa]">
+                      {estimate.budgetTier}
+                    </div>
+                  </div>
                 </div>
-                <div className="text-2xl sm:text-3xl font-extrabold text-white">
-                  {estimate.weeksMin}–{estimate.weeksMax} Weeks
-                </div>
-                <div className="mt-2 flex items-center gap-2 text-xs text-[#00ebaa] font-semibold">
-                  <ShieldCheck className="w-3.5 h-3.5" />
+                <div className="mt-3 pt-3 border-t border-white/10 flex items-center gap-2 text-xs text-gray-300">
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#00ebaa]" />
                   Flexible pricing tailored to your exact scope
                 </div>
               </div>
