@@ -24,8 +24,6 @@ interface ModelOption {
   id: ModelId;
   label: string;
   desc: string;
-  baseMin: number;
-  baseMax: number;
   weeksMin: number;
   weeksMax: number;
 }
@@ -35,8 +33,6 @@ const MODELS: ModelOption[] = [
     id: 'white-label',
     label: 'White Label Casino',
     desc: 'Fastest go-live with pre-integrated games, payments & branding.',
-    baseMin: 15000,
-    baseMax: 30000,
     weeksMin: 2,
     weeksMax: 4,
   },
@@ -44,8 +40,6 @@ const MODELS: ModelOption[] = [
     id: 'turnkey',
     label: 'Turnkey Casino Platform',
     desc: 'Full ownership, custom back-office, and your own gaming license.',
-    baseMin: 30000,
-    baseMax: 65000,
     weeksMin: 5,
     weeksMax: 9,
   },
@@ -53,8 +47,6 @@ const MODELS: ModelOption[] = [
     id: 'crypto',
     label: 'Crypto / Web3 Casino',
     desc: 'Multi-chain wallets (BTC, ETH, USDT), instant settlements & provably fair.',
-    baseMin: 20000,
-    baseMax: 45000,
     weeksMin: 3,
     weeksMax: 6,
   },
@@ -62,8 +54,6 @@ const MODELS: ModelOption[] = [
     id: 'sweepstakes',
     label: 'Sweepstakes Social Casino',
     desc: 'Dual-currency Gold & Sweeps Coin architecture with redemption flows.',
-    baseMin: 22000,
-    baseMax: 48000,
     weeksMin: 4,
     weeksMax: 7,
   },
@@ -71,76 +61,24 @@ const MODELS: ModelOption[] = [
     id: 'sportsbook',
     label: 'Sportsbook Platform / API',
     desc: 'Real-time pre-match & live odds feeds, bet-slip engine & risk tools.',
-    baseMin: 25000,
-    baseMax: 55000,
     weeksMin: 4,
     weeksMax: 8,
   },
 ];
 
 const MODULES = [
-  {
-    id: 'aggregator',
-    label: 'Game Aggregator (150+ Studios)',
-    costMin: 3000,
-    costMax: 6000,
-    weeks: 1,
-  },
-  {
-    id: 'sportsbook-addon',
-    label: 'Sportsbook Engine Add-On',
-    costMin: 6000,
-    costMax: 12000,
-    weeks: 2,
-  },
-  {
-    id: 'payments',
-    label: 'Fiat + Crypto Payment Gateways',
-    costMin: 2500,
-    costMax: 5000,
-    weeks: 1,
-  },
-  {
-    id: 'custom-ui',
-    label: 'Custom Frontend UI/UX Design',
-    costMin: 4000,
-    costMax: 9000,
-    weeks: 2,
-  },
-  {
-    id: 'kyc-fraud',
-    label: 'KYC, AML & Anti-Fraud Suite',
-    costMin: 2000,
-    costMax: 4500,
-    weeks: 1,
-  },
+  { id: 'aggregator', label: 'Game Aggregator (150+ Studios)', weeks: 1 },
+  { id: 'sportsbook-addon', label: 'Sportsbook Engine Add-On', weeks: 2 },
+  { id: 'payments', label: 'Fiat + Crypto Payment Gateways', weeks: 1 },
+  { id: 'custom-ui', label: 'Custom Frontend UI/UX Design', weeks: 2 },
+  { id: 'kyc-fraud', label: 'KYC, AML & Anti-Fraud Suite', weeks: 1 },
 ];
 
 const LICENSES = [
-  {
-    id: 'own',
-    label: 'I already have / am arranging my own license',
-    costMin: 0,
-    costMax: 0,
-  },
-  {
-    id: 'curacao-anjouan',
-    label: 'Anjouan / Curacao Licensing Guidance',
-    costMin: 5000,
-    costMax: 12000,
-  },
-  {
-    id: 'sweepstakes-legal',
-    label: 'Sweepstakes Compliance Setup (US/CA)',
-    costMin: 4000,
-    costMax: 9000,
-  },
-  {
-    id: 'tier1',
-    label: 'Tier-1 Regulated Market Architecture (MGA / UKGC)',
-    costMin: 10000,
-    costMax: 22000,
-  },
+  { id: 'own', label: 'I already have / am arranging my own license' },
+  { id: 'curacao-anjouan', label: 'Anjouan / Curacao Licensing Guidance' },
+  { id: 'sweepstakes-legal', label: 'Sweepstakes Compliance Setup (US/CA)' },
+  { id: 'tier1', label: 'Tier-1 Regulated Market Architecture (MGA / UKGC)' },
 ];
 
 const TIMELINES = [
@@ -149,17 +87,14 @@ const TIMELINES = [
   { id: 'custom', label: 'Enterprise (8–12+ Weeks)' },
 ];
 
-function formatUsd(val: number) {
-  return `$${val.toLocaleString('en-US')}`;
-}
-
 export default function CostCalculatorClient() {
   const [selectedModel, setSelectedModel] = useState<ModelId>('turnkey');
   const [selectedModules, setSelectedModules] = useState<string[]>([
     'aggregator',
     'payments',
   ]);
-  const [selectedLicense, setSelectedLicense] = useState<string>('curacao-anjouan');
+  const [selectedLicense, setSelectedLicense] =
+    useState<string>('curacao-anjouan');
   const [selectedTimeline, setSelectedTimeline] = useState<string>('standard');
 
   const [name, setName] = useState('');
@@ -176,15 +111,6 @@ export default function CostCalculatorClient() {
       LICENSES.find((l) => l.id === selectedLicense) || LICENSES[0];
     const mods = MODULES.filter((m) => selectedModules.includes(m.id));
 
-    const minUsd =
-      model.baseMin +
-      license.costMin +
-      mods.reduce((sum, m) => sum + m.costMin, 0);
-    const maxUsd =
-      model.baseMax +
-      license.costMax +
-      mods.reduce((sum, m) => sum + m.costMax, 0);
-
     const extraWeeks = Math.min(
       4,
       Math.ceil(mods.reduce((sum, m) => sum + m.weeks, 0) / 2)
@@ -196,8 +122,6 @@ export default function CostCalculatorClient() {
       modelLabel: model.label,
       licenseLabel: license.label,
       moduleLabels: mods.map((m) => m.label),
-      minUsd,
-      maxUsd,
       weeksMin,
       weeksMax,
     };
@@ -219,12 +143,12 @@ export default function CostCalculatorClient() {
       selectedTimeline;
 
     const requestSummary = [
-      `[Cost Calculator Estimate]`,
+      `[Project Scope & Quote Request]`,
       `Model: ${estimate.modelLabel}`,
       `Modules: ${estimate.moduleLabels.length ? estimate.moduleLabels.join(', ') : 'Core Only'}`,
       `Licensing: ${estimate.licenseLabel}`,
       `Target Timeline: ${timelineLabel}`,
-      `Estimated Range: ${formatUsd(estimate.minUsd)} - ${formatUsd(estimate.maxUsd)} (${estimate.weeksMin}-${estimate.weeksMax} weeks)`,
+      `Estimated Go-Live: ${estimate.weeksMin}-${estimate.weeksMax} weeks`,
       notes.trim() ? `Notes: ${notes.trim()}` : '',
     ]
       .filter(Boolean)
@@ -308,13 +232,13 @@ export default function CostCalculatorClient() {
       <section className="calc-hero">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-[#00ebaa] font-semibold mb-4">
-            iGaming Cost &amp; Timeline Estimator
+            iGaming Project Scope &amp; Timeline Estimator
           </p>
           <h1 className="calc-heading">
-            Calculate Your Casino &amp; Sportsbook Launch Budget
+            Plan Your Casino &amp; Sportsbook Launch
           </h1>
           <p className="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Select your platform model, integrations, and licensing scope to get an instant investment estimate and tailored architecture roadmap.
+            Select your platform model, integrations, and licensing scope to get a tailored launch timeline and custom quotation from our engineering team.
           </p>
         </div>
       </section>
@@ -455,26 +379,26 @@ export default function CostCalculatorClient() {
             </div>
           </div>
 
-          {/* Right Column: Live Estimate + Lead Capture */}
+          {/* Right Column: Live Scope Summary + Custom Quote Form */}
           <div className="lg:col-span-5 lg:sticky lg:top-28">
             <div className="calc-glass-box">
               <div className="flex items-center justify-between mb-4">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#00ebaa]">
-                  Live Project Estimate
+                  Your Launch Blueprint
                 </span>
                 <ShieldCheck className="w-5 h-5 text-[#00ebaa]" />
               </div>
 
               <div className="calc-inner-glass mb-5">
                 <div className="text-xs text-gray-300 mb-1">
-                  Estimated Budget Range
+                  Estimated Go-Live Timeline
                 </div>
                 <div className="text-2xl sm:text-3xl font-extrabold text-white">
-                  {formatUsd(estimate.minUsd)} – {formatUsd(estimate.maxUsd)}
+                  {estimate.weeksMin}–{estimate.weeksMax} Weeks
                 </div>
                 <div className="mt-2 flex items-center gap-2 text-xs text-[#00ebaa] font-semibold">
-                  <Clock className="w-3.5 h-3.5" />
-                  Estimated Go-Live: {estimate.weeksMin}–{estimate.weeksMax} Weeks
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  Flexible pricing tailored to your exact scope
                 </div>
               </div>
 
@@ -505,10 +429,10 @@ export default function CostCalculatorClient() {
                     <Check className="w-6 h-6 stroke-[3]" />
                   </div>
                   <h3 className="text-lg font-bold text-white">
-                    Breakdown &amp; Demo Request Sent!
+                    Custom Quote Request Sent!
                   </h3>
                   <p className="text-xs text-gray-300 leading-relaxed">
-                    Our solutions architect has received your configuration and will reach out shortly with an itemized quote.
+                    Our solutions architect has received your configuration and will reach out shortly with a tailored proposal and live demo.
                   </p>
                   <a
                     href="https://t.me/kvaornux"
@@ -524,7 +448,7 @@ export default function CostCalculatorClient() {
                 <form onSubmit={handleSubmit} className="space-y-3.5">
                   <div className="flex items-center gap-2 text-xs text-gray-200 mb-1">
                     <Lock className="w-3.5 h-3.5 text-[#00ebaa]" />
-                    Get your itemized PDF breakdown &amp; live platform demo:
+                    Request your custom quote &amp; live platform demo:
                   </div>
 
                   <input
@@ -553,7 +477,7 @@ export default function CostCalculatorClient() {
                   />
                   <textarea
                     rows={2}
-                    placeholder="Target countries or specific game providers (optional)"
+                    placeholder="Target countries, budget expectations, or specific game providers (optional)"
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[#00ebaa]"
@@ -568,7 +492,7 @@ export default function CostCalculatorClient() {
                     disabled={submitting}
                     className="btn-main w-full text-sm disabled:opacity-60"
                   >
-                    {submitting ? 'Sending Estimate...' : 'Get Detailed Quote & Demo'}
+                    {submitting ? 'Sending Request...' : 'Get Custom Quote & Demo'}
                     <ChevronRight className="w-4 h-4 ml-1" />
                   </button>
 
