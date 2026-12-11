@@ -320,6 +320,28 @@ function buildFounderText(item) {
   return `${opener}\n\n${insight}\n\n${closing}`;
 }
 
+function buildTelegramText(item) {
+  const headline = `🚀 ${item.title}`;
+  const summary = (
+    item.description ||
+    `Enterprise-grade ${item.title} built for fast launch and global scale.`
+  ).slice(0, 420);
+
+  const msg = [
+    headline,
+    ``,
+    summary,
+    ``,
+    `🔗 Read full guide: ${item.pageUrl}`,
+    `📩 Book a Demo / DM: @kvaornux`,
+    ``,
+    buildHashtags(item.slug),
+  ].join("\n");
+
+  // Telegram photo captions have a 1024-character limit
+  return msg.slice(0, 980);
+}
+
 function loadQueue() {
   if (!fs.existsSync(QUEUE_FILE)) {
     return { updatedAt: null, items: [] };
@@ -503,6 +525,7 @@ async function postNext() {
     title: nextItem.title,
     text: buildLinkedInText(nextItem),
     founderText: buildFounderText(nextItem),
+    telegramText: buildTelegramText(nextItem),
     imageUrl: nextItem.imageUrl,
     pageUrl: nextItem.pageUrl,
     slug: nextItem.slug,
