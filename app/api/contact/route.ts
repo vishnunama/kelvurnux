@@ -6,6 +6,52 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // In-memory sliding window deduplication store for rate limiting (per-instance)
 const submissionTracker = new Map<string, number>();
 
+function escapeHtml(text: string) {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+async function sendTelegramLeadAlert(lead: {
+  name: string;
+  email: string;
+  phone: string;
+  category: string;
+  request: string;
+}) {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  const chatId = process.env.TELEGRAM_LEAD_CHAT_ID;
+  if (!token || !chatId) return;
+
+  const message = [
+    `🔥 <b>New Kvaornux Lead</b>`,
+    ``,
+    `<b>Name:</b> ${escapeHtml(lead.name)}`,
+    `<b>Category:</b> ${escapeHtml(lead.category)}`,
+    `<b>Contact:</b> ${escapeHtml(lead.phone)}`,
+    `<b>Email:</b> ${escapeHtml(lead.email)}`,
+    `<b>Requirement:</b>`,
+    escapeHtml(lead.request),
+  ].join('\n');
+
+  try {
+    await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: chatId,
+        text: message,
+        parse_mode: 'HTML',
+        disable_web_page_preview: true,
+      }),
+      signal: AbortSignal.timeout(5000),
+    });
+  } catch (err) {
+    console.error('Telegram lead alert failed:', err);
+  }
+}
+
 function cleanOldTrackers() {
   const now = Date.now();
   for (const [key, timestamp] of submissionTracker.entries()) {
@@ -162,7 +208,16 @@ export async function POST(req: Request) {
       );
     }
 
-    // 6. Confirmed delivery success
+    // 6. Send instant Telegram lead alert (non-blocking if unconfigured/slow)
+    await sendTelegramLeadAlert({
+      name: trimmedName,
+      email: trimmedEmail,
+      phone: trimmedPhone,
+      category: trimmedCategory,
+      request: trimmedRequest,
+    });
+
+    // 7. Confirmed delivery success
     return NextResponse.json(
       {
         success: true,
