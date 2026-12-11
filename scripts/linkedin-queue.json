@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:14:56.225Z",
+  "updatedAt": "2026-12-11T21:14:58.112Z",
   "items": [
     {
       "slug": "/about-us",
@@ -161,9 +161,9 @@
       "description": "Learn how game aggregation works for sweepstakes operators in 2026. Explore game catalog sourcing, Gold Coin and Sweeps Coin availability, commercial pricing models, and studio licensing.",
       "imageUrl": "https://raw.githubusercontent.com/vishnunama/kelvurnux/main/public/assets/linkedin-ai/blog-sweepstakes-game-aggregation.png",
       "pageUrl": "https://kvaornux.com/blog/sweepstakes-game-aggregation",
-      "status": "pending",
+      "status": "posted",
       "addedAt": "2026-11-30T18:46:59.695Z",
-      "postedAt": null,
+      "postedAt": "2026-12-11T21:14:58.112Z",
       "category": "iGaming Blog"
     },
     {
