@@ -17,6 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: "https://kvaornux.com/cost-calculator",
+      priority: 0.9,
+    },
+    {
       url: "https://kvaornux.com/white-label-casino-solutions",
       priority: 0.9,
     },

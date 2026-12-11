@@ -189,6 +189,11 @@ export default function Footer() {
                     Licensing &amp; Regulations
                   </Link>
                 </li>
+                <li>
+                  <Link href="/cost-calculator" className="text-xs md:text-sm text-gray-300 hover:text-[#00ebaa] transition-colors duration-300">
+                    Cost Calculator
+                  </Link>
+                </li>
               </ul>
             </nav>
           </div>
@@ -251,6 +256,17 @@ export default function Footer() {
                   className="hover:text-white transition-colors duration-300"
                 >
                   +91 72403 28393
+                </a>
+              </li>
+              <li>
+                <span className="text-gray-400">Updates: </span>
+                <a
+                  href="https://t.me/kvaornuxofficial"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#00ebaa] hover:underline transition-colors duration-300"
+                >
+                  @kvaornuxofficial
                 </a>
               </li>
             </ul>

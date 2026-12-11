@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:48:37.667Z",
+  "updatedAt": "2026-12-11T09:57:59.994Z",
   "items": [
     {
       "slug": "/about-us",
@@ -759,6 +759,18 @@
       "pageUrl": "https://kvaornux.com/igaming-payment-solutions",
       "status": "pending",
       "addedAt": "2026-12-04T05:28:01.354Z",
+      "postedAt": null
+    },
+    {
+      "slug": "/cost-calculator",
+      "title": "iGaming & Casino Software Cost Calculator",
+      "category": "Platform Solution",
+      "description": "Estimate the budget, architecture, and launch timeline for your White Label, Turnkey, Crypto, or Sweepstakes Casino & Sportsbook platform in 60 seconds.",
+      "visualUrl": "https://kvaornux.com/assets/design-your-platform.jpg",
+      "imageUrl": "https://kvaornux.com/api/og?title=iGaming+%26+Casino+Software+Cost+Calculator&category=Platform+Solution&subtitle=Estimate+the+budget%2C+architecture%2C+and+launch+timeline+for+your+White+Label%2C+Turnkey%2C+Crypto%2C+or+Sweepstakes+Casino+%26+Sportsbook+p&visualUrl=https%3A%2F%2Fkvaornux.com%2Fassets%2Fdesign-your-platform.jpg",
+      "pageUrl": "https://kvaornux.com/cost-calculator",
+      "status": "pending",
+      "addedAt": "2026-12-11T09:57:59.988Z",
       "postedAt": null
     }
   ]
