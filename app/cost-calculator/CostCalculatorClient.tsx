@@ -8,10 +8,10 @@ import {
   Cpu,
   Globe,
   Layers,
-  Lock,
   Send,
   ShieldCheck,
 } from 'lucide-react';
+import ContactForm from '@/src/components/contactform/ContactForm';
 
 type ModelId =
   | 'white-label'
@@ -23,6 +23,7 @@ type ModelId =
 interface ModelOption {
   id: ModelId;
   label: string;
+  contactCategory: string;
   desc: string;
   weeksMin: number;
   weeksMax: number;
@@ -32,6 +33,7 @@ const MODELS: ModelOption[] = [
   {
     id: 'white-label',
     label: 'White Label Casino',
+    contactCategory: 'White Label Casino',
     desc: 'Fastest go-live with pre-integrated games, payments & branding.',
     weeksMin: 2,
     weeksMax: 4,
@@ -39,6 +41,7 @@ const MODELS: ModelOption[] = [
   {
     id: 'turnkey',
     label: 'Turnkey Casino Platform',
+    contactCategory: 'Turnkey iGaming Platform',
     desc: 'Full ownership, custom back-office, and your own gaming license.',
     weeksMin: 5,
     weeksMax: 9,
@@ -46,6 +49,7 @@ const MODELS: ModelOption[] = [
   {
     id: 'crypto',
     label: 'Crypto / Web3 Casino',
+    contactCategory: 'Crypto iGaming Platform',
     desc: 'Multi-chain wallets (BTC, ETH, USDT), instant settlements & provably fair.',
     weeksMin: 3,
     weeksMax: 6,
@@ -53,6 +57,7 @@ const MODELS: ModelOption[] = [
   {
     id: 'sweepstakes',
     label: 'Sweepstakes Social Casino',
+    contactCategory: 'Sweepstakes Casino Software',
     desc: 'Dual-currency Gold & Sweeps Coin architecture with redemption flows.',
     weeksMin: 4,
     weeksMax: 7,
@@ -60,6 +65,7 @@ const MODELS: ModelOption[] = [
   {
     id: 'sportsbook',
     label: 'Sportsbook Platform / API',
+    contactCategory: 'Sportsbook',
     desc: 'Real-time pre-match & live odds feeds, bet-slip engine & risk tools.',
     weeksMin: 4,
     weeksMax: 8,
@@ -97,19 +103,14 @@ export default function CostCalculatorClient() {
     useState<string>('curacao-anjouan');
   const [selectedTimeline, setSelectedTimeline] = useState<string>('standard');
 
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [contact, setContact] = useState('');
-  const [notes, setNotes] = useState('');
-  const [submitting, setSubmitting] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [errorMsg, setErrorMsg] = useState('');
-
   const estimate = useMemo(() => {
     const model = MODELS.find((m) => m.id === selectedModel) || MODELS[0];
     const license =
       LICENSES.find((l) => l.id === selectedLicense) || LICENSES[0];
     const mods = MODULES.filter((m) => selectedModules.includes(m.id));
+    const timeline =
+      TIMELINES.find((t) => t.id === selectedTimeline)?.label ||
+      selectedTimeline;
 
     const extraWeeks = Math.min(
       4,
@@ -120,12 +121,14 @@ export default function CostCalculatorClient() {
 
     return {
       modelLabel: model.label,
+      contactCategory: model.contactCategory,
       licenseLabel: license.label,
       moduleLabels: mods.map((m) => m.label),
+      timelineLabel: timeline,
       weeksMin,
       weeksMax,
     };
-  }, [selectedModel, selectedModules, selectedLicense]);
+  }, [selectedModel, selectedModules, selectedLicense, selectedTimeline]);
 
   function toggleModule(id: string) {
     setSelectedModules((prev) =>
@@ -133,49 +136,10 @@ export default function CostCalculatorClient() {
     );
   }
 
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setErrorMsg('');
-    setSubmitting(true);
-
-    const timelineLabel =
-      TIMELINES.find((t) => t.id === selectedTimeline)?.label ||
-      selectedTimeline;
-
-    const requestSummary = [
-      `[Project Scope & Quote Request]`,
-      `Model: ${estimate.modelLabel}`,
-      `Modules: ${estimate.moduleLabels.length ? estimate.moduleLabels.join(', ') : 'Core Only'}`,
-      `Licensing: ${estimate.licenseLabel}`,
-      `Target Timeline: ${timelineLabel}`,
-      `Estimated Go-Live: ${estimate.weeksMin}-${estimate.weeksMax} weeks`,
-      notes.trim() ? `Notes: ${notes.trim()}` : '',
-    ]
-      .filter(Boolean)
-      .join('\n');
-
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name,
-          email,
-          phone: contact,
-          category: estimate.modelLabel,
-          request: requestSummary,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data.success) {
-        setErrorMsg(data.error || 'Something went wrong. Please try again.');
-      } else {
-        setSubmitted(true);
-      }
-    } catch {
-      setErrorMsg('Network error. Please try again or chat on Telegram.');
-    } finally {
-      setSubmitting(false);
+  function scrollToContactForm() {
+    const el = document.getElementById('calculator-contact-form');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   }
 
@@ -200,7 +164,7 @@ export default function CostCalculatorClient() {
         .calc-panel {
           position: relative;
           width: 100%;
-          padding: 56px 24px 92px;
+          padding: 56px 24px 72px;
           border-radius: 64px 64px 0 0;
           background: linear-gradient(180deg, rgba(14, 46, 41, 0.82) 0%, rgba(10, 34, 31, 0.72) 78%, rgba(9, 25, 24, 0.55) 92%, #0b0b0f 100%);
         }
@@ -220,7 +184,7 @@ export default function CostCalculatorClient() {
         @media (max-width: 768px) {
           .calc-panel {
             border-radius: 36px 36px 0 0;
-            padding: 36px 16px 64px;
+            padding: 36px 16px 48px;
           }
           .calc-glass-box {
             padding: 18px;
@@ -379,17 +343,17 @@ export default function CostCalculatorClient() {
             </div>
           </div>
 
-          {/* Right Column: Live Scope Summary + Custom Quote Form */}
+          {/* Right Column: Launch Blueprint Summary (uses existing ContactForm below) */}
           <div className="lg:col-span-5 lg:sticky lg:top-28">
-            <div className="calc-glass-box">
-              <div className="flex items-center justify-between mb-4">
+            <div className="calc-glass-box space-y-5">
+              <div className="flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#00ebaa]">
                   Your Launch Blueprint
                 </span>
                 <ShieldCheck className="w-5 h-5 text-[#00ebaa]" />
               </div>
 
-              <div className="calc-inner-glass mb-5">
+              <div className="calc-inner-glass">
                 <div className="text-xs text-gray-300 mb-1">
                   Estimated Go-Live Timeline
                 </div>
@@ -402,115 +366,67 @@ export default function CostCalculatorClient() {
                 </div>
               </div>
 
-              <div className="space-y-2 text-xs text-gray-300 mb-6 border-b border-white/10 pb-5">
-                <div className="flex justify-between gap-2">
+              <div className="space-y-2.5 text-xs sm:text-sm text-gray-300 border-b border-white/10 pb-5">
+                <div className="flex justify-between gap-3">
                   <span className="text-gray-400">Model:</span>
                   <span className="font-semibold text-white text-right">
                     {estimate.modelLabel}
                   </span>
                 </div>
-                <div className="flex justify-between gap-2">
-                  <span className="text-gray-400">Add-ons:</span>
+                <div className="flex justify-between gap-3">
+                  <span className="text-gray-400">Integrations:</span>
                   <span className="font-semibold text-white text-right">
-                    {estimate.moduleLabels.length} selected
+                    {estimate.moduleLabels.length
+                      ? estimate.moduleLabels.join(', ')
+                      : 'Core Platform Only'}
                   </span>
                 </div>
-                <div className="flex justify-between gap-2">
+                <div className="flex justify-between gap-3">
                   <span className="text-gray-400">Licensing:</span>
                   <span className="font-semibold text-white text-right">
                     {estimate.licenseLabel}
                   </span>
                 </div>
+                <div className="flex justify-between gap-3">
+                  <span className="text-gray-400">Target Speed:</span>
+                  <span className="font-semibold text-white text-right">
+                    {estimate.timelineLabel}
+                  </span>
+                </div>
               </div>
 
-              {submitted ? (
-                <div className="calc-inner-glass text-center space-y-3 border border-[#00ebaa]/40">
-                  <div className="w-11 h-11 rounded-full bg-[#00ebaa] text-[#0b0b0f] flex items-center justify-center mx-auto">
-                    <Check className="w-6 h-6 stroke-[3]" />
-                  </div>
-                  <h3 className="text-lg font-bold text-white">
-                    Custom Quote Request Sent!
-                  </h3>
-                  <p className="text-xs text-gray-300 leading-relaxed">
-                    Our solutions architect has received your configuration and will reach out shortly with a tailored proposal and live demo.
-                  </p>
-                  <a
-                    href="https://t.me/kvaornux"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-main w-full text-sm"
-                  >
-                    <Send className="w-4 h-4 mr-2" />
-                    Chat Faster on Telegram (@kvaornux)
-                  </a>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-3.5">
-                  <div className="flex items-center gap-2 text-xs text-gray-200 mb-1">
-                    <Lock className="w-3.5 h-3.5 text-[#00ebaa]" />
-                    Request your custom quote &amp; live platform demo:
-                  </div>
+              <div className="space-y-3">
+                <button
+                  type="button"
+                  onClick={scrollToContactForm}
+                  className="btn-main w-full text-sm"
+                >
+                  Request Custom Quote &amp; Demo
+                  <ChevronRight className="w-4 h-4 ml-1" />
+                </button>
 
-                  <input
-                    type="text"
-                    required
-                    placeholder="Your Name *"
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[#00ebaa]"
-                  />
-                  <input
-                    type="email"
-                    required
-                    placeholder="Business Email *"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[#00ebaa]"
-                  />
-                  <input
-                    type="text"
-                    required
-                    placeholder="Telegram @username or WhatsApp *"
-                    value={contact}
-                    onChange={(e) => setContact(e.target.value)}
-                    className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[#00ebaa]"
-                  />
-                  <textarea
-                    rows={2}
-                    placeholder="Target countries, budget expectations, or specific game providers (optional)"
-                    value={notes}
-                    onChange={(e) => setNotes(e.target.value)}
-                    className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-2.5 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[#00ebaa]"
-                  />
-
-                  {errorMsg && (
-                    <p className="text-xs text-red-400">{errorMsg}</p>
-                  )}
-
-                  <button
-                    type="submit"
-                    disabled={submitting}
-                    className="btn-main w-full text-sm disabled:opacity-60"
-                  >
-                    {submitting ? 'Sending Request...' : 'Get Custom Quote & Demo'}
-                    <ChevronRight className="w-4 h-4 ml-1" />
-                  </button>
-
-                  <a
-                    href="https://t.me/kvaornux"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary w-full text-xs"
-                  >
-                    <Send className="w-3.5 h-3.5 mr-2" />
-                    Prefer instant chat? DM @kvaornux on Telegram
-                  </a>
-                </form>
-              )}
+                <a
+                  href="https://t.me/kvaornux"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary w-full text-xs"
+                >
+                  <Send className="w-3.5 h-3.5 mr-2" />
+                  Discuss Directly on Telegram (@kvaornux)
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </section>
+
+      {/* Existing Site ContactForm */}
+      <div id="calculator-contact-form">
+        <ContactForm
+          key={estimate.contactCategory}
+          defaultCategory={estimate.contactCategory}
+        />
+      </div>
     </div>
   );
 }
