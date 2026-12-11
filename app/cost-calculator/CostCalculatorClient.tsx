@@ -11,19 +11,18 @@ import {
   Layers,
   ShieldCheck,
 } from 'lucide-react';
-import ContactForm from '@/src/components/contactform/ContactForm';
 
 type ModelId =
   | 'white-label'
   | 'turnkey'
   | 'crypto'
   | 'sweepstakes'
-  | 'sportsbook';
+  | 'sportsbook'
+  | 'bespoke';
 
 interface ModelOption {
   id: ModelId;
   label: string;
-  contactCategory: string;
   desc: string;
   weeksMin: number;
   weeksMax: number;
@@ -34,34 +33,22 @@ const MODELS: ModelOption[] = [
   {
     id: 'white-label',
     label: 'White Label Casino',
-    contactCategory: 'White Label Casino',
-    desc: 'Fastest go-live with pre-integrated games, payments & branding.',
+    desc: 'Fastest & lowest-budget launch with pre-integrated games and payments.',
     weeksMin: 1,
     weeksMax: 2,
-    budgetLevel: 1,
-  },
-  {
-    id: 'turnkey',
-    label: 'Turnkey Casino Platform',
-    contactCategory: 'Turnkey iGaming Platform',
-    desc: 'Full ownership, custom back-office, and your own gaming license.',
-    weeksMin: 2,
-    weeksMax: 4,
-    budgetLevel: 3,
+    budgetLevel: 0,
   },
   {
     id: 'crypto',
     label: 'Crypto / Web3 Casino',
-    contactCategory: 'Crypto iGaming Platform',
     desc: 'Multi-chain wallets (BTC, ETH, USDT), instant settlements & provably fair.',
     weeksMin: 1,
     weeksMax: 3,
-    budgetLevel: 2,
+    budgetLevel: 1,
   },
   {
     id: 'sweepstakes',
     label: 'Sweepstakes Social Casino',
-    contactCategory: 'Sweepstakes Casino Software',
     desc: 'Dual-currency Gold & Sweeps Coin architecture with redemption flows.',
     weeksMin: 2,
     weeksMax: 4,
@@ -70,11 +57,26 @@ const MODELS: ModelOption[] = [
   {
     id: 'sportsbook',
     label: 'Sportsbook Platform / API',
-    contactCategory: 'Sportsbook',
     desc: 'Real-time pre-match & live odds feeds, bet-slip engine & risk tools.',
     weeksMin: 2,
     weeksMax: 4,
     budgetLevel: 2,
+  },
+  {
+    id: 'turnkey',
+    label: 'Turnkey Casino Platform',
+    desc: 'Full ownership, custom back-office, and your own gaming license.',
+    weeksMin: 2,
+    weeksMax: 4,
+    budgetLevel: 3,
+  },
+  {
+    id: 'bespoke',
+    label: 'Bespoke / Custom Platform',
+    desc: '100% custom-engineered architecture, source ownership & unique features.',
+    weeksMin: 4,
+    weeksMax: 6,
+    budgetLevel: 5,
   },
 ];
 
@@ -100,14 +102,19 @@ const TIMELINES = [
 ];
 
 export default function CostCalculatorClient() {
-  const [selectedModel, setSelectedModel] = useState<ModelId>('turnkey');
+  const [selectedModel, setSelectedModel] = useState<ModelId>('white-label');
   const [selectedModules, setSelectedModules] = useState<string[]>([
     'aggregator',
     'payments',
   ]);
   const [selectedLicense, setSelectedLicense] =
     useState<string>('curacao-anjouan');
-  const [selectedTimeline, setSelectedTimeline] = useState<string>('standard');
+  const [selectedTimeline, setSelectedTimeline] = useState<string>('express');
+
+  const [contactInfo, setContactInfo] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
 
   const estimate = useMemo(() => {
     const model = MODELS.find((m) => m.id === selectedModel) || MODELS[0];
@@ -122,23 +129,29 @@ export default function CostCalculatorClient() {
     const weeksMin = model.weeksMin + (mods.length >= 4 ? 1 : 0);
     const weeksMax = model.weeksMax + extraWeeks;
 
-    const score =
-      model.budgetLevel +
-      (mods.length >= 4 ? 2 : mods.length >= 2 ? 1 : 0) +
-      (selectedLicense === 'tier1' ? 2 : selectedLicense === 'own' ? 0 : 1);
+    let budgetTier = 'Low';
+    if (model.id === 'bespoke') {
+      budgetTier = 'High';
+    } else if (model.id === 'white-label') {
+      budgetTier = mods.length >= 4 || selectedLicense === 'tier1' ? 'Low' : 'Very Low';
+    } else {
+      const score =
+        model.budgetLevel +
+        (mods.length >= 4 ? 2 : mods.length >= 2 ? 1 : 0) +
+        (selectedLicense === 'tier1' ? 2 : selectedLicense === 'own' ? 0 : 1);
 
-    const budgetTier =
-      score <= 2
-        ? 'Low'
-        : score <= 4
-          ? 'Moderate'
-          : score <= 5
-            ? 'Moderate – High'
-            : 'High';
+      budgetTier =
+        score <= 2
+          ? 'Low'
+          : score <= 4
+            ? 'Moderate'
+            : score <= 5
+              ? 'Moderate – High'
+              : 'High';
+    }
 
     return {
       modelLabel: model.label,
-      contactCategory: model.contactCategory,
       licenseLabel: license.label,
       moduleLabels: mods.map((m) => m.label),
       timelineLabel: timeline,
@@ -154,10 +167,42 @@ export default function CostCalculatorClient() {
     );
   }
 
-  function scrollToContactForm() {
-    const el = document.getElementById('calculator-contact-form');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  async function handleQuickSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    setErrorMsg('');
+    setSubmitting(true);
+
+    const requestSummary = [
+      `[Launch Blueprint Quick Lead]`,
+      `Model: ${estimate.modelLabel}`,
+      `Estimated Cost Tier: ${estimate.budgetTier}`,
+      `Estimated Go-Live: ${estimate.weeksMin}-${estimate.weeksMax} Weeks`,
+      `Target Speed: ${estimate.timelineLabel}`,
+      `Modules: ${estimate.moduleLabels.length ? estimate.moduleLabels.join(', ') : 'Core Platform Only'}`,
+      `Licensing: ${estimate.licenseLabel}`,
+    ].join('\n');
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          quickLead: true,
+          contactInfo,
+          category: estimate.modelLabel,
+          request: requestSummary,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        setErrorMsg(data.error || 'Please enter a valid Email, Telegram, or WhatsApp.');
+      } else {
+        setSubmitted(true);
+      }
+    } catch {
+      setErrorMsg('Network error. Please try again.');
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -182,7 +227,7 @@ export default function CostCalculatorClient() {
         .calc-panel {
           position: relative;
           width: 100%;
-          padding: 56px 24px 72px;
+          padding: 56px 24px 92px;
           border-radius: 64px 64px 0 0;
           background: linear-gradient(180deg, rgba(14, 46, 41, 0.82) 0%, rgba(10, 34, 31, 0.72) 78%, rgba(9, 25, 24, 0.55) 92%, #0b0b0f 100%);
         }
@@ -205,7 +250,7 @@ export default function CostCalculatorClient() {
         @media (max-width: 768px) {
           .calc-panel {
             border-radius: 36px 36px 0 0;
-            padding: 36px 16px 48px;
+            padding: 36px 16px 64px;
           }
           .calc-glass-box {
             padding: 18px;
@@ -364,7 +409,7 @@ export default function CostCalculatorClient() {
             </div>
           </div>
 
-          {/* Right Column: Launch Blueprint Summary (uses existing ContactForm below) */}
+          {/* Right Column: Launch Blueprint + 1-Field Instant Lead Capture */}
           <div className="lg:col-span-5 lg:sticky lg:top-28">
             <div className="calc-glass-box space-y-5">
               <div className="flex items-center justify-between">
@@ -430,28 +475,48 @@ export default function CostCalculatorClient() {
                 </div>
               </div>
 
-              <div>
-                <button
-                  type="button"
-                  onClick={scrollToContactForm}
-                  className="btn-main w-full text-sm"
-                >
-                  Request Custom Quote &amp; Demo
-                  <ChevronRight className="w-4 h-4 ml-1" />
-                </button>
-              </div>
+              {submitted ? (
+                <div className="calc-inner-glass text-center space-y-2.5">
+                  <div className="w-10 h-10 rounded-full bg-[#00ebaa] text-[#0b0b0f] flex items-center justify-center mx-auto">
+                    <Check className="w-5 h-5 stroke-[3]" />
+                  </div>
+                  <h3 className="text-base font-bold text-white">
+                    Quote Request Received!
+                  </h3>
+                  <p className="text-xs text-gray-300 leading-relaxed">
+                    Our team has received your selected blueprint and will message you shortly with exact pricing &amp; live demo access.
+                  </p>
+                </div>
+              ) : (
+                <form onSubmit={handleQuickSubmit} className="space-y-3">
+                  <label className="block text-xs text-gray-200 font-medium">
+                    Where should we send your custom quote &amp; demo?
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    placeholder="Email, Telegram @username, or WhatsApp *"
+                    value={contactInfo}
+                    onChange={(e) => setContactInfo(e.target.value)}
+                    className="w-full rounded-xl bg-white/[0.08] px-4 py-3 text-sm text-white placeholder-gray-400 focus:outline-none focus:ring-1 focus:ring-[#00ebaa]"
+                  />
+                  {errorMsg && (
+                    <p className="text-xs text-red-400">{errorMsg}</p>
+                  )}
+                  <button
+                    type="submit"
+                    disabled={submitting}
+                    className="btn-main w-full text-sm disabled:opacity-60"
+                  >
+                    {submitting ? 'Sending...' : 'Get Instant Quote & Demo'}
+                    <ChevronRight className="w-4 h-4 ml-1" />
+                  </button>
+                </form>
+              )}
             </div>
           </div>
         </div>
       </section>
-
-      {/* Existing Site ContactForm */}
-      <div id="calculator-contact-form">
-        <ContactForm
-          key={estimate.contactCategory}
-          defaultCategory={estimate.contactCategory}
-        />
-      </div>
     </div>
   );
 }

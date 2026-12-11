@@ -75,7 +75,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const { name, email, phone, category, request, _hp } = body || {};
+    const { name, email, phone, category, request, _hp, quickLead, contactInfo } = body || {};
 
     // 1. Silent Honeypot check for bots
     if (_hp) {
@@ -85,32 +85,52 @@ export async function POST(req: Request) {
       );
     }
 
-    // 2. Strict Input Validation
-    const trimmedName = typeof name === 'string' ? name.trim() : '';
-    const trimmedEmail = typeof email === 'string' ? email.trim() : '';
-    const trimmedPhone = typeof phone === 'string' ? phone.trim() : '';
+    // 2. Strict Input Validation (supports 1-field quickLead from Cost Calculator)
+    const isQuickLead = Boolean(quickLead);
+    const trimmedContactInfo = typeof contactInfo === 'string' ? contactInfo.trim() : '';
+
+    let trimmedName = typeof name === 'string' ? name.trim() : '';
+    let trimmedEmail = typeof email === 'string' ? email.trim() : '';
+    let trimmedPhone = typeof phone === 'string' ? phone.trim() : '';
     const trimmedCategory = typeof category === 'string' ? category.trim() : '';
     const trimmedRequest = typeof request === 'string' ? request.trim() : '';
 
-    if (!trimmedName || trimmedName.length < 2 || trimmedName.length > 100) {
-      return NextResponse.json(
-        { success: false, error: 'Please provide a valid name (2-100 characters).' },
-        { status: 400 }
-      );
-    }
+    if (isQuickLead) {
+      if (!trimmedContactInfo || trimmedContactInfo.length < 3 || trimmedContactInfo.length > 200) {
+        return NextResponse.json(
+          { success: false, error: 'Please enter a valid Email, Telegram @username, or WhatsApp number.' },
+          { status: 400 }
+        );
+      }
+      trimmedName = 'Blueprint Lead';
+      if (EMAIL_REGEX.test(trimmedContactInfo)) {
+        trimmedEmail = trimmedContactInfo;
+        trimmedPhone = 'Not provided (Email lead)';
+      } else {
+        trimmedEmail = 'quick-lead@kvaornux.com';
+        trimmedPhone = trimmedContactInfo;
+      }
+    } else {
+      if (!trimmedName || trimmedName.length < 2 || trimmedName.length > 100) {
+        return NextResponse.json(
+          { success: false, error: 'Please provide a valid name (2-100 characters).' },
+          { status: 400 }
+        );
+      }
 
-    if (!trimmedEmail || !EMAIL_REGEX.test(trimmedEmail) || trimmedEmail.length > 400) {
-      return NextResponse.json(
-        { success: false, error: 'Please provide a valid email address.' },
-        { status: 400 }
-      );
-    }
+      if (!trimmedEmail || !EMAIL_REGEX.test(trimmedEmail) || trimmedEmail.length > 400) {
+        return NextResponse.json(
+          { success: false, error: 'Please provide a valid email address.' },
+          { status: 400 }
+        );
+      }
 
-    if (!trimmedPhone || trimmedPhone.length < 3 || trimmedPhone.length > 50) {
-      return NextResponse.json(
-        { success: false, error: 'Please provide a valid contact phone or handle.' },
-        { status: 400 }
-      );
+      if (!trimmedPhone || trimmedPhone.length < 3 || trimmedPhone.length > 50) {
+        return NextResponse.json(
+          { success: false, error: 'Please provide a valid contact phone or handle.' },
+          { status: 400 }
+        );
+      }
     }
 
     if (!trimmedCategory) {
