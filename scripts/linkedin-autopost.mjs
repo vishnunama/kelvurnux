@@ -291,6 +291,35 @@ function buildLinkedInText(item) {
   return `${hook}\n\n${summary}\n\n${bulletPoints}\n\n${cta}\n\n${hashtags}`;
 }
 
+function buildFounderText(item) {
+  const isBlog = item.slug.startsWith("/blog/");
+  const isLicensing = item.slug.startsWith("/igaming-licensing/");
+  const keywords = getBuyerKeywords(item.slug);
+
+  const opener = isBlog
+    ? `Every week, iGaming founders ask me the same question about ${item.title}.`
+    : isLicensing
+      ? `One of the biggest bottlenecks I see operators face is ${item.title}.`
+      : `When we built ${item.title} at Kvaornux, we focused on what B2B operators actually need to scale.`;
+
+  const insight =
+    item.description ||
+    `Most platforms slow operators down with rigid setups. We focus on ${keywords}.`;
+
+  const closing = [
+    `Here is what actually matters:`,
+    `→ Fast, predictable go-live without technical debt`,
+    `→ Full platform control, 150+ certified studios & compliant payment flows`,
+    ``,
+    `Full breakdown here: ${item.pageUrl}`,
+    `If you're planning a launch or upgrade this quarter, drop a comment or DM me directly.`,
+    ``,
+    buildHashtags(item.slug),
+  ].join("\n");
+
+  return `${opener}\n\n${insight}\n\n${closing}`;
+}
+
 function loadQueue() {
   if (!fs.existsSync(QUEUE_FILE)) {
     return { updatedAt: null, items: [] };
@@ -473,6 +502,7 @@ async function postNext() {
   const payload = {
     title: nextItem.title,
     text: buildLinkedInText(nextItem),
+    founderText: buildFounderText(nextItem),
     imageUrl: nextItem.imageUrl,
     pageUrl: nextItem.pageUrl,
     slug: nextItem.slug,
