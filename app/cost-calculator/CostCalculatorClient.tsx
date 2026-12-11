@@ -131,9 +131,10 @@ export default function CostCalculatorClient() {
 
     let budgetTier = 'Low';
     if (model.id === 'bespoke') {
-      budgetTier = 'High';
+      budgetTier = 'Very High';
     } else if (model.id === 'white-label') {
-      budgetTier = mods.length >= 4 || selectedLicense === 'tier1' ? 'Low' : 'Very Low';
+      budgetTier =
+        mods.length >= 4 || selectedLicense === 'tier1' ? 'Low' : 'Very Low';
     } else {
       const score =
         model.budgetLevel +
@@ -141,13 +142,17 @@ export default function CostCalculatorClient() {
         (selectedLicense === 'tier1' ? 2 : selectedLicense === 'own' ? 0 : 1);
 
       budgetTier =
-        score <= 2
-          ? 'Low'
-          : score <= 4
-            ? 'Moderate'
-            : score <= 5
-              ? 'Moderate – High'
-              : 'High';
+        score <= 1
+          ? 'Very Low'
+          : score <= 2
+            ? 'Low'
+            : score <= 4
+              ? 'Moderate'
+              : score <= 5
+                ? 'Moderate – High'
+                : score <= 6
+                  ? 'High'
+                  : 'Very High';
     }
 
     return {
