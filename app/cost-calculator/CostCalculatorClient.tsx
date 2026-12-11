@@ -169,8 +169,10 @@ export default function CostCalculatorClient() {
           background: linear-gradient(180deg, rgba(14, 46, 41, 0.82) 0%, rgba(10, 34, 31, 0.72) 78%, rgba(9, 25, 24, 0.55) 92%, #0b0b0f 100%);
         }
         .calc-glass-box {
-          background: linear-gradient(143deg, rgba(4, 16, 17, 0.88) 52.5%, rgba(11, 52, 46, 0.72) 93.02%);
-          border: 1px solid rgba(0, 235, 170, 0.22);
+          -webkit-backdrop-filter: blur(44px);
+          backdrop-filter: blur(44px);
+          background: rgba(255, 255, 255, 0.06);
+          border: none;
           border-radius: 24px;
           padding: 26px;
         }
@@ -178,6 +180,7 @@ export default function CostCalculatorClient() {
           -webkit-backdrop-filter: blur(44px);
           backdrop-filter: blur(44px);
           background: rgba(255, 255, 255, 0.08);
+          border: none;
           border-radius: 20px;
           padding: 20px;
         }
@@ -226,10 +229,10 @@ export default function CostCalculatorClient() {
                       key={m.id}
                       type="button"
                       onClick={() => setSelectedModel(m.id)}
-                      className={`text-left rounded-[20px] p-4 border transition-all duration-200 cursor-pointer ${
+                      className={`text-left rounded-[20px] p-4 transition-all duration-200 cursor-pointer ${
                         active
-                          ? 'border-[#00ebaa] bg-[#00ebaa]/15'
-                          : 'border-white/10 bg-white/[0.06] hover:border-[#00ebaa]/45'
+                          ? 'bg-[#00ebaa]/20 ring-1 ring-[#00ebaa]'
+                          : 'bg-white/[0.08] hover:bg-white/[0.12]'
                       }`}
                     >
                       <div className="flex items-center justify-between mb-1.5">
@@ -261,10 +264,10 @@ export default function CostCalculatorClient() {
                       key={mod.id}
                       type="button"
                       onClick={() => toggleModule(mod.id)}
-                      className={`flex items-center justify-between gap-3 text-left rounded-[16px] px-4 py-3.5 border transition-all duration-200 cursor-pointer ${
+                      className={`flex items-center justify-between gap-3 text-left rounded-[16px] px-4 py-3.5 transition-all duration-200 cursor-pointer ${
                         checked
-                          ? 'border-[#00ebaa] bg-[#00ebaa]/15'
-                          : 'border-white/10 bg-white/[0.06] hover:border-[#00ebaa]/45'
+                          ? 'bg-[#00ebaa]/20 ring-1 ring-[#00ebaa]'
+                          : 'bg-white/[0.08] hover:bg-white/[0.12]'
                       }`}
                     >
                       <span className="text-xs sm:text-sm font-medium text-white">
@@ -299,10 +302,10 @@ export default function CostCalculatorClient() {
                       key={lic.id}
                       type="button"
                       onClick={() => setSelectedLicense(lic.id)}
-                      className={`w-full flex items-center justify-between text-left rounded-[16px] px-4 py-3.5 border transition-all duration-200 cursor-pointer ${
+                      className={`w-full flex items-center justify-between text-left rounded-[16px] px-4 py-3.5 transition-all duration-200 cursor-pointer ${
                         active
-                          ? 'border-[#00ebaa] bg-[#00ebaa]/15'
-                          : 'border-white/10 bg-white/[0.06] hover:border-[#00ebaa]/45'
+                          ? 'bg-[#00ebaa]/20 ring-1 ring-[#00ebaa]'
+                          : 'bg-white/[0.08] hover:bg-white/[0.12]'
                       }`}
                     >
                       <span className="text-xs sm:text-sm text-white font-medium">
@@ -329,10 +332,10 @@ export default function CostCalculatorClient() {
                       key={t.id}
                       type="button"
                       onClick={() => setSelectedTimeline(t.id)}
-                      className={`text-center rounded-[16px] px-3 py-3 border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer ${
+                      className={`text-center rounded-[16px] px-3 py-3 text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer ${
                         active
-                          ? 'border-[#00ebaa] bg-[#00ebaa]/15 text-[#00ebaa]'
-                          : 'border-white/10 bg-white/[0.06] text-gray-200 hover:border-[#00ebaa]/45'
+                          ? 'bg-[#00ebaa]/20 text-[#00ebaa] ring-1 ring-[#00ebaa]'
+                          : 'bg-white/[0.08] text-gray-200 hover:bg-white/[0.12]'
                       }`}
                     >
                       {t.label}
