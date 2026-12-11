@@ -87,9 +87,9 @@ const LICENSES = [
 ];
 
 const TIMELINES = [
-  { id: 'express', label: 'Express (2–4 Weeks)' },
-  { id: 'standard', label: 'Standard (4–8 Weeks)' },
-  { id: 'custom', label: 'Enterprise (8–12+ Weeks)' },
+  { id: 'express', label: 'Express (1–2 Weeks)' },
+  { id: 'standard', label: 'Standard (2–4 Weeks)' },
+  { id: 'custom', label: 'Enterprise (4–6 Weeks)' },
 ];
 
 export default function CostCalculatorClient() {
@@ -111,11 +111,8 @@ export default function CostCalculatorClient() {
       TIMELINES.find((t) => t.id === selectedTimeline)?.label ||
       selectedTimeline;
 
-    const extraWeeks = Math.min(
-      4,
-      Math.ceil(mods.reduce((sum, m) => sum + m.weeks, 0) / 2)
-    );
-    const weeksMin = model.weeksMin + Math.max(0, extraWeeks - 1);
+    const extraWeeks = mods.length >= 4 ? 2 : mods.length >= 3 ? 1 : 0;
+    const weeksMin = model.weeksMin + (mods.length >= 4 ? 1 : 0);
     const weeksMax = model.weeksMax + extraWeeks;
 
     return {
